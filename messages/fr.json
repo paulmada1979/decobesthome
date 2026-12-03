@@ -642,9 +642,10 @@
             "colDiameter": "Idéal pour",
             "note": "Longueur de rouleau standard 1.8 m · hauteurs 1,0–2,0 m · tailles sur mesure sur demande."
           },
-          "metaTitle": "Canisse Bambou & Brise-Vue Bambou — Gros"
+          "metaTitle": "Canisse Bambou & Brise-Vue Bambou — Grossiste"
         },
         "bamboo-fence-panels": {
+          "metaTitle": "Panneau Bambou & Palissade Bambou — Grossiste",
           "eyebrow": "Bambou naturel",
           "lead": "Panneaux de bambou rigides et encadrés pour un brise-vue rapide et net — prêts à poser et conçus pour durer en extérieur.",
           "pill": "Écologique · Durable",
@@ -2964,7 +2965,7 @@
       "variants": {
         "natural-bamboo-fence-roll": {
           "name": "Canisse bambou naturel en rouleau",
-          "metaTitle": "Canisse bambou naturel en rouleau – grossiste",
+          "metaTitle": "Canisse bambou naturel – brise-vue en rouleau, grossiste",
           "cardDesc": "Cannes rondes jaunes classiques sur fil galvanisé, 1,0–2,5 m de haut.",
           "eyebrow": "Meilleure vente · Bambou jaune naturel",
           "pill": "Bambou rond naturel · Ø 14–35 mm",
@@ -3112,7 +3113,7 @@
         },
         "natural-black-bamboo-fence-roll": {
           "name": "Canisse bambou noir naturel en rouleau",
-          "metaTitle": "Canisse bambou noir naturel – grossiste",
+          "metaTitle": "Canisse bambou noir – brise-vue en rouleau, grossiste",
           "cardDesc": "Cannes rondes noires naturelles — la couleur est celle du bambou, pas de la peinture.",
           "eyebrow": "Noir naturel · Contemporain",
           "pill": "Bambou noir naturel · Ø 14–35 mm",
@@ -3268,7 +3269,7 @@
         },
         "carbonized-bamboo-fence": {
           "name": "Canisse bambou carbonisé",
-          "metaTitle": "Canisse bambou carbonisé en rouleau – grossiste",
+          "metaTitle": "Canisse bambou carbonisé – brise-vue en rouleau, grossiste",
           "cardDesc": "Cannes traitées à la chaleur, couleur dans la masse — brun caramel ou foncé.",
           "eyebrow": "Traité à la chaleur · Deux qualités",
           "pill": "Bambou carbonisé · vernis laqué",
@@ -3422,7 +3423,7 @@
         },
         "mahogany-bamboo-fence-roll": {
           "name": "Canisse bambou acajou en rouleau",
-          "metaTitle": "Canisse bambou acajou en rouleau – grossiste",
+          "metaTitle": "Canisse bambou acajou – brise-vue en rouleau, grossiste",
           "cardDesc": "Rouleau de bambou teint brun-rouge, pour une limite chaleureuse et distinctive.",
           "eyebrow": "Finition teintée · Brun-rouge chaleureux",
           "pill": "Bambou teint · Ø 20–30 mm",

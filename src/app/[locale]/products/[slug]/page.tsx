@@ -34,8 +34,11 @@ export async function generateMetadata({
   const tm = await getTranslations({ locale, namespace: "meta" });
   const lead = td(`items.${product.id}.lead`);
   const tail = tm("descTag");
-  const description =
-    lead.length < 110 && lead.length + tail.length + 1 <= 160 ? `${lead} ${tail}` : lead;
+  // Optional SEO-only description (search snippet), so the visible lead can stay as is.
+  const descKey = `items.${product.id}.metaDescription`;
+  const description = td.has(descKey)
+    ? td(descKey)
+    : lead.length < 110 && lead.length + tail.length + 1 <= 160 ? `${lead} ${tail}` : lead;
   // Optional per-product SEO title (set where we target a specific head term);
   // falls back to the standard "<name> · <Wholesale>" pattern.
   const titleKey = `items.${product.id}.metaTitle`;

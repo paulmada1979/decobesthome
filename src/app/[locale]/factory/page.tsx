@@ -156,7 +156,7 @@ export default async function FactoryPage({
           </Reveal>
           <Reveal className="media" delay={2}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${IMG}/warehouse-natural-rolls.webp`} alt={t("story.imageAlt")} />
+            <img src={`${IMG}/warehouse-poles-and-rolls.webp`} alt={t("story.imageAlt")} />
           </Reveal>
         </div>
         <div className="container">

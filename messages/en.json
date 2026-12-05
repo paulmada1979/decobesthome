@@ -6243,7 +6243,7 @@
       "eyebrow": "Welcome to BestHome",
       "title": "A life closer to nature, delivered by the container.",
       "p1": "BestHome is a premier supplier of natural bamboo and reed products, helping homes, gardens, nurseries and projects bring the warmth and calm of nature into everyday outdoor living.",
-      "p2": "From our head office in Xiamen we run our co-owned factory in Huangshan, Anhui and work with partner factories in Anhui and Guangdong — and we check every batch ourselves before it is loaded, so every roll, pole and panel arrives robust, consistent and ready to install.",
+      "p2": "BestHome is based in Xiamen, with factories at the source of each bamboo species — Anhui for white and natural black bamboo, Guangdong for Tonkin and split bamboo. We check every batch ourselves before it is loaded, so every roll, pole and panel arrives robust, consistent and ready to install.",
       "ctaStory": "Our story",
       "ctaBrowse": "Browse the catalog",
       "imageAlt": "A tropical garden with a natural bamboo privacy fence"
@@ -6293,7 +6293,7 @@
       "items": {
         "0": {
           "t": "Close to the source",
-          "d": "Our co-owned main factory in Anhui and our partner factories in Anhui and Guangdong sit right in the bamboo regions; we check drying, sizing and finishing ourselves."
+          "d": "Each bamboo species is processed in a factory in its own growing region; we check drying, sizing and finishing ourselves."
         },
         "1": {
           "t": "Wholesale & OEM",
@@ -6335,7 +6335,7 @@
   "about": {
     "meta": {
       "title": "About us",
-      "description": "BestHome supplies natural bamboo, reed and thatch from China — head office in Xiamen, factories in Anhui and Guangdong. Wholesale, OEM and project supply."
+      "description": "BestHome, based in Xiamen, China, supplies natural bamboo, reed and thatch from factories at the source of each species. Wholesale, OEM and project supply."
     },
     "hero": {
       "imageAlt": "Decorative Moso bamboo in an outdoor setting",
@@ -6389,7 +6389,7 @@
         },
         "1": {
           "t": "Processing at the source",
-          "d": "Boiling, drying, sizing and finishing at our co-owned factory in Huangshan, Anhui and at partner factories in Anhui and Guangdong."
+          "d": "Boiling, drying, sizing and finishing in factories at the source of each species, in Anhui and Guangdong."
         },
         "2": {
           "t": "Quality control",
@@ -8714,9 +8714,9 @@
     },
     "intro": {
       "eyebrow": "Who makes your fence",
-      "title": "Head office in Xiamen, factories in Anhui and Guangdong.",
-      "p1": "Our head office is in Xiamen, the port city on China's south-east coast: sales, planning, paperwork and shipping are all run from there. Our main factory is in Yuting Town near Huangshan, Anhui, right in the bamboo forests. It is co-owned: our founder set it up in 2017 together with the bamboo fence maker who still runs production there every day.",
-      "p2": "For bamboo that grows best elsewhere we work with partner factories in Anhui and in Guangdong, where Tonkin and split bamboo come from. We set the specification for every order and check the goods ourselves before anything goes into a container.",
+      "title": "Based in Xiamen, made at the source.",
+      "p1": "BestHome is based in Xiamen, the port city on China's south-east coast: sales, planning, paperwork and shipping are all run from there. Our products are made at the source — each commercial bamboo species is processed in a factory in the region where it grows, close to the forests where it is cut.",
+      "p2": "White and natural black bamboo are made in Anhui, at our main factory in Yuting Town near Huangshan — co-owned since 2017 by our founder and the bamboo fence maker who runs production there every day. Tonkin and split bamboo are made by partner factories in Guangdong, where those species grow. We set the specification for every order and check the goods ourselves before anything goes into a container.",
       "p3": "Most of the work is still done by hand. Local workers sort, drill and wire the canes one by one — that is what keeps a natural bamboo fence straight, tight and even."
     },
     "stats": {
@@ -8724,6 +8724,17 @@
       "area": "m² of workshops and warehouse, plus a 2,500 m² bamboo yard",
       "team": "People in production, QC and the export office",
       "containers": "40HC containers shipped every year"
+    },
+    "office": {
+      "eyebrow": "Our head office",
+      "title": "Our office in Xiamen.",
+      "lead": "Sales, planning, paperwork and shipping are run from here — in an office fitted out with our own bamboo: pole walls, edging and natural screening.",
+      "labels": [
+        "Entrance of the BestHome office in Xiamen",
+        "Lounge with a bamboo pole wall",
+        "Meeting corner with bamboo poles and planters",
+        "Office garden with natural bamboo edging"
+      ]
     },
     "story": {
       "eyebrow": "How it started",

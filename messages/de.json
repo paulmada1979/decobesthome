@@ -6236,7 +6236,7 @@
       "eyebrow": "Willkommen bei BestHome",
       "title": "Ein Leben näher an der Natur, geliefert per Container.",
       "p1": "BestHome ist ein führender Lieferant natürlicher Bambus- und Schilfprodukte und hilft Privathaushalten, Gärten, Gärtnereien und Projekten dabei, die Wärme und Ruhe der Natur in den Alltag im Freien zu bringen.",
-      "p2": "Von unserem Hauptsitz in Xiamen aus führen wir unser Werk in gemeinsamem Eigentum in Huangshan, Anhui, und arbeiten mit Partnerwerken in Anhui und Guangdong — und wir prüfen jede Charge selbst vor der Verladung, damit jede Rolle, jede Stange und jedes Element robust, gleichmäßig und montagefertig ankommt.",
+      "p2": "BestHome hat seinen Sitz in Xiamen, mit Werken an der Quelle jeder Bambusart — Anhui für weißen und natürlich schwarzen Bambus, Guangdong für Tonkin- und Spaltbambus. Wir prüfen jede Charge selbst vor der Verladung, damit jede Rolle, jede Stange und jedes Element robust, gleichmäßig und montagefertig ankommt.",
       "ctaStory": "Unsere Geschichte",
       "ctaBrowse": "Im Katalog stöbern",
       "imageAlt": "Ein tropischer Garten mit einem natürlichen Bambus-Sichtschutz"
@@ -6286,7 +6286,7 @@
       "items": {
         "0": {
           "t": "Nah an der Quelle",
-          "d": "Unser Hauptwerk in Anhui (in gemeinsamem Eigentum) und unsere Partnerwerke in Anhui und Guangdong liegen mitten in den Bambusregionen; Trocknung, Sortierung und Verarbeitung prüfen wir selbst."
+          "d": "Jede Bambusart wird in einem Werk in ihrer eigenen Anbauregion verarbeitet; Trocknung, Sortierung und Verarbeitung prüfen wir selbst."
         },
         "1": {
           "t": "Großhandel & OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "Über uns",
-      "description": "BestHome liefert natürlichen Bambus, Schilf und Reet aus China — Hauptsitz in Xiamen, Werke in Anhui und Guangdong. Großhandel, OEM und Projektbelieferung."
+      "description": "BestHome mit Sitz in Xiamen, China, liefert natürlichen Bambus, Schilf und Reet aus Werken an der Quelle jeder Art. Großhandel, OEM und Projektbelieferung."
     },
     "hero": {
       "imageAlt": "Dekorativer Moso-Bambus in einem Außenbereich",
@@ -6382,7 +6382,7 @@
         },
         "1": {
           "t": "Verarbeitung an der Quelle",
-          "d": "Kochen, Trocknen, Sortieren und Veredeln in unserem Werk in gemeinsamem Eigentum in Huangshan, Anhui, und in Partnerwerken in Anhui und Guangdong."
+          "d": "Kochen, Trocknen, Sortieren und Veredeln in Werken an der Quelle jeder Bambusart, in Anhui und Guangdong."
         },
         "2": {
           "t": "Qualitätskontrolle",
@@ -8695,9 +8695,9 @@
     },
     "intro": {
       "eyebrow": "Wer Ihren Zaun herstellt",
-      "title": "Hauptsitz in Xiamen, Werke in Anhui und Guangdong.",
-      "p1": "Unser Hauptsitz ist in Xiamen, der Hafenstadt an Chinas Südostküste: Vertrieb, Planung, Papiere und Versand laufen alle von dort. Unser Hauptwerk steht in Yuting bei Huangshan, Anhui, mitten in den Bambuswäldern. Es ist ein Werk in gemeinsamem Eigentum: Unsere Gründerin hat es 2017 zusammen mit dem Bambuszaun-Hersteller aufgebaut, der dort bis heute täglich die Produktion leitet.",
-      "p2": "Für Bambus, der anderswo besser wächst, arbeiten wir mit Partnerwerken in Anhui und in Guangdong, woher Tonkin- und Spaltbambus stammen. Wir legen für jeden Auftrag die Spezifikation fest und prüfen die Ware selbst, bevor etwas in einen Container geht.",
+      "title": "Sitz in Xiamen, gefertigt an der Quelle.",
+      "p1": "BestHome hat seinen Sitz in Xiamen, der Hafenstadt an Chinas Südostküste: Vertrieb, Planung, Papiere und Versand laufen alle von dort. Unsere Produkte entstehen an der Quelle — jede handelsübliche Bambusart wird in einem Werk in ihrer Anbauregion verarbeitet, nah an den Wäldern, in denen sie geerntet wird.",
+      "p2": "Weißer und natürlich schwarzer Bambus werden in Anhui verarbeitet, in unserem Hauptwerk in Yuting bei Huangshan — seit 2017 in gemeinsamem Eigentum unserer Gründerin und des Bambuszaun-Herstellers, der dort täglich die Produktion leitet. Tonkin- und Spaltbambus fertigen Partnerwerke in Guangdong, wo diese Arten wachsen. Wir legen für jeden Auftrag die Spezifikation fest und prüfen die Ware selbst, bevor etwas in einen Container geht.",
       "p3": "Der Großteil der Arbeit ist noch immer Handarbeit. Arbeiter aus der Region sortieren, bohren und verdrahten die Rohre einzeln – nur so bleibt eine Bambusmatte aus Naturbambus gerade, straff und gleichmäßig."
     },
     "stats": {
@@ -8705,6 +8705,17 @@
       "area": "m² Werkstätten und Lager, dazu ein 2.500 m² großer Bambus-Lagerplatz",
       "team": "Mitarbeiter in Produktion, Qualitätskontrolle und Exportbüro",
       "containers": "40HC-Container verschifft pro Jahr"
+    },
+    "office": {
+      "eyebrow": "Unser Hauptsitz",
+      "title": "Unser Büro in Xiamen.",
+      "lead": "Vertrieb, Planung, Papiere und Versand laufen von hier aus — in einem Büro, das mit unserem eigenen Bambus eingerichtet ist: Stangenwände, Beeteinfassung und natürlicher Sichtschutz.",
+      "labels": [
+        "Eingang des BestHome-Büros in Xiamen",
+        "Lounge mit Bambusstangen-Wand",
+        "Besprechungsecke mit Bambusstangen und Pflanzkörben",
+        "Bürogarten mit natürlicher Bambus-Beeteinfassung"
+      ]
     },
     "story": {
       "eyebrow": "Wie alles begann",

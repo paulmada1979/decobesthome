@@ -29,6 +29,7 @@ const STEP_IMGS = [
   "packing-woven-bag",
   "container-loading",
 ];
+const OFFICE_IMGS = ["office-entrance", "office-lounge", "office-meeting-corner", "office-garden"];
 const QC_IMGS = ["qc-diameter", "qc-diameter-half-round", "qc-moisture", "qc-roll-unrolled"];
 const GALLERY_IMGS = [
   "raw-white-bamboo",
@@ -78,6 +79,7 @@ export default async function FactoryPage({
   const terms = t.raw("capacity.terms") as KV[];
   const markets = t.raw("markets.items") as { n: string; l: string }[];
   const green = t.raw("green.items") as TD[];
+  const officeLabels = t.raw("office.labels") as string[];
   const galleryLabels = t.raw("gallery.labels") as string[];
   const faqs = t.raw("faq.items") as Faq[];
   const madeHere = MADE_HERE.map((s) => getProduct(s)).filter(Boolean) as Product[];
@@ -175,6 +177,24 @@ export default async function FactoryPage({
               <div className="n">≈ 300</div>
               <div className="l">{t("stats.containers")}</div>
             </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* HEAD OFFICE (Xiamen) */}
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <Reveal style={{ maxWidth: "62ch" }}>
+            <p className="eyebrow">{t("office.eyebrow")}</p>
+            <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
+              {t("office.title")}
+            </h2>
+            <p className="lead pretty" style={{ marginTop: "12px" }}>
+              {t("office.lead")}
+            </p>
+          </Reveal>
+          <Reveal delay={1}>
+            <ShowcaseLightbox images={OFFICE_IMGS.map((f, i) => ({ src: `${IMG}/${f}.webp`, label: officeLabels[i] }))} />
           </Reveal>
         </div>
       </section>

@@ -6228,7 +6228,7 @@
       "eyebrow": "Bienvenido a BestHome",
       "title": "Una vida más cerca de la naturaleza, entregada por contenedor.",
       "p1": "BestHome es un proveedor destacado de productos naturales de bambú y junco, que ayuda a hogares, jardines, viveros y proyectos a llevar la calidez y la calma de la naturaleza a la vida cotidiana al aire libre.",
-      "p2": "Desde nuestra sede en Xiamen dirigimos nuestra fábrica de propiedad compartida en Huangshan (Anhui) y trabajamos con fábricas asociadas en Anhui y Guangdong — y revisamos cada lote nosotros mismos antes de cargarlo, para que cada rollo, poste y panel llegue resistente, uniforme y listo para instalar.",
+      "p2": "BestHome tiene su sede en Xiamen, con fábricas en el origen de cada especie de bambú — Anhui para el bambú blanco y negro natural, Guangdong para el bambú Tonkin y el partido. Revisamos cada lote nosotros mismos antes de cargarlo, para que cada rollo, poste y panel llegue resistente, uniforme y listo para instalar.",
       "ctaStory": "Nuestra historia",
       "ctaBrowse": "Explore el catálogo",
       "imageAlt": "Un jardín tropical con una valla de privacidad de bambú natural"
@@ -6278,7 +6278,7 @@
       "items": {
         "0": {
           "t": "Cerca del origen",
-          "d": "Nuestra fábrica principal de propiedad compartida en Anhui y nuestras fábricas asociadas en Anhui y Guangdong están en plenas regiones de bambú; el secado, el calibrado y el acabado los controlamos nosotros."
+          "d": "Cada especie de bambú se procesa en una fábrica de su propia región de cultivo; el secado, el calibrado y el acabado los controlamos nosotros."
         },
         "1": {
           "t": "Venta al por mayor y OEM",
@@ -6320,7 +6320,7 @@
   "about": {
     "meta": {
       "title": "Sobre nosotros",
-      "description": "BestHome suministra bambú, junco y paja naturales de China — sede en Xiamen, fábricas en Anhui y Guangdong. Venta al por mayor, OEM y proyectos."
+      "description": "BestHome, con sede en Xiamen (China), suministra bambú, junco y paja naturales de fábricas en el origen de cada especie. Mayorista, OEM y proyectos."
     },
     "hero": {
       "imageAlt": "Bambú decorativo Moso en un entorno exterior",
@@ -6374,7 +6374,7 @@
         },
         "1": {
           "t": "Procesado en origen",
-          "d": "Cocción, secado, calibrado y acabado en nuestra fábrica de propiedad compartida en Huangshan (Anhui) y en fábricas asociadas de Anhui y Guangdong."
+          "d": "Cocción, secado, calibrado y acabado en fábricas en el origen de cada especie, en Anhui y Guangdong."
         },
         "2": {
           "t": "Control de calidad",
@@ -8687,9 +8687,9 @@
     },
     "intro": {
       "eyebrow": "Quién fabrica su valla",
-      "title": "Sede en Xiamen, fábricas en Anhui y Guangdong.",
-      "p1": "Nuestra sede está en Xiamen, la ciudad portuaria de la costa sureste de China: desde allí gestionamos ventas, planificación, documentación y envíos. Nuestra fábrica principal está en Yuting, cerca de Huangshan (Anhui), en pleno bosque de bambú. Es de propiedad compartida: nuestra fundadora la puso en marcha en 2017 junto con el fabricante de vallas de bambú que todavía dirige allí la producción cada día.",
-      "p2": "Para el bambú que crece mejor en otras zonas trabajamos con fábricas asociadas en Anhui y en Guangdong, de donde proceden el bambú Tonkin y el bambú partido. Fijamos la especificación de cada pedido y revisamos nosotros mismos la mercancía antes de que nada entre en un contenedor.",
+      "title": "Con sede en Xiamen, fabricado en origen.",
+      "p1": "BestHome tiene su sede en Xiamen, la ciudad portuaria de la costa sureste de China: desde allí gestionamos ventas, planificación, documentación y envíos. Nuestros productos se fabrican en origen — cada especie comercial de bambú se procesa en una fábrica de la región donde crece, cerca de los bosques donde se corta.",
+      "p2": "El bambú blanco y el negro natural se fabrican en Anhui, en nuestra fábrica principal de Yuting, cerca de Huangshan — de propiedad compartida desde 2017 entre nuestra fundadora y el fabricante de vallas de bambú que dirige allí la producción cada día. El bambú Tonkin y el bambú partido los fabrican fábricas asociadas en Guangdong, donde crecen esas especies. Fijamos la especificación de cada pedido y revisamos nosotros mismos la mercancía antes de que nada entre en un contenedor.",
       "p3": "La mayor parte del trabajo se sigue haciendo a mano. Trabajadores de la zona clasifican, taladran y unen con alambre las cañas una a una: eso es lo que mantiene una valla de bambú natural recta, firme y uniforme."
     },
     "stats": {
@@ -8697,6 +8697,17 @@
       "area": "m² de talleres y almacén, más un patio de bambú de 2.500 m²",
       "team": "Personas en producción, control de calidad y la oficina de exportación",
       "containers": "Contenedores 40HC enviados cada año"
+    },
+    "office": {
+      "eyebrow": "Nuestra sede",
+      "title": "Nuestra oficina en Xiamen.",
+      "lead": "Desde aquí gestionamos ventas, planificación, documentación y envíos — en una oficina decorada con nuestro propio bambú: paredes de postes, bordillos y pantallas naturales.",
+      "labels": [
+        "Entrada de la oficina de BestHome en Xiamen",
+        "Sala con una pared de postes de bambú",
+        "Rincón de reuniones con postes de bambú y macetas",
+        "Jardín interior con bordillo de bambú natural"
+      ]
     },
     "story": {
       "eyebrow": "Cómo empezó todo",

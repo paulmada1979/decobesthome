@@ -6228,7 +6228,7 @@
       "eyebrow": "Benvenuto in BestHome",
       "title": "Una vita più vicina alla natura, consegnata per container.",
       "p1": "BestHome è un fornitore di primo piano di prodotti naturali in bambù e canna palustre, che aiuta abitazioni, giardini, vivai e progetti a portare il calore e la calma della natura nella vita all'aperto di ogni giorno.",
-      "p2": "Dalla nostra sede centrale di Xiamen gestiamo il nostro stabilimento in comproprietà a Huangshan (Anhui) e lavoriamo con stabilimenti partner in Anhui e Guangdong — e controlliamo noi stessi ogni lotto prima del carico, così ogni rotolo, palo e pannello arriva robusto, uniforme e pronto da installare.",
+      "p2": "BestHome ha sede a Xiamen, con stabilimenti all'origine di ogni specie di bambù — Anhui per il bambù bianco e nero naturale, Guangdong per il bambù Tonkin e spaccato. Controlliamo noi stessi ogni lotto prima del carico, così ogni rotolo, palo e pannello arriva robusto, uniforme e pronto da installare.",
       "ctaStory": "La nostra storia",
       "ctaBrowse": "Sfogli il catalogo",
       "imageAlt": "Un giardino tropicale con una recinzione frangivista in bambù naturale"
@@ -6278,7 +6278,7 @@
       "items": {
         "0": {
           "t": "Vicini all'origine",
-          "d": "Il nostro stabilimento principale in comproprietà in Anhui e gli stabilimenti partner in Anhui e Guangdong si trovano nel cuore delle regioni del bambù; essiccazione, calibratura e finitura le controlliamo noi."
+          "d": "Ogni specie di bambù viene lavorata in uno stabilimento nella propria regione di crescita; essiccazione, calibratura e finitura le controlliamo noi."
         },
         "1": {
           "t": "Vendita all'ingrosso e OEM",
@@ -6320,7 +6320,7 @@
   "about": {
     "meta": {
       "title": "Chi siamo",
-      "description": "BestHome fornisce bambù, canna e paglia naturali dalla Cina — sede centrale a Xiamen, stabilimenti in Anhui e Guangdong. Ingrosso, OEM e progetti."
+      "description": "BestHome, con sede a Xiamen (Cina), fornisce bambù, canna e paglia naturali da stabilimenti all'origine di ogni specie. Ingrosso, OEM e progetti."
     },
     "hero": {
       "imageAlt": "Bambù Moso decorativo in un ambiente esterno",
@@ -6374,7 +6374,7 @@
         },
         "1": {
           "t": "Lavorazione all'origine",
-          "d": "Bollitura, essiccazione, calibratura e finitura nel nostro stabilimento in comproprietà a Huangshan (Anhui) e in stabilimenti partner in Anhui e Guangdong."
+          "d": "Bollitura, essiccazione, calibratura e finitura in stabilimenti all'origine di ogni specie, in Anhui e Guangdong."
         },
         "2": {
           "t": "Controllo qualità",
@@ -8687,9 +8687,9 @@
     },
     "intro": {
       "eyebrow": "Chi realizza la Sua recinzione",
-      "title": "Sede centrale a Xiamen, stabilimenti in Anhui e Guangdong.",
-      "p1": "La nostra sede centrale è a Xiamen, città portuale sulla costa sud-orientale della Cina: vendite, pianificazione, documenti e spedizioni partono tutti da lì. Il nostro stabilimento principale è a Yuting, vicino a Huangshan (Anhui), nel cuore dei boschi di bambù. È in comproprietà: la nostra fondatrice lo ha avviato nel 2017 insieme al produttore di recinzioni in bambù che ancora oggi ne dirige ogni giorno la produzione.",
-      "p2": "Per il bambù che cresce meglio altrove lavoriamo con stabilimenti partner in Anhui e in Guangdong, da cui provengono il bambù Tonkin e il bambù spaccato. Fissiamo la specifica di ogni ordine e controlliamo noi stessi la merce prima che qualsiasi cosa entri in un container.",
+      "title": "Sede a Xiamen, prodotto all'origine.",
+      "p1": "BestHome ha sede a Xiamen, città portuale sulla costa sud-orientale della Cina: vendite, pianificazione, documenti e spedizioni partono tutti da lì. I nostri prodotti nascono all'origine — ogni specie commerciale di bambù viene lavorata in uno stabilimento nella regione in cui cresce, vicino ai boschi dove viene tagliata.",
+      "p2": "Il bambù bianco e il nero naturale vengono lavorati in Anhui, nel nostro stabilimento principale di Yuting vicino a Huangshan — in comproprietà dal 2017 tra la nostra fondatrice e il produttore di recinzioni in bambù che ne dirige ogni giorno la produzione. Il bambù Tonkin e il bambù spaccato vengono prodotti da stabilimenti partner nel Guangdong, dove crescono queste specie. Fissiamo la specifica di ogni ordine e controlliamo noi stessi la merce prima che qualsiasi cosa entri in un container.",
       "p3": "Gran parte del lavoro si fa ancora a mano. Gli operai del posto selezionano, forano e legano con il filo le canne una per una: è questo che mantiene un'arella in bambù naturale dritta, compatta e uniforme."
     },
     "stats": {
@@ -8697,6 +8697,17 @@
       "area": "m² di laboratori e magazzino, più un piazzale del bambù di 2.500 m²",
       "team": "Persone tra produzione, controllo qualità e ufficio export",
       "containers": "Container 40HC spediti ogni anno"
+    },
+    "office": {
+      "eyebrow": "La nostra sede",
+      "title": "Il nostro ufficio a Xiamen.",
+      "lead": "Vendite, pianificazione, documenti e spedizioni partono da qui — in un ufficio arredato con il nostro bambù: pareti di pali, bordure e frangivista naturali.",
+      "labels": [
+        "Ingresso dell'ufficio BestHome a Xiamen",
+        "Lounge con parete di pali di bambù",
+        "Angolo riunioni con pali di bambù e fioriere",
+        "Giardino interno con bordura in bambù naturale"
+      ]
     },
     "story": {
       "eyebrow": "Come è cominciato",

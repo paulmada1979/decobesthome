@@ -6236,7 +6236,7 @@
       "eyebrow": "Welkom bij BestHome",
       "title": "Een leven dichter bij de natuur, geleverd per container.",
       "p1": "BestHome is een vooraanstaand leverancier van natuurlijke bamboe- en rietproducten en helpt woningen, tuinen, kwekerijen en projecten om de warmte en rust van de natuur in het dagelijkse buitenleven te brengen.",
-      "p2": "Vanuit ons hoofdkantoor in Xiamen sturen we onze fabriek in mede-eigendom in Huangshan, Anhui aan en werken we met partnerfabrieken in Anhui en Guangdong — en we controleren elke partij zelf voordat die geladen wordt, zodat elke rol, paal en elk paneel stevig, gelijkmatig en klaar voor montage aankomt.",
+      "p2": "BestHome is gevestigd in Xiamen, met fabrieken bij de bron van elke bamboesoort — Anhui voor wit en van nature zwart bamboe, Guangdong voor Tonkin- en gespleten bamboe. We controleren elke partij zelf voordat die geladen wordt, zodat elke rol, paal en elk paneel stevig, gelijkmatig en klaar voor montage aankomt.",
       "ctaStory": "Ons verhaal",
       "ctaBrowse": "Bekijk de catalogus",
       "imageAlt": "Een tropische tuin met een natuurlijke bamboe privacyschutting"
@@ -6286,7 +6286,7 @@
       "items": {
         "0": {
           "t": "Dicht bij de bron",
-          "d": "Onze hoofdfabriek in mede-eigendom in Anhui en onze partnerfabrieken in Anhui en Guangdong liggen midden in de bamboeregio's; drogen, sorteren op maat en afwerking controleren we zelf."
+          "d": "Elke bamboesoort wordt verwerkt in een fabriek in zijn eigen groeigebied; drogen, sorteren op maat en afwerking controleren we zelf."
         },
         "1": {
           "t": "Groothandel & OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "Over ons",
-      "description": "BestHome levert natuurlijk bamboe, riet en rietdak uit China — hoofdkantoor in Xiamen, fabrieken in Anhui en Guangdong. Groothandel, OEM en projectlevering."
+      "description": "BestHome, gevestigd in Xiamen, China, levert natuurlijk bamboe, riet en rietdak uit fabrieken bij de bron van elke soort. Groothandel, OEM en projectlevering."
     },
     "hero": {
       "imageAlt": "Decoratief Moso bamboe in een buitenomgeving",
@@ -6382,7 +6382,7 @@
         },
         "1": {
           "t": "Verwerking bij de bron",
-          "d": "Koken, drogen, sorteren op maat en afwerken in onze fabriek in mede-eigendom in Huangshan, Anhui en bij partnerfabrieken in Anhui en Guangdong."
+          "d": "Koken, drogen, sorteren op maat en afwerken in fabrieken bij de bron van elke soort, in Anhui en Guangdong."
         },
         "2": {
           "t": "Kwaliteitscontrole",
@@ -8695,9 +8695,9 @@
     },
     "intro": {
       "eyebrow": "Wie uw schutting maakt",
-      "title": "Hoofdkantoor in Xiamen, fabrieken in Anhui en Guangdong.",
-      "p1": "Ons hoofdkantoor staat in Xiamen, de havenstad aan de zuidoostkust van China: verkoop, planning, papierwerk en verscheping regelen we allemaal vanuit daar. Onze hoofdfabriek staat in Yuting bij Huangshan, Anhui, midden in de bamboebossen. Die fabriek is in mede-eigendom: onze oprichter zette haar in 2017 op samen met de bamboeschuttingmaker die er nog elke dag de productie leidt.",
-      "p2": "Voor bamboe dat elders beter groeit werken we met partnerfabrieken in Anhui en in Guangdong, waar Tonkin- en gespleten bamboe vandaan komen. Wij leggen voor elke order de specificatie vast en controleren de goederen zelf voordat er iets in een container gaat.",
+      "title": "Gevestigd in Xiamen, gemaakt bij de bron.",
+      "p1": "BestHome is gevestigd in Xiamen, de havenstad aan de zuidoostkust van China: verkoop, planning, papierwerk en verscheping regelen we allemaal vanuit daar. Onze producten worden bij de bron gemaakt — elke commerciële bamboesoort wordt verwerkt in een fabriek in de regio waar hij groeit, dicht bij de bossen waar hij gekapt wordt.",
+      "p2": "Wit en van nature zwart bamboe worden gemaakt in Anhui, in onze hoofdfabriek in Yuting bij Huangshan — sinds 2017 in mede-eigendom van onze oprichter en de bamboeschuttingmaker die er elke dag de productie leidt. Tonkin- en gespleten bamboe worden gemaakt door partnerfabrieken in Guangdong, waar die soorten groeien. Wij leggen voor elke order de specificatie vast en controleren de goederen zelf voordat er iets in een container gaat.",
       "p3": "Het meeste werk gebeurt nog steeds met de hand. Lokale medewerkers sorteren, boren en binden de stokken een voor een — zo blijft een naturel bamboe schutting recht, strak en egaal."
     },
     "stats": {
@@ -8705,6 +8705,17 @@
       "area": "m² aan werkplaatsen en magazijn, plus een bamboeterrein van 2.500 m²",
       "team": "Medewerkers in productie, QC en op het exportkantoor",
       "containers": "40HC-containers per jaar verscheept"
+    },
+    "office": {
+      "eyebrow": "Ons hoofdkantoor",
+      "title": "Ons kantoor in Xiamen.",
+      "lead": "Verkoop, planning, papierwerk en verscheping regelen we vanuit hier — in een kantoor ingericht met ons eigen bamboe: palenwanden, borderrand en natuurlijke schermen.",
+      "labels": [
+        "Ingang van het BestHome-kantoor in Xiamen",
+        "Lounge met een wand van bamboepalen",
+        "Zithoek met bamboepalen en plantenbakken",
+        "Kantoortuin met naturel bamboe borderrand"
+      ]
     },
     "story": {
       "eyebrow": "Hoe het begon",

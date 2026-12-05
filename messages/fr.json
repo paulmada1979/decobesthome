@@ -6236,7 +6236,7 @@
       "eyebrow": "Bienvenue chez BestHome",
       "title": "Une vie plus proche de la nature, livrée par conteneur.",
       "p1": "BestHome est un fournisseur de premier plan de produits naturels en bambou et roseau, aidant les maisons, jardins, pépinières et projets à apporter la chaleur et le calme de la nature à la vie en plein air au quotidien.",
-      "p2": "Depuis notre siège de Xiamen, nous pilotons notre usine en copropriété à Huangshan (Anhui) et travaillons avec des usines partenaires dans l'Anhui et le Guangdong — et nous contrôlons nous-mêmes chaque lot avant le chargement, pour que chaque rouleau, perche et panneau arrive solide, régulier et prêt à poser.",
+      "p2": "BestHome est basé à Xiamen, avec des usines à la source de chaque espèce de bambou — l'Anhui pour le bambou blanc et noir naturel, le Guangdong pour le bambou Tonkin et le bambou fendu. Nous contrôlons nous-mêmes chaque lot avant le chargement, pour que chaque rouleau, perche et panneau arrive solide, régulier et prêt à poser.",
       "ctaStory": "Notre histoire",
       "ctaBrowse": "Parcourir le catalogue",
       "imageAlt": "Un jardin tropical avec une clôture brise-vue en bambou naturel"
@@ -6286,7 +6286,7 @@
       "items": {
         "0": {
           "t": "Au plus près de la source",
-          "d": "Notre usine principale en copropriété dans l'Anhui et nos usines partenaires dans l'Anhui et le Guangdong sont au cœur des régions bambousières ; nous contrôlons nous-mêmes le séchage, le calibrage et la finition."
+          "d": "Chaque espèce de bambou est transformée dans une usine de sa propre région de culture ; nous contrôlons nous-mêmes le séchage, le calibrage et la finition."
         },
         "1": {
           "t": "Vente en gros et OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "À propos de nous",
-      "description": "BestHome fournit bambou, roseau et chaume naturels de Chine — siège à Xiamen, usines dans l'Anhui et le Guangdong. Gros, OEM et projets."
+      "description": "BestHome, basé à Xiamen (Chine), fournit bambou, roseau et chaume naturels issus d'usines à la source de chaque espèce. Gros, OEM et projets."
     },
     "hero": {
       "imageAlt": "Bambou décoratif Moso dans un cadre extérieur",
@@ -6382,7 +6382,7 @@
         },
         "1": {
           "t": "Transformation à la source",
-          "d": "Ébouillantage, séchage, calibrage et finition dans notre usine en copropriété à Huangshan (Anhui) et dans des usines partenaires de l'Anhui et du Guangdong."
+          "d": "Ébouillantage, séchage, calibrage et finition dans des usines à la source de chaque espèce, dans l'Anhui et le Guangdong."
         },
         "2": {
           "t": "Contrôle qualité",
@@ -8695,9 +8695,9 @@
     },
     "intro": {
       "eyebrow": "Qui fabrique votre canisse",
-      "title": "Siège à Xiamen, usines dans l'Anhui et le Guangdong.",
-      "p1": "Notre siège est à Xiamen, ville portuaire de la côte sud-est de la Chine : ventes, planification, documents et expéditions sont tous gérés depuis là. Notre usine principale se trouve à Yuting, près de Huangshan (Anhui), au cœur des forêts de bambou. Elle est détenue en copropriété : notre fondatrice l'a créée en 2017 avec le fabricant de canisses qui y dirige encore la production chaque jour.",
-      "p2": "Pour les bambous qui poussent mieux ailleurs, nous travaillons avec des usines partenaires dans l'Anhui et dans le Guangdong, d'où viennent le bambou Tonkin et le bambou fendu. Nous fixons la spécification de chaque commande et contrôlons nous-mêmes la marchandise avant tout chargement en conteneur.",
+      "title": "Basés à Xiamen, fabrication à la source.",
+      "p1": "BestHome est basé à Xiamen, ville portuaire de la côte sud-est de la Chine : ventes, planification, documents et expéditions sont tous gérés depuis là. Nos produits sont fabriqués à la source — chaque espèce de bambou commerciale est transformée dans une usine de sa région de culture, près des forêts où elle est coupée.",
+      "p2": "Le bambou blanc et le bambou noir naturel sont fabriqués dans l'Anhui, dans notre usine principale de Yuting près de Huangshan — détenue depuis 2017 en copropriété par notre fondatrice et le fabricant de canisses qui y dirige la production chaque jour. Le bambou Tonkin et le bambou fendu sont fabriqués par des usines partenaires du Guangdong, où poussent ces espèces. Nous fixons la spécification de chaque commande et contrôlons nous-mêmes la marchandise avant tout chargement en conteneur.",
       "p3": "L'essentiel du travail se fait encore à la main. Des ouvriers locaux trient, percent et ligaturent les cannes une à une — c'est ce qui permet d'obtenir une canisse en bambou naturel droite, serrée et régulière."
     },
     "stats": {
@@ -8705,6 +8705,17 @@
       "area": "m² d'ateliers et d'entrepôt, plus une cour de stockage du bambou de 2 500 m²",
       "team": "Personnes en production, au contrôle qualité et au bureau export",
       "containers": "Conteneurs 40HC expédiés chaque année"
+    },
+    "office": {
+      "eyebrow": "Notre siège",
+      "title": "Nos bureaux à Xiamen.",
+      "lead": "Ventes, planification, documents et expéditions sont gérés d'ici — dans des bureaux aménagés avec notre propre bambou : murs de perches, bordures et brise-vue naturels.",
+      "labels": [
+        "Entrée des bureaux BestHome à Xiamen",
+        "Salon avec un mur de perches de bambou",
+        "Coin réunion avec perches de bambou et jardinières",
+        "Jardin intérieur avec bordure en bambou naturel"
+      ]
     },
     "story": {
       "eyebrow": "Nos débuts",

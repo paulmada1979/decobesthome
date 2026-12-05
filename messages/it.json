@@ -6228,7 +6228,7 @@
       "eyebrow": "Benvenuto in BestHome",
       "title": "Una vita più vicina alla natura, consegnata per container.",
       "p1": "BestHome è un fornitore di primo piano di prodotti naturali in bambù e canna palustre, che aiuta abitazioni, giardini, vivai e progetti a portare il calore e la calma della natura nella vita all'aperto di ogni giorno.",
-      "p2": "Dalle nostre basi produttive a Xiamen e nell'Anhui, controlliamo l'approvvigionamento, l'essiccazione e la finitura — così ogni rotolo, palo e pannello arriva robusto, uniforme e pronto da installare.",
+      "p2": "Lavoriamo direttamente con la nostra produzione a Huangshan (Anhui) e un piccolo gruppo di laboratori partner, e controlliamo noi stessi ogni lotto prima del carico — così ogni rotolo, palo e pannello arriva robusto, uniforme e pronto da installare.",
       "ctaStory": "La nostra storia",
       "ctaBrowse": "Sfogli il catalogo",
       "imageAlt": "Un giardino tropicale con una recinzione frangivista in bambù naturale"
@@ -6274,11 +6274,11 @@
     "trade": {
       "eyebrow": "Pensato per il commercio",
       "title": "Dalle nostre foreste e dalla nostra fabbrica, direttamente al Suo progetto.",
-      "lead": "Un fornitore integrato verticalmente, pensato per distributori, rivenditori e acquirenti di progetto che necessitano di uniformità, scala e consegne affidabili.",
+      "lead": "Un fornitore diretto dalla fabbrica per distributori, rivenditori e acquirenti di progetti che cercano costanza, volumi e consegne affidabili.",
       "items": {
         "0": {
-          "t": "Lavorazione interna",
-          "d": "Le basi produttive di proprietà nei luoghi d'origine dei prodotti garantiscono il controllo su approvvigionamento, essiccazione e finitura."
+          "t": "Vicini all'origine",
+          "d": "Produzione nelle regioni del bambù di Anhui e Guangdong, con nostri controlli su essiccazione, calibratura e finitura."
         },
         "1": {
           "t": "Vendita all'ingrosso e OEM",
@@ -6320,7 +6320,7 @@
   "about": {
     "meta": {
       "title": "Chi siamo",
-      "description": "BestHome è un fornitore integrato verticalmente di prodotti naturali in bambù, canna palustre e paglia da Xiamen, Cina — impegnato nella qualità, nella sostenibilità e in una fornitura affidabile all'ingrosso e OEM."
+      "description": "BestHome è un fornitore diretto dalla fabbrica di prodotti naturali in bambù, canna e paglia da Xiamen, Cina — impegnato per qualità, sostenibilità e forniture all'ingrosso e OEM affidabili."
     },
     "hero": {
       "imageAlt": "Bambù Moso decorativo in un ambiente esterno",
@@ -6373,8 +6373,8 @@
           "d": "Bambù, canna palustre e salice coltivati e raccolti senza trattamenti chimici."
         },
         "1": {
-          "t": "Lavorazione interna",
-          "d": "Essiccazione, dimensionamento e finitura presso le nostre basi a Xiamen e nell'Anhui."
+          "t": "Lavorazione all'origine",
+          "d": "Bollitura, essiccazione, calibratura e finitura nelle regioni del bambù di Anhui e Guangdong."
         },
         "2": {
           "t": "Controllo qualità",

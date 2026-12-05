@@ -6236,7 +6236,7 @@
       "eyebrow": "Welkom bij BestHome",
       "title": "Een leven dichter bij de natuur, geleverd per container.",
       "p1": "BestHome is een vooraanstaand leverancier van natuurlijke bamboe- en rietproducten en helpt woningen, tuinen, kwekerijen en projecten om de warmte en rust van de natuur in het dagelijkse buitenleven te brengen.",
-      "p2": "Vanuit onze eigen productievestigingen in Xiamen en Anhui beheren wij de inkoop, droging en afwerking — zodat elke rol, paal en paneel robuust, consistent en montageklaar aankomt.",
+      "p2": "We werken rechtstreeks met onze productie in Huangshan, Anhui en een kleine groep partnerwerkplaatsen, en controleren elke partij zelf voordat die geladen wordt — zo komt elke rol, paal en elk paneel stevig, gelijkmatig en klaar voor montage aan.",
       "ctaStory": "Ons verhaal",
       "ctaBrowse": "Bekijk de catalogus",
       "imageAlt": "Een tropische tuin met een natuurlijke bamboe privacyschutting"
@@ -6282,11 +6282,11 @@
     "trade": {
       "eyebrow": "Gemaakt voor de handel",
       "title": "Van onze bossen & fabriek, rechtstreeks naar uw project.",
-      "lead": "Een verticaal geïntegreerde leverancier, gebouwd voor distributeurs, retailers en projectinkopers die consistentie, schaal en betrouwbare levering nodig hebben.",
+      "lead": "Een leverancier direct uit de fabriek, voor distributeurs, retailers en projectkopers die consistentie, volume en betrouwbare levering nodig hebben.",
       "items": {
         "0": {
-          "t": "Verwerking in eigen huis",
-          "d": "Eigen productievestigingen op de herkomstlocaties van de producten betekenen controle over inkoop, droging en afwerking."
+          "t": "Dicht bij de bron",
+          "d": "Productie in de bamboeregio's van Anhui en Guangdong, met onze eigen controle op drogen, sorteren op maat en afwerking."
         },
         "1": {
           "t": "Groothandel & OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "Over ons",
-      "description": "BestHome is een verticaal geïntegreerde leverancier van natuurlijke bamboe-, riet- en rietdakproducten uit Xiamen, China — toegewijd aan kwaliteit, duurzaamheid en betrouwbare groothandels- en OEM-levering."
+      "description": "BestHome levert natuurlijke bamboe-, riet- en rietdakproducten rechtstreeks uit de fabriek, vanuit Xiamen, China — met aandacht voor kwaliteit, duurzaamheid en betrouwbare groothandels- en OEM-levering."
     },
     "hero": {
       "imageAlt": "Decoratief Moso bamboe in een buitenomgeving",
@@ -6381,8 +6381,8 @@
           "d": "Bamboe, riet en wilg, gegroeid en geoogst zonder chemische behandeling."
         },
         "1": {
-          "t": "Verwerking in eigen huis",
-          "d": "Droging, op maat zagen en afwerking in onze eigen vestigingen in Xiamen en Anhui."
+          "t": "Verwerking bij de bron",
+          "d": "Koken, drogen, sorteren op maat en afwerken in de bamboeregio's van Anhui en Guangdong."
         },
         "2": {
           "t": "Kwaliteitscontrole",

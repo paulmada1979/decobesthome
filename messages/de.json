@@ -6236,7 +6236,7 @@
       "eyebrow": "Willkommen bei BestHome",
       "title": "Ein Leben näher an der Natur, geliefert per Container.",
       "p1": "BestHome ist ein führender Lieferant natürlicher Bambus- und Schilfprodukte und hilft Privathaushalten, Gärten, Gärtnereien und Projekten dabei, die Wärme und Ruhe der Natur in den Alltag im Freien zu bringen.",
-      "p2": "Von unseren eigenen Produktionsstandorten in Xiamen und Anhui steuern wir Beschaffung, Trocknung und Veredelung — so kommt jede Rolle, jede Stange und jedes Element robust, gleichmäßig und montagefertig bei Ihnen an.",
+      "p2": "Wir arbeiten direkt mit unserer Produktion in Huangshan, Anhui, und einer kleinen Gruppe von Partnerwerkstätten zusammen und prüfen jede Charge selbst vor der Verladung — so kommt jede Rolle, jede Stange und jedes Element robust, gleichmäßig und montagefertig an.",
       "ctaStory": "Unsere Geschichte",
       "ctaBrowse": "Im Katalog stöbern",
       "imageAlt": "Ein tropischer Garten mit einem natürlichen Bambus-Sichtschutz"
@@ -6282,11 +6282,11 @@
     "trade": {
       "eyebrow": "Für den Handel gemacht",
       "title": "Von unseren Wäldern & Werken direkt zu Ihrem Projekt.",
-      "lead": "Ein vertikal integrierter Lieferant für Händler, Einzelhändler und Projekteinkäufer, die Gleichmäßigkeit, Skalierbarkeit und zuverlässige Lieferung benötigen.",
+      "lead": "Ein Lieferant direkt ab Werk für Händler, Einzelhändler und Projektkunden, die Beständigkeit, Menge und zuverlässige Lieferung brauchen.",
       "items": {
         "0": {
-          "t": "Eigene Verarbeitung",
-          "d": "Eigene Produktionsstandorte an den Ursprungsorten der Produkte bedeuten Kontrolle über Beschaffung, Trocknung und Veredelung."
+          "t": "Nah an der Quelle",
+          "d": "Produktion in den Bambusregionen von Anhui und Guangdong, mit eigener Kontrolle von Trocknung, Sortierung und Verarbeitung."
         },
         "1": {
           "t": "Großhandel & OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "Über uns",
-      "description": "BestHome ist ein vertikal integrierter Lieferant natürlicher Bambus-, Schilf- und Reetprodukte aus Xiamen, China — engagiert für Qualität, Nachhaltigkeit und zuverlässige Großhandels- und OEM-Belieferung."
+      "description": "BestHome liefert natürliche Bambus-, Schilf- und Reetprodukte direkt ab Werk aus Xiamen, China — mit Fokus auf Qualität, Nachhaltigkeit und zuverlässige Großhandels- und OEM-Lieferung."
     },
     "hero": {
       "imageAlt": "Dekorativer Moso-Bambus in einem Außenbereich",
@@ -6381,8 +6381,8 @@
           "d": "Bambus, Schilf und Weide, gewachsen und geerntet ohne chemische Behandlung."
         },
         "1": {
-          "t": "Eigene Verarbeitung",
-          "d": "Trocknung, Zuschnitt und Veredelung an unseren eigenen Standorten in Xiamen und Anhui."
+          "t": "Verarbeitung an der Quelle",
+          "d": "Kochen, Trocknen, Sortieren und Veredeln in den Bambusregionen von Anhui und Guangdong."
         },
         "2": {
           "t": "Qualitätskontrolle",

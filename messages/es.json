@@ -6228,7 +6228,7 @@
       "eyebrow": "Bienvenido a BestHome",
       "title": "Una vida más cerca de la naturaleza, entregada por contenedor.",
       "p1": "BestHome es un proveedor destacado de productos naturales de bambú y junco, que ayuda a hogares, jardines, viveros y proyectos a llevar la calidez y la calma de la naturaleza a la vida cotidiana al aire libre.",
-      "p2": "Desde nuestras propias bases de producción en Xiamen y Anhui, controlamos el abastecimiento, el secado y el acabado — de modo que cada rollo, poste y panel llega robusto, uniforme y listo para instalar.",
+      "p2": "Trabajamos directamente con nuestra producción en Huangshan (Anhui) y un pequeño grupo de talleres asociados, y revisamos nosotros mismos cada lote antes de cargarlo — así cada rollo, poste y panel llega resistente, uniforme y listo para instalar.",
       "ctaStory": "Nuestra historia",
       "ctaBrowse": "Explore el catálogo",
       "imageAlt": "Un jardín tropical con una valla de privacidad de bambú natural"
@@ -6274,11 +6274,11 @@
     "trade": {
       "eyebrow": "Pensado para el comercio",
       "title": "De nuestros bosques y fábrica, directo a su proyecto.",
-      "lead": "Un proveedor integrado verticalmente, concebido para distribuidores, minoristas y compradores de proyectos que necesitan uniformidad, escala y entregas fiables.",
+      "lead": "Un proveedor directo de fábrica para distribuidores, minoristas y compradores de proyectos que necesitan regularidad, volumen y entregas fiables.",
       "items": {
         "0": {
-          "t": "Procesamiento propio",
-          "d": "Nuestras propias bases de producción en los lugares de origen de los productos nos dan control sobre el abastecimiento, el secado y el acabado."
+          "t": "Cerca del origen",
+          "d": "Producción en las regiones de bambú de Anhui y Guangdong, con nuestro propio control del secado, el calibrado y el acabado."
         },
         "1": {
           "t": "Venta al por mayor y OEM",
@@ -6320,7 +6320,7 @@
   "about": {
     "meta": {
       "title": "Sobre nosotros",
-      "description": "BestHome es un proveedor integrado verticalmente de productos naturales de bambú, junco y techo de paja de Xiamen, China — comprometido con la calidad, la sostenibilidad y un suministro fiable al por mayor y OEM."
+      "description": "BestHome es un proveedor directo de fábrica de productos naturales de bambú, junco y paja desde Xiamen, China — comprometido con la calidad, la sostenibilidad y un suministro mayorista y OEM fiable."
     },
     "hero": {
       "imageAlt": "Bambú decorativo Moso en un entorno exterior",
@@ -6373,8 +6373,8 @@
           "d": "Bambú, junco y mimbre cultivados y cosechados sin tratamiento químico."
         },
         "1": {
-          "t": "Procesamiento propio",
-          "d": "Secado, dimensionado y acabado en nuestras propias bases de Xiamen y Anhui."
+          "t": "Procesado en origen",
+          "d": "Cocción, secado, calibrado y acabado en las regiones de bambú de Anhui y Guangdong."
         },
         "2": {
           "t": "Control de calidad",

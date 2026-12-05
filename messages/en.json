@@ -6243,7 +6243,7 @@
       "eyebrow": "Welcome to BestHome",
       "title": "A life closer to nature, delivered by the container.",
       "p1": "BestHome is a premier supplier of natural bamboo and reed products, helping homes, gardens, nurseries and projects bring the warmth and calm of nature into everyday outdoor living.",
-      "p2": "From our own production bases in Xiamen and Anhui, we control sourcing, drying and finishing — so every roll, pole and panel arrives robust, consistent and ready to install.",
+      "p2": "We work directly with our production in Huangshan, Anhui and a small group of partner workshops, and check every batch ourselves before it is loaded — so every roll, pole and panel arrives robust, consistent and ready to install.",
       "ctaStory": "Our story",
       "ctaBrowse": "Browse the catalog",
       "imageAlt": "A tropical garden with a natural bamboo privacy fence"
@@ -6289,11 +6289,11 @@
     "trade": {
       "eyebrow": "Built for trade",
       "title": "From our forests & factory, straight to your project.",
-      "lead": "A vertically integrated supplier built for distributors, retailers and project buyers who need consistency, scale and reliable delivery.",
+      "lead": "A factory-direct supplier built for distributors, retailers and project buyers who need consistency, scale and reliable delivery.",
       "items": {
         "0": {
-          "t": "In-house processing",
-          "d": "Own production bases at the product origins mean control over sourcing, drying and finishing."
+          "t": "Close to the source",
+          "d": "Production in the bamboo regions of Anhui and Guangdong, with our own checks on drying, sizing and finishing."
         },
         "1": {
           "t": "Wholesale & OEM",
@@ -6335,7 +6335,7 @@
   "about": {
     "meta": {
       "title": "About us",
-      "description": "BestHome is a vertically integrated supplier of natural bamboo, reed and thatch products from Xiamen, China — committed to quality, sustainability and reliable wholesale and OEM supply."
+      "description": "BestHome is a factory-direct supplier of natural bamboo, reed and thatch products from Xiamen, China — committed to quality, sustainability and reliable wholesale and OEM supply."
     },
     "hero": {
       "imageAlt": "Decorative Moso bamboo in an outdoor setting",
@@ -6388,8 +6388,8 @@
           "d": "Bamboo, reed and willow grown and harvested without chemical treatment."
         },
         "1": {
-          "t": "In-house processing",
-          "d": "Drying, sizing and finishing at our own bases in Xiamen and Anhui."
+          "t": "Processing at the source",
+          "d": "Boiling, drying, sizing and finishing in the bamboo regions of Anhui and Guangdong."
         },
         "2": {
           "t": "Quality control",

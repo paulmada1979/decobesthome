@@ -6236,7 +6236,7 @@
       "eyebrow": "Bienvenue chez BestHome",
       "title": "Une vie plus proche de la nature, livrée par conteneur.",
       "p1": "BestHome est un fournisseur de premier plan de produits naturels en bambou et roseau, aidant les maisons, jardins, pépinières et projets à apporter la chaleur et le calme de la nature à la vie en plein air au quotidien.",
-      "p2": "Depuis nos propres sites de production à Xiamen et Anhui, nous maîtrisons l'approvisionnement, le séchage et la finition — afin que chaque rouleau, poteau et panneau arrive robuste, homogène et prêt à poser.",
+      "p2": "Nous travaillons directement avec notre production à Huangshan (Anhui) et un petit groupe d'ateliers partenaires, et contrôlons nous-mêmes chaque lot avant le chargement — pour que chaque rouleau, perche et panneau arrive solide, régulier et prêt à poser.",
       "ctaStory": "Notre histoire",
       "ctaBrowse": "Parcourir le catalogue",
       "imageAlt": "Un jardin tropical avec une clôture brise-vue en bambou naturel"
@@ -6282,11 +6282,11 @@
     "trade": {
       "eyebrow": "Conçu pour le négoce",
       "title": "De nos forêts et de notre usine, directement à votre projet.",
-      "lead": "Un fournisseur intégré verticalement, conçu pour les distributeurs, détaillants et acheteurs de projets qui ont besoin d'homogénéité, d'échelle et d'une livraison fiable.",
+      "lead": "Un fournisseur en direct d'usine pour les distributeurs, détaillants et acheteurs de projets qui ont besoin de régularité, de volume et de livraisons fiables.",
       "items": {
         "0": {
-          "t": "Transformation en interne",
-          "d": "Nos propres sites de production sur les lieux d'origine des produits nous donnent la maîtrise de l'approvisionnement, du séchage et de la finition."
+          "t": "Au plus près de la source",
+          "d": "Production dans les régions bambousières de l'Anhui et du Guangdong, avec nos propres contrôles du séchage, du calibrage et de la finition."
         },
         "1": {
           "t": "Vente en gros et OEM",
@@ -6328,7 +6328,7 @@
   "about": {
     "meta": {
       "title": "À propos de nous",
-      "description": "BestHome est un fournisseur intégré verticalement de produits naturels en bambou, roseau et chaume basé à Xiamen, en Chine — engagé envers la qualité, la durabilité et un approvisionnement fiable en gros et en OEM."
+      "description": "BestHome fournit en direct d'usine des produits naturels en bambou, roseau et chaume depuis Xiamen, en Chine — avec un engagement pour la qualité, la durabilité et un approvisionnement fiable en gros et OEM."
     },
     "hero": {
       "imageAlt": "Bambou décoratif Moso dans un cadre extérieur",
@@ -6381,8 +6381,8 @@
           "d": "Du bambou, du roseau et de l'osier cultivés et récoltés sans traitement chimique."
         },
         "1": {
-          "t": "Transformation en interne",
-          "d": "Séchage, calibrage et finition sur nos propres sites à Xiamen et Anhui."
+          "t": "Transformation à la source",
+          "d": "Ébouillantage, séchage, calibrage et finition dans les régions bambousières de l'Anhui et du Guangdong."
         },
         "2": {
           "t": "Contrôle qualité",

@@ -155,14 +155,16 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
   transition:box-shadow .3s, background .3s; }
 .site-header.scrolled{ box-shadow:0 6px 24px -16px rgba(35,42,31,.4); background:rgba(246,243,236,.95); }
 .nav{ display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:74px; }
+.brand{ flex-shrink:0; }
 .brand img{ height:30px; width:auto; }
 .nav-links{ display:flex; align-items:center; gap:4px; list-style:none; margin:0; padding:0; }
 .nav-links > li > a, .nav-trigger{
   display:inline-flex; align-items:center; gap:.4em;
   font-size:.92rem; font-weight:500; color:var(--ink);
   padding:.6em .9em; border-radius:8px; background:none; border:none;
-  transition:color .25s, background .25s;
+  transition:color .25s, background .25s; white-space:nowrap;
 }
+@media(max-width:1320px){ .nav-links > li > a, .nav-trigger{ padding:.6em .55em; font-size:.88rem; } }
 .nav-links > li > a:hover, .nav-trigger:hover{ color:var(--leaf-deep); background:rgba(132,190,69,.10); }
 .nav-trigger .chev{ transition:transform .3s var(--ease); }
 .nav-actions{ display:flex; align-items:center; gap:14px; }
@@ -241,7 +243,7 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
 .drawer-brochure .t{ display:block; font-weight:600; font-size:.98rem; }
 .drawer-brochure .d{ display:block; margin-top:2px; font-size:.78rem; color:var(--ink-soft); }
 
-@media(max-width:980px){
+@media(max-width:1180px){
   .nav-links, .nav-actions .desk{ display:none; }
   .burger{ display:flex; }
 }

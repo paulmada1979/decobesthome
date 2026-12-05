@@ -466,11 +466,11 @@
             },
             {
               "k": "Pedido mínimo y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "about": {
@@ -540,7 +540,7 @@
                 "h3": "Suministro al por mayor, marca propia y envío"
               },
               {
-                "p": "Nuestras vallas de bambú se envían desde Xiamen (China) en contenedores completos para importadores y cadenas de distribución. Las cantidades mínimas de pedido son negociables y aceptamos pedidos con marca propia: sus propias etiquetas, códigos de barras, embalajes y medidas de rollo. Indíquenos los productos, medidas y cantidades que necesita y le enviaremos un presupuesto con los detalles de embalaje."
+                "p": "Nuestras vallas de bambú se envían desde Shanghái (China) en contenedores completos para importadores y cadenas de distribución. El pedido mínimo es un contenedor de 20GP o 40HQ, en el que pueden combinarse distintos productos. Aceptamos pedidos con marca propia: sus propias etiquetas, códigos de barras, embalajes y medidas de rollo. Indíquenos los productos, medidas y cantidades que necesita y le enviaremos un presupuesto con los detalles de embalaje."
               },
               {
                 "h3": "Un material natural y sostenible"
@@ -671,11 +671,11 @@
             },
             {
               "k": "Pedido mínimo y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "about": {
@@ -740,7 +740,7 @@
                 "h3": "Suministro al por mayor y marca propia"
               },
               {
-                "p": "Suministramos paneles de bambú a importadores, centros de jardinería y mayoristas de paisajismo, con carga en Xiamen (China). Las cantidades mínimas de pedido son negociables y los paneles pueden embalarse y etiquetarse con su propia marca. Indíquenos los estilos, medidas y cantidades que busca y le responderemos con un presupuesto y los detalles de embalaje."
+                "p": "Suministramos paneles de bambú a importadores, centros de jardinería y mayoristas de paisajismo, con carga en Shanghái (China). El pedido mínimo es un contenedor de 20GP o 40HQ, y los paneles pueden combinarse con rollos de valla de bambú para completarlo. Los paneles pueden embalarse y etiquetarse con su propia marca. Indíquenos los estilos, medidas y cantidades que busca y le responderemos con un presupuesto y los detalles de embalaje."
               }
             ]
           },
@@ -2930,20 +2930,20 @@
           "lead": "Embalaje estándar de exportación y de venta al público para rollos de valla de bambú, celosías y bordura — o indíquenos su propia especificación y embalamos bajo pedido.",
           "options": [
             {
-              "t": "Bolsa de plástico o film retráctil",
-              "d": "Cada rollo envuelto individualmente para mantenerlo limpio y ordenado en el lineal."
+              "t": "Bolsa tejida impresa",
+              "d": "Cada rollo en una bolsa tejida blanca, impresa con su texto o logotipo."
             },
             {
-              "t": "Fardos",
-              "d": "Rollos atados juntos en fardos para cargar el contenedor de forma eficiente."
+              "t": "Bolsa con ventana y hoja a color",
+              "d": "Una bolsa con asa, ventana e inserto a color, lista para el lineal."
             },
             {
-              "t": "Etiqueta, inserto o código de barras",
-              "d": "Su propia etiqueta impresa, inserto a color o código de barras — listo para la venta al público."
+              "t": "Sin bolsa, extremos envueltos en film",
+              "d": "Rollos sin bolsa, con ambos extremos envueltos en film con impresión, hoja a color o etiqueta colgante."
             },
             {
-              "t": "Cajas de cartón o palés",
-              "d": "Cajas de cartón de exportación o cargas paletizadas bajo pedido."
+              "t": "Sus etiquetas y códigos de barras",
+              "d": "Sus propias etiquetas, códigos de barras o etiquetas colgantes. Mejor precio unitario a partir de 500 unidades por tamaño."
             }
           ]
         },
@@ -2993,7 +2993,7 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre de hierro galvanizado (cañas gigantes: alambre, pértiga de bambú o hilo de nailon)"
+              "v": "Alambre galvanizado, Ø 1,6 mm, 3–4 hilos (cañas gigantes: alambre, pértiga de bambú o hilo de nailon)"
             },
             {
               "k": "Acabado",
@@ -3008,12 +3008,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Peso del rollo",
+              "v": "Ø 25–28 mm: ≈ 10,5 kg (1,0 × 1,8 m) · ≈ 15,5 kg (1,5 × 1,8 m) · ≈ 23,5 kg (1,8 × 1,8 m) · ≈ 27 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -3145,7 +3153,7 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre galvanizado"
+              "v": "Alambre galvanizado, Ø 1,6 mm · 3 hilos hasta 1,0 m de altura, 4 por encima"
             },
             {
               "k": "Tamaños de rollo",
@@ -3156,12 +3164,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Peso del rollo",
+              "v": "Ø 25–28 mm: ≈ 10,7 kg (1,0 × 1,8 m) · ≈ 15,4 kg (1,5 × 1,8 m) · ≈ 21,4 kg (1,8 × 1,8 m) · ≈ 25,3 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -3293,7 +3309,7 @@
             },
             {
               "k": "Calidades",
-              "v": "Marrón camello, Ø 20–30 mm · oscuro económico, Ø 10–20 mm"
+              "v": "Marrón camello (carbonizado claro), Ø 20–30 mm · oscuro económico (también carbonizado), Ø 10–20 mm · Ø 30–35, 40–60 y 50–70 mm bajo pedido"
             },
             {
               "k": "Acabado",
@@ -3301,7 +3317,7 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre galvanizado"
+              "v": "Alambre galvanizado, Ø 1,6 mm · 3 hilos hasta 1,0 m de altura, 4 por encima"
             },
             {
               "k": "Tamaños de rollo",
@@ -3312,12 +3328,16 @@
               "v": "≈ 2.300 m² (marrón camello 20–30 mm) · ≈ 2.600 m² (oscuro económico 10–20 mm)"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -3409,7 +3429,7 @@
             },
             {
               "q": "¿Pueden fabricar tamaños a medida o embalaje con marca propia?",
-              "a": "Sí. Además de los siete tamaños estándar, fabricamos alturas y anchuras a medida y embalamos con sus propias etiquetas, insertos o códigos de barras. El MOQ es negociable."
+              "a": "Sí. Además de los siete tamaños estándar, fabricamos alturas y anchuras a medida y embalamos con sus propias etiquetas, insertos o códigos de barras. El MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
@@ -3455,7 +3475,7 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre galvanizado"
+              "v": "Alambre galvanizado, Ø 1,6 mm · 3 hilos hasta 1,0 m de altura, 4 por encima"
             },
             {
               "k": "Tamaños de rollo",
@@ -3466,12 +3486,16 @@
               "v": "≈ 2.300 m²"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -3565,18 +3589,18 @@
             },
             {
               "q": "¿Puedo mezclar caoba con otros colores en un mismo pedido?",
-              "a": "Sí. La caoba usa los mismos tamaños de rollo que nuestros rollos natural, negro y carbonizado, por lo que un contenedor mixto es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es negociable."
+              "a": "Sí. La caoba usa los mismos tamaños de rollo que nuestros rollos natural, negro y carbonizado, por lo que un contenedor mixto es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Valla de bambú natural semicircular",
           "metaTitle": "Valla de bambú semicircular en rollo — Mayorista",
-          "cardDesc": "Cañas gigantes de 40–50 mm partidas por la mitad — más planas, más ligeras, más por caja.",
+          "cardDesc": "Cañas gigantes de 40–60 mm partidas por la mitad — más planas, más ligeras, más por caja.",
           "eyebrow": "Cañas gigantes · Semicircular",
-          "pill": "Bambú gigante partido · Ø 40–50 mm",
-          "lead": "Cañas de bambú natural gigantes de 40–50 mm partidas a lo largo, con el lado redondeado hacia fuera — el aspecto del bambú gigante en un rollo más plano y ligero.",
-          "desc": "Partir el bambú gigante por la mitad conserva el aspecto atrevido y contundente de las cañas de 40–50 mm vistas de frente, a la vez que reduce a la mitad el grosor del rollo. El resultado se apoya más plano contra una valla y se embala con mucha más eficiencia: unos 2.600–2.800 m² por 40HC.",
+          "pill": "Bambú gigante partido · Ø 40–60 mm",
+          "lead": "Cañas de bambú natural gigantes de 40–60 mm partidas a lo largo, con el lado redondeado hacia fuera — el aspecto del bambú gigante en un rollo más plano y ligero.",
+          "desc": "Partir el bambú gigante por la mitad conserva el aspecto atrevido y contundente de las cañas de 40–60 mm vistas de frente, a la vez que reduce a la mitad el grosor del rollo. El resultado se apoya más plano contra una valla y se embala con mucha más eficiencia: unos 2.600–2.800 m² por 40HC.",
           "facts": [
             {
               "k": "Caña",
@@ -3584,7 +3608,7 @@
             },
             {
               "k": "Diámetro",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Formato",
@@ -3603,7 +3627,7 @@
             },
             {
               "k": "Diámetro de la caña",
-              "v": "40–50 mm (semicircular)"
+              "v": "40–60 mm (semicircular)"
             },
             {
               "k": "Cara",
@@ -3611,28 +3635,36 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre galvanizado"
+              "v": "Alambre galvanizado, Ø 1,6 mm · 3 hilos hasta 1,0 m de altura, 4 por encima"
             },
             {
               "k": "Tamaños de rollo",
-              "v": "Ancho 1,8 m × Alto 1,0 · 1,5 · 1,8 m · a medida bajo pedido"
+              "v": "Ancho 1,8 m × Alto 1,0 · 1,5 · 1,8 · 2,0 m · a medida bajo pedido"
             },
             {
               "k": "Por 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Peso del rollo",
+              "v": "≈ 9,2 kg (1,0 × 1,8 m) · ≈ 14,2 kg (1,5 × 1,8 m) · ≈ 18,8 kg (1,8 × 1,8 m) · ≈ 23,7 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Tres alturas estándar, todas de 1,8 m de ancho.",
+            "lead": "Cuatro alturas estándar, todas de 1,8 m de ancho.",
             "cols": [
               "Alto",
               "Ancho",
@@ -3653,6 +3685,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Otras alturas y anchuras bajo pedido."
@@ -3662,7 +3699,7 @@
             "title": "Bambú gigante, partido para un rollo más plano",
             "body": [
               {
-                "p": "Nuestra valla de bambú natural semicircular parte de cañas de bambú gigante de 40–50 mm. Cada caña se parte por la mitad a lo largo y las mitades se alinean con el lado redondeado hacia fuera. Vista de frente, la valla parece un muro de cañas grandes y redondas; por detrás es plana, de modo que se ajusta bien a una valla o muro existente. Es bambú amarillo natural, con la variación de color y de veta que le es propia."
+                "p": "Nuestra valla de bambú natural semicircular parte de cañas de bambú gigante de 40–60 mm. Cada caña se parte por la mitad a lo largo y las mitades se alinean con el lado redondeado hacia fuera. Vista de frente, la valla parece un muro de cañas grandes y redondas; por detrás es plana, de modo que se ajusta bien a una valla o muro existente. Es bambú amarillo natural, con la variación de color y de veta que le es propia."
               },
               {
                 "p": "Partir las cañas también reduce a la mitad el grosor del rollo. Eso hace la pantalla más ligera de manejar y mucho más compacta de transportar — unos 2.600–2.800 m² por contenedor de 40HC, frente a unos 2.100–2.400 m² de nuestros rollos de valla de bambú redondos."
@@ -3684,7 +3721,7 @@
           "faq": [
             {
               "q": "¿Qué significa «semicircular»?",
-              "a": "Cada caña de bambú gigante de 40–50 mm se parte por la mitad a lo largo. Las mitades se unen con alambre una junto a otra con el lado redondeado hacia fuera, de modo que el frente parece de cañas enteras y la parte trasera es plana."
+              "a": "Cada caña de bambú gigante de 40–60 mm se parte por la mitad a lo largo. Las mitades se unen con alambre una junto a otra con el lado redondeado hacia fuera, de modo que el frente parece de cañas enteras y la parte trasera es plana."
             },
             {
               "q": "¿Por qué la cantidad por contenedor es mayor que con los rollos redondos?",
@@ -3692,7 +3729,7 @@
             },
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Los rollos estándar tienen 1,8 m de ancho y alturas de 1,0, 1,5 y 1,8 m. Otros tamaños pueden fabricarse bajo pedido."
+              "a": "Los rollos estándar tienen 1,8 m de ancho y alturas de 1,0, 1,5, 1,8 y 2,0 m. Otros tamaños pueden fabricarse bajo pedido."
             },
             {
               "q": "¿Cómo se coloca?",
@@ -3705,9 +3742,9 @@
           "metaTitle": "Valla de bambú negro semicircular — Cañas gigantes",
           "cardDesc": "Cañas gigantes de bambú negro natural partidas por la mitad para una pantalla oscura y atrevida.",
           "eyebrow": "Cañas gigantes · Negro natural",
-          "pill": "Bambú negro natural partido · Ø 40–50 mm",
+          "pill": "Bambú negro natural partido · Ø 40–60 mm",
           "lead": "Bambú negro natural gigante partido por la mitad, con el lado redondeado hacia fuera — una valla de bambú negro atrevida y oscura que queda plana y se envía a razón de unos 2.600–2.800 m² por 40HC.",
-          "desc": "La valla más oscura y atrevida de la serie de bambú. Las cañas negras naturales gigantes de 40–50 mm se parten a lo largo y se unen con alambre con el lado redondeado hacia fuera, combinando la escala de las cañas gigantes con el color oscuro propio del bambú — sin pintura ni tinte.",
+          "desc": "La valla más oscura y atrevida de la serie de bambú. Las cañas negras naturales gigantes de 40–60 mm se parten a lo largo y se unen con alambre con el lado redondeado hacia fuera, combinando la escala de las cañas gigantes con el color oscuro propio del bambú — sin pintura ni tinte.",
           "facts": [
             {
               "k": "Caña",
@@ -3719,7 +3756,7 @@
             },
             {
               "k": "Diámetro",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Por 40HC",
@@ -3734,7 +3771,7 @@
             },
             {
               "k": "Diámetro de la caña",
-              "v": "40–50 mm (semicircular)"
+              "v": "40–60 mm (semicircular)"
             },
             {
               "k": "Color",
@@ -3742,28 +3779,36 @@
             },
             {
               "k": "Atado",
-              "v": "Alambre galvanizado"
+              "v": "Alambre galvanizado, Ø 1,6 mm · 3 hilos hasta 1,0 m de altura, 4 por encima"
             },
             {
               "k": "Tamaños de rollo",
-              "v": "Ancho 1,8 m × Alto 1,0 · 1,5 · 1,8 m · a medida bajo pedido"
+              "v": "Ancho 1,8 m × Alto 1,0 · 1,5 · 1,8 · 2,0 m · a medida bajo pedido"
             },
             {
               "k": "Por 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Peso del rollo",
+              "v": "≈ 8,9 kg (1,0 × 1,8 m) · ≈ 13,8 kg (1,5 × 1,8 m) · ≈ 15,3 kg (1,8 × 1,8 m) · ≈ 18,1 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Tres alturas estándar, todas de 1,8 m de ancho — igual que el semicircular natural.",
+            "lead": "Cuatro alturas estándar, todas de 1,8 m de ancho — igual que el semicircular natural.",
             "cols": [
               "Alto",
               "Ancho",
@@ -3784,6 +3829,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Otras alturas y anchuras bajo pedido; los rollos semicirculares naturales y negros pueden compartir contenedor."
@@ -3793,7 +3843,7 @@
             "title": "Cañas grandes, color oscuro, reverso plano",
             "body": [
               {
-                "p": "Esta es nuestra valla semicircular fabricada con bambú negro natural. Las cañas gigantes de 40–50 mm se parten por la mitad a lo largo y después se unen con alambre una junto a otra con el lado redondeado hacia fuera. El frente muestra un ritmo marcado de cañas grandes y oscuras; el reverso plano permite que la pantalla quede pegada a una valla o a un muro. Partir las cañas también hace el rollo más delgado, más ligero de manejar y más compacto de transportar que las cañas enteras del mismo tamaño."
+                "p": "Esta es nuestra valla semicircular fabricada con bambú negro natural. Las cañas gigantes de 40–60 mm se parten por la mitad a lo largo y después se unen con alambre una junto a otra con el lado redondeado hacia fuera. El frente muestra un ritmo marcado de cañas grandes y oscuras; el reverso plano permite que la pantalla quede pegada a una valla o a un muro. Partir las cañas también hace el rollo más delgado, más ligero de manejar y más compacto de transportar que las cañas enteras del mismo tamaño."
               },
               {
                 "p": "El color es el propio del bambú. El bambú negro natural se oscurece al crecer, por lo que no hay recubrimiento que se descascarille, y cada caña presenta una ligera variación, del negro intenso al negro parduzco. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
@@ -3824,7 +3874,7 @@
             },
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Los rollos estándar tienen 1,8 m de ancho y alturas de 1,0, 1,5 y 1,8 m; la altura de 1,8 m es la más cercana a una pantalla de 6 pies. Otros tamaños, bajo pedido."
+              "a": "Los rollos estándar tienen 1,8 m de ancho y alturas de 1,0, 1,5, 1,8 y 2,0 m; la altura de 1,8 m es la más cercana a una pantalla de 6 pies. Otros tamaños, bajo pedido."
             },
             {
               "q": "¿Cuánto cabe en un contenedor?",
@@ -3832,7 +3882,7 @@
             },
             {
               "q": "¿Puedo pedir semicircular natural y negro juntos?",
-              "a": "Sí. Ambos comparten los mismos tamaños y el mismo rendimiento por contenedor, por lo que puede mezclarlos en una misma carga. El embalaje con marca propia es bienvenido y el MOQ es negociable."
+              "a": "Sí. Ambos comparten los mismos tamaños y el mismo rendimiento por contenedor, por lo que puede mezclarlos en una misma carga. El embalaje con marca propia es bienvenido y el MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
@@ -3889,12 +3939,16 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -3980,7 +4034,7 @@
             },
             {
               "q": "¿Pueden embalarla para la venta al público?",
-              "a": "Sí. Embalamos según su especificación, incluidas sus propias etiquetas, códigos de barras e insertos. Al plegarse, la celosía se embala de forma compacta para el transporte y la exposición. El MOQ es negociable."
+              "a": "Sí. Embalamos según su especificación, incluidas sus propias etiquetas, códigos de barras e insertos. Al plegarse, la celosía se embala de forma compacta para el transporte y la exposición. El MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
@@ -4037,12 +4091,16 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4128,7 +4186,7 @@
             },
             {
               "q": "¿Puedo pedir celosía natural y negra juntas?",
-              "a": "Sí. Comparten los mismos tamaños, por lo que un pedido mixto o una exposición en tienda en dos colores es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es negociable."
+              "a": "Sí. Comparten los mismos tamaños, por lo que un pedido mixto o una exposición en tienda en dos colores es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
@@ -4137,13 +4195,13 @@
           "metaTitle": "Bordura de bambú natural en rollo — Mayorista",
           "cardDesc": "Bordura de bambú en rollo para parterres, de 20–45 cm de altura, que se adapta a cualquier forma.",
           "eyebrow": "Bordura de jardín · Amarillo natural",
-          "pill": "Bambú natural · cañas de 35/40 mm",
-          "lead": "Bordura de bambú en rollo con cañas naturales de 35/40 mm sobre alambre galvanizado oculto — se adapta a cualquier curva en parterres, césped y caminos. De 20–45 cm de altura.",
+          "pill": "Bambú natural · cañas de 35–40 mm",
+          "lead": "Bordura de bambú en rollo con cañas naturales de 35–40 mm sobre alambre galvanizado oculto — se adapta a cualquier curva en parterres, césped y caminos. De 20–45 cm de altura.",
           "desc": "Una bordura de bambú natural que delimita parterres, césped y caminos. Las cañas se cortan y se cierran en los nudos, se taladran y se enhebran en alambre galvanizado oculto, de modo que el rollo se adapta a líneas rectas o curvas. Cinco alturas y cinco anchos cubren la mayoría de trabajos de jardín.",
           "facts": [
             {
               "k": "Caña",
-              "v": "Bambú amarillo natural, 35/40 mm"
+              "v": "Bambú amarillo natural, 35–40 mm"
             },
             {
               "k": "Remates",
@@ -4166,7 +4224,7 @@
             },
             {
               "k": "Diámetro de la caña",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construcción",
@@ -4185,12 +4243,20 @@
               "v": "Carbonizada, mismos tamaños"
             },
             {
+              "k": "Peso del rollo",
+              "v": "≈ 6,75 kg por rollo (Alto 45 cm × Ancho 2 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4229,7 +4295,7 @@
             "title": "Una bordura de bambú que sigue cualquier línea",
             "body": [
               {
-                "p": "Nuestra bordura de bambú natural se fabrica con cañas amarillas naturales de 35/40 mm. Cada caña se corta en un nudo, de modo que el remate queda cerrado de forma natural, y después se taladra y se enhebra en alambre galvanizado que discurre oculto dentro de las cañas. En la cara solo se ve bambú."
+                "p": "Nuestra bordura de bambú natural se fabrica con cañas amarillas naturales de 35–40 mm. Cada caña se corta en un nudo, de modo que el remate queda cerrado de forma natural, y después se taladra y se enhebra en alambre galvanizado que discurre oculto dentro de las cañas. En la cara solo se ve bambú."
               },
               {
                 "p": "Como las cañas van enhebradas y no fijadas a un travesaño, el rollo se curva con libertad. Sigue un borde de camino recto con la misma facilidad que un parterre curvo o el alcorque redondo de un árbol, y los anchos de 100 a 200 cm permiten colocarlo en tramos largos y unidos. Las alturas menores forman un borde de césped limpio junto al que puede pasar un cortacésped; las alturas de 40 y 45 cm sujetan la tierra en bancales y parterres."
@@ -4278,13 +4344,13 @@
           "metaTitle": "Bordura de bambú negro en rollo — Mayorista",
           "cardDesc": "Bordura de bambú negro natural sobre alambre oculto — una línea oscura y nítida.",
           "eyebrow": "Bordura de jardín · Negro natural",
-          "pill": "Bambú negro natural · 35/40 mm",
+          "pill": "Bambú negro natural · 35–40 mm",
           "lead": "Bordura de bambú en cañas negras naturales, cerradas en los nudos y enhebradas en alambre galvanizado oculto. Se adapta a la forma; de 20–45 cm de altura.",
           "desc": "Un borde oscuro y nítido para parterres, césped y caminos. Las cañas negras naturales se cortan en los nudos, se taladran y se enhebran en alambre galvanizado oculto para que el rollo se adapte a cualquier línea. También se fabrica una versión carbonizada en los mismos tamaños.",
           "facts": [
             {
               "k": "Caña",
-              "v": "Bambú negro natural, 35/40 mm"
+              "v": "Bambú negro natural, 35–40 mm"
             },
             {
               "k": "Color",
@@ -4307,7 +4373,7 @@
             },
             {
               "k": "Diámetro de la caña",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Color",
@@ -4326,12 +4392,20 @@
               "v": "Carbonizada, mismos tamaños"
             },
             {
+              "k": "Peso del rollo",
+              "v": "≈ 7,25 kg por rollo (Alto 45 cm × Ancho 2 m)"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4370,7 +4444,7 @@
             "title": "Un borde de bambú oscuro y nítido",
             "body": [
               {
-                "p": "Esta bordura de bambú usa cañas negras naturales de 35/40 mm. Cada una se corta en un nudo para que el remate quede cerrado, y después se taladra y se enhebra en alambre galvanizado que discurre oculto dentro de las cañas. El color oscuro es el propio del bambú, así que no hay pintura que se roce al colocar la bordura en tierra o grava."
+                "p": "Esta bordura de bambú usa cañas negras naturales de 35–40 mm. Cada una se corta en un nudo para que el remate quede cerrado, y después se taladra y se enhebra en alambre galvanizado que discurre oculto dentro de las cañas. El color oscuro es el propio del bambú, así que no hay pintura que se roce al colocar la bordura en tierra o grava."
               },
               {
                 "p": "La construcción enhebrada permite que el rollo se curve con libertad, por lo que sigue parterres curvos, círculos de árboles y caminos sinuosos con tanta facilidad como los bordes rectos. Los anchos de 100 a 200 cm pueden unirse de extremo a extremo para tramos largos, y las cinco alturas cubren desde un borde bajo de césped hasta el límite de un bancal."
@@ -4379,7 +4453,7 @@
                 "h3": "Negro natural o carbonizado"
               },
               {
-                "p": "Junto al negro natural fabricamos bordura carbonizada en los mismos tamaños. Las cañas carbonizadas reciben un tratamiento térmico que da un tono marrón cálido que atraviesa toda la caña — una alternativa más suave al negro. Ambas se fabrican con las mismas cañas de 35/40 mm, remates cerrados y alambre galvanizado oculto."
+                "p": "Junto al negro natural fabricamos bordura carbonizada en los mismos tamaños. Las cañas carbonizadas reciben un tratamiento térmico que da un tono marrón cálido que atraviesa toda la caña — una alternativa más suave al negro. Ambas se fabrican con las mismas cañas de 35–40 mm, remates cerrados y alambre galvanizado oculto."
               },
               {
                 "h3": "Aplicaciones"
@@ -4419,13 +4493,13 @@
           "metaTitle": "Bordura de bambú con pies — Borde escalonado",
           "cardDesc": "Borde de bambú de remate escalonado sobre estacas — se clava en el suelo, sin fijaciones.",
           "eyebrow": "Bordura de jardín · Autoportante",
-          "pill": "Bambú natural · 35/40 mm",
+          "pill": "Bambú natural · 35–40 mm",
           "lead": "Bordura de bambú natural con línea superior escalonada, apoyada en estacas de bambú que se clavan directamente en el suelo — sin zanja y sin necesidad de fijaciones.",
           "desc": "Cada tramo se apoya en pies de bambú: clave las estacas en el suelo y la bordura se sostiene sola. La línea superior escalonada da un borde decorativo y rítmico, en cinco escalones de altura de 15/20 cm a 55/60 cm.",
           "facts": [
             {
               "k": "Caña",
-              "v": "Bambú amarillo natural, 35/40 mm"
+              "v": "Bambú amarillo natural, 35–40 mm"
             },
             {
               "k": "Línea superior",
@@ -4448,7 +4522,7 @@
             },
             {
               "k": "Diámetro de la caña",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construcción",
@@ -4460,19 +4534,23 @@
             },
             {
               "k": "Fijación",
-              "v": "Estacas de bambú (pies) — sin necesidad de fijaciones"
+              "v": "Estacas de bambú (pies), 10–15 cm bajo tierra — sin necesidad de fijaciones"
             },
             {
               "k": "Tamaños",
               "v": "Ancho 100–200 cm × Alto 15/20–55/60 cm"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4511,7 +4589,7 @@
             "title": "Una bordura que se sostiene sobre sus propios pies",
             "body": [
               {
-                "p": "Esta bordura de bambú está construida con cañas amarillas naturales de 35/40 mm, cerradas en los nudos y enhebradas en alambre galvanizado oculto, igual que nuestra bordura en rollo. La diferencia está debajo: algunas cañas se prolongan por debajo de la bordura como estacas de bambú, o pies. Clávelas en el suelo y el tramo se sostiene firmemente por sí solo."
+                "p": "Esta bordura de bambú está construida con cañas amarillas naturales de 35–40 mm, cerradas en los nudos y enhebradas en alambre galvanizado oculto, igual que nuestra bordura en rollo. La diferencia está debajo: algunas cañas se prolongan por debajo de la bordura como estacas de bambú, o pies. Clávelas en el suelo y el tramo se sostiene firmemente por sí solo."
               },
               {
                 "p": "La línea superior es escalonada y alterna dos alturas, lo que da al borde un ritmo animado en lugar de una línea plana. Las alturas van en cinco escalones, desde 15/20 cm, un borde bajo de césped, hasta 55/60 cm, que funciona como una pequeña valla decorativa alrededor de parterres o de un huerto. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
@@ -4531,14 +4609,14 @@
                 "h3": "Cómo se compara"
               },
               {
-                "p": "Nuestros rollos de bordura natural y negra natural tienen la parte superior nivelada y se colocan en una zanja poco profunda, lo que da una línea continua a ras de suelo. La bordura con pies cambia eso por rapidez y un perfil escalonado y decorativo. Ambas se fabrican con las mismas cañas naturales de 35/40 mm, remates cerrados y alambre galvanizado oculto, de modo que quedan bien en el mismo jardín."
+                "p": "Nuestros rollos de bordura natural y negra natural tienen la parte superior nivelada y se colocan en una zanja poco profunda, lo que da una línea continua a ras de suelo. La bordura con pies cambia eso por rapidez y un perfil escalonado y decorativo. Ambas se fabrican con las mismas cañas naturales de 35–40 mm, remates cerrados y alambre galvanizado oculto, de modo que quedan bien en el mismo jardín."
               }
             ]
           },
           "faq": [
             {
               "q": "¿Cómo funcionan los pies?",
-              "a": "Unas estacas de bambú sobresalen por debajo de cada tramo. Clávelas en el suelo — en terreno firme ayuda un mazo de goma — y la bordura se sostiene sin tornillos, bridas ni zanja."
+              "a": "Unas estacas de bambú sobresalen 10–15 cm por debajo de cada tramo (más largas bajo pedido). Clávelas en el suelo — en terreno firme ayuda un mazo de goma — y la bordura se sostiene sin tornillos, bridas ni zanja."
             },
             {
               "q": "¿Qué significan alturas como «25/30 cm»?",
@@ -4604,15 +4682,19 @@
             },
             {
               "k": "Por 40HC",
-              "v": "Bajo consulta"
+              "v": "≈ 3.300 m²"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
             },
             {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4694,7 +4776,7 @@
             },
             {
               "q": "¿Puedo pedirla con mi propia marca?",
-              "a": "Sí. Embalamos según su especificación con sus propias etiquetas, códigos de barras o insertos, y confirmamos las cantidades por contenedor para su combinación de tamaños. El MOQ es negociable."
+              "a": "Sí. Embalamos según su especificación con sus propias etiquetas, códigos de barras o insertos, y confirmamos las cantidades por contenedor para su combinación de tamaños. El MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         }
@@ -4794,12 +4876,16 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -4854,7 +4940,7 @@
                 "h3": "Cómo se compara"
               },
               {
-                "p": "El panel fijo negro natural es el mismo formato en cañas oscuras. Nuestros paneles con marco de madera, como los japoneses Kumo o Misugaki, usan cañas más finas de 13–18 mm en un marco decorativo. Un rollo de valla de bambú natural es más ligero y flexible, pensado para desenrollarse sobre algo que ya está en pie."
+                "p": "El panel fijo negro natural es el mismo formato en cañas oscuras. Nuestros paneles con marco de madera, como los japoneses Kumo o Misugaki, usan cañas más finas de 20–30 mm en un marco decorativo. Un rollo de valla de bambú natural es más ligero y flexible, pensado para desenrollarse sobre algo que ya está en pie."
               }
             ]
           },
@@ -4930,12 +5016,16 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
@@ -5009,18 +5099,18 @@
             },
             {
               "q": "¿Puedo mezclar paneles naturales y negros en un mismo envío?",
-              "a": "Sí. Ambos comparten los mismos tamaños, por lo que un pedido mixto es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es negociable."
+              "a": "Sí. Ambos comparten los mismos tamaños, por lo que un pedido mixto es fácil de planificar. El embalaje con marca propia es bienvenido y el MOQ es un contenedor 20GP o 40HQ (se pueden combinar productos)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Panel de valla japonesa Kumo de bambú",
           "metaTitle": "Panel de valla japonesa Kumo de bambú — Mayorista",
-          "cardDesc": "Panel japonés enmarcado: cañas verticales de 13–18 mm y travesaños horizontales.",
+          "cardDesc": "Panel japonés enmarcado: cañas verticales de 20–30 mm y travesaños horizontales.",
           "eyebrow": "Estilo japonés · Panel enmarcado",
-          "pill": "Marco de bambú · cañas Ø 13–18 mm",
-          "lead": "Un panel de valla japonesa de bambú con marco redondo de bambú, cañas verticales de 13–18 mm y travesaños horizontales. Cinco tamaños de 45 × 120 a 88 × 190 cm.",
-          "desc": "El panel Kumo aporta un aspecto limpio de jardín japonés en un marco ya montado. Cañas verticales esbeltas llenan un marco redondo de bambú, atravesadas por travesaños horizontales, y hay una versión con marco de madera en cinco tamaños estándar.",
+          "pill": "Marco de bambú · cañas Ø 20–30 mm",
+          "lead": "Un panel de valla japonesa de bambú con marco redondo de bambú, cañas verticales de 20–30 mm y travesaños horizontales. Seis tamaños de 90 × 90 a 180 × 180 cm.",
+          "desc": "El panel Kumo aporta un aspecto limpio de jardín japonés en un marco ya montado. Cañas verticales esbeltas llenan un marco redondo de bambú, atravesadas por travesaños horizontales, y hay una versión con marco de madera. Ambas se presentan en seis tamaños estándar.",
           "facts": [
             {
               "k": "Estilo",
@@ -5028,7 +5118,7 @@
             },
             {
               "k": "Cañas",
-              "v": "Verticales, 13–18 mm"
+              "v": "Verticales, 20–30 mm"
             },
             {
               "k": "Marco",
@@ -5036,7 +5126,7 @@
             },
             {
               "k": "Tamaños",
-              "v": "45 × 120 a 88 × 190 cm"
+              "v": "90 × 90 a 180 × 180 cm"
             }
           ],
           "why": "Es el más sencillo de nuestros paneles japoneses: cañas verticales y travesaños horizontales en un marco pulcro, sin remate decorativo ni nudos. Elíjalo para una valla japonesa de bambú serena y ordenada que encaja tanto en jardines tradicionales como modernos.",
@@ -5047,11 +5137,11 @@
             },
             {
               "k": "Marco",
-              "v": "Marco redondo de bambú · versión con marco de madera"
+              "v": "Marco redondo de bambú Moso (Ø 70–80 mm) · o marco de abeto importado"
             },
             {
               "k": "Cañas",
-              "v": "Verticales, Ø 13–18 mm"
+              "v": "Verticales, Ø 20–30 mm"
             },
             {
               "k": "Travesaños",
@@ -5059,48 +5149,56 @@
             },
             {
               "k": "Tamaños",
-              "v": "Ancho 45–165 cm × Alto 120–190 cm (5 tamaños)"
+              "v": "Ancho 90–180 cm × Alto 90–180 cm (6 tamaños)"
             },
             {
               "k": "Por 40HC",
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Cinco tamaños estándar para el panel con marco de madera, indicados como ancho × alto.",
+            "lead": "Seis tamaños estándar, indicados como ancho × alto.",
             "cols": [
               "Ancho",
               "Alto"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tamaños a medida bajo pedido."
@@ -5110,10 +5208,10 @@
             "title": "Un panel japonés sereno y ordenado",
             "body": [
               {
-                "p": "Nuestro panel de valla japonesa Kumo de bambú se construye alrededor de un marco redondo de bambú. Dentro, esbeltas cañas verticales de 13–18 mm se disponen muy juntas, atravesadas por travesaños horizontales que las mantienen alineadas. El resultado es un patrón tranquilo y regular de verticales — el tipo de valla que enmarca las plantas en lugar de competir con ellas. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
+                "p": "Nuestro panel de valla japonesa Kumo de bambú se construye alrededor de un marco redondo de bambú. Dentro, esbeltas cañas verticales de 20–30 mm se disponen muy juntas, atravesadas por travesaños horizontales que las mantienen alineadas. El resultado es un patrón tranquilo y regular de verticales — el tipo de valla que enmarca las plantas en lugar de competir con ellas. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
               },
               {
-                "p": "Se fabrica una versión con marco de madera en cinco tamaños estándar, desde un estrecho panel de acento de 45 × 120 cm hasta una pantalla alta de 88 × 190 cm. El tamaño de 165 × 120 cm funciona como linde baja y ancha a lo largo de una terraza o un camino."
+                "p": "Seis tamaños estándar van desde un panel de acento cuadrado de 90 × 90 cm hasta una pantalla completa de 180 × 180 cm. El tamaño de 180 × 120 cm funciona como linde baja y ancha a lo largo de una terraza o un camino."
               },
               {
                 "h3": "Aplicaciones"
@@ -5137,7 +5235,7 @@
           "faq": [
             {
               "q": "¿En qué tamaños se fabrica el panel Kumo?",
-              "a": "El panel con marco de madera se presenta en cinco tamaños (ancho × alto): 45 × 120, 88 × 120, 165 × 120, 88 × 150 y 88 × 190 cm. El tamaño de 165 × 120 cm es adecuado para lindes bajas; el de 88 × 190 cm ofrece ocultación a altura completa. Los tamaños a medida se fabrican bajo pedido."
+              "a": "Seis tamaños (ancho × alto): 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 y 180 × 180 cm. El tamaño de 180 × 120 cm es adecuado para lindes bajas; el de 180 × 180 cm ofrece ocultación a altura completa. Los tamaños a medida se fabrican bajo pedido."
             },
             {
               "q": "¿Cuál es la diferencia entre los paneles Kumo y Misugaki?",
@@ -5149,7 +5247,7 @@
             },
             {
               "q": "¿Pueden suministrarlo con nuestra propia marca?",
-              "a": "Sí. El embalaje con marca propia con sus etiquetas, códigos de barras o insertos es bienvenido, y el MOQ es negociable. El Kumo puede enviarse junto con nuestros otros paneles enmarcados, que comparten los mismos tamaños."
+              "a": "Sí. El embalaje con marca propia con sus etiquetas, códigos de barras o insertos es bienvenido. El pedido mínimo es un contenedor de 20GP o 40HQ, y los paneles Kumo pueden combinarse con nuestros otros paneles y rollos de valla de bambú para completarlo."
             }
           ]
         },
@@ -5158,8 +5256,8 @@
           "metaTitle": "Panel de valla de bambú con celosía superior — Mayorista",
           "cardDesc": "Marco de madera oscura, remate superior en celosía abierta, cara de bambú natural o carbonizado.",
           "eyebrow": "Panel enmarcado · Celosía superior",
-          "pill": "Marco de madera · bambú Ø 13–18 mm",
-          "lead": "Un panel de valla de bambú con marco de madera oscura y un remate decorativo en celosía abierta sobre una cara de bambú de 13–18 mm con travesaños anudados. Natural o carbonizado.",
+          "pill": "Marco de madera · bambú Ø 20–30 mm",
+          "lead": "Un panel de valla de bambú con marco de madera oscura y un remate decorativo en celosía abierta sobre una cara de bambú de 20–30 mm con travesaños anudados. Natural o carbonizado.",
           "desc": "El panel con celosía superior combina privacidad abajo con una franja ligera y abierta arriba. Un marco de madera oscura sostiene una cara de bambú natural atravesada por travesaños anudados, rematada con una celosía decorativa. Una versión carbonizada da un tono más cálido y oscuro.",
           "facts": [
             {
@@ -5168,7 +5266,7 @@
             },
             {
               "k": "Cara",
-              "v": "Bambú 13–18 mm, travesaños anudados"
+              "v": "Bambú 20–30 mm, travesaños anudados"
             },
             {
               "k": "Remate superior",
@@ -5187,7 +5285,7 @@
             },
             {
               "k": "Cara de bambú",
-              "v": "Ø 13–18 mm, travesaños anudados"
+              "v": "Ø 20–30 mm, travesaños anudados"
             },
             {
               "k": "Remate superior",
@@ -5199,35 +5297,47 @@
             },
             {
               "k": "Tamaños",
-              "v": "Ancho 45–165 cm × Alto 120–190 cm (5 tamaños)"
+              "v": "Ancho 90–180 cm × Alto 90–180 cm (10 tamaños)"
             },
             {
               "k": "Por 40HC",
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Cinco tamaños estándar, indicados como ancho × alto, en natural o carbonizado.",
+            "lead": "Diez tamaños estándar, indicados como ancho × alto, en natural o carbonizado.",
             "cols": [
               "Ancho",
               "Alto"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5235,12 +5345,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tamaños a medida bajo pedido."
@@ -5250,10 +5372,10 @@
             "title": "Privacidad abajo, luz arriba",
             "body": [
               {
-                "p": "Nuestro panel de valla de bambú con celosía superior se construye en un marco de madera oscura. La cara principal es de bambú natural de 13–18 mm, atravesada por travesaños atados con nudos decorativos. Encima hay una celosía abierta que deja pasar la luz y atisbos del exterior, de modo que el panel oculta a la altura de los ojos sin cerrar el cielo. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
+                "p": "Nuestro panel de valla de bambú con celosía superior se construye en un marco de madera oscura. La cara principal es de bambú natural de 20–30 mm, atravesada por travesaños atados con nudos decorativos. Encima hay una celosía abierta que deja pasar la luz y atisbos del exterior, de modo que el panel oculta a la altura de los ojos sin cerrar el cielo. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
               },
               {
-                "p": "El contraste entre el marco oscuro y el bambú claro da al panel un contorno nítido y acabado. Encaja en jardines donde la valla forma parte del diseño y no es un simple fondo. Cinco tamaños estándar van desde un estrecho panel de 45 × 120 cm hasta una pantalla alta de 88 × 190 cm, con una opción ancha de 165 × 120 cm para lindes bajas."
+                "p": "El contraste entre el marco oscuro y el bambú claro da al panel un contorno nítido y acabado. Encaja en jardines donde la valla forma parte del diseño y no es un simple fondo. Diez tamaños estándar van desde un panel de 90 × 90 cm hasta una pantalla completa de 180 × 180 cm, con opciones anchas de 165 × 120 y 180 × 120 cm para lindes bajas."
               },
               {
                 "h3": "Natural o carbonizado"
@@ -5277,7 +5399,7 @@
           "faq": [
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Cinco tamaños (ancho × alto): 45 × 120, 88 × 120, 165 × 120, 88 × 150 y 88 × 190 cm, en natural o carbonizado. Los tamaños a medida se fabrican bajo pedido."
+              "a": "Diez tamaños (ancho × alto): 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 y 180 × 180 cm, en natural o carbonizado. Los tamaños a medida se fabrican bajo pedido."
             },
             {
               "q": "¿Cuál es la diferencia entre natural y carbonizado?",
@@ -5298,9 +5420,9 @@
           "metaTitle": "Panel de valla japonesa Misugaki de bambú — Mayorista",
           "cardDesc": "Cañas horizontales, listones verticales, nudos de cuerda negra, sobre patas cortas.",
           "eyebrow": "Estilo japonés · Tradicional",
-          "pill": "Marco de madera · cañas Ø 13–18 mm",
+          "pill": "Marco de madera · cañas Ø 20–30 mm",
           "lead": "Una valla japonesa tradicional Misugaki de bambú: finas cañas horizontales sujetas por listones verticales atados con nudos de cuerda negra, en un marco de madera oscura sobre patas cortas.",
-          "desc": "El Misugaki es uno de los estilos clásicos de valla japonesa de bambú. Lo construimos en un marco de madera oscura con cañas horizontales de 13–18 mm, listones verticales y nudos de cuerda negra, y colocamos el panel sobre patas cortas, en cinco tamaños estándar.",
+          "desc": "El Misugaki es uno de los estilos clásicos de valla japonesa de bambú. Lo construimos en un marco de madera oscura con cañas horizontales de 20–30 mm, listones verticales y nudos de cuerda negra, y colocamos el panel sobre patas cortas, en cinco tamaños estándar.",
           "facts": [
             {
               "k": "Estilo",
@@ -5308,7 +5430,7 @@
             },
             {
               "k": "Cañas",
-              "v": "Horizontales, 13–18 mm"
+              "v": "Horizontales, 20–30 mm"
             },
             {
               "k": "Detalle",
@@ -5327,7 +5449,7 @@
             },
             {
               "k": "Cañas",
-              "v": "Horizontales, Ø 13–18 mm"
+              "v": "Horizontales, Ø 20–30 mm"
             },
             {
               "k": "Listones",
@@ -5339,48 +5461,64 @@
             },
             {
               "k": "Tamaños",
-              "v": "Ancho 45–165 cm × Alto 120–190 cm (5 tamaños)"
+              "v": "Ancho 90–180 cm × Alto 60–150 cm con patas (5 tamaños)"
             },
             {
               "k": "Por 40HC",
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Cinco tamaños estándar, indicados como ancho × alto.",
+            "lead": "Cinco tamaños estándar, indicados como ancho × alto con las patas incluidas.",
             "cols": [
               "Ancho",
-              "Alto"
+              "Alto con patas",
+              "Alto sin patas",
+              "Patas"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Tamaños a medida bajo pedido."
@@ -5390,10 +5528,10 @@
             "title": "Una valla japonesa clásica, lista para colocar",
             "body": [
               {
-                "p": "El Misugaki es un estilo tradicional de valla japonesa de bambú construido con finas cañas dispuestas en horizontal y sujetas por listones verticales. Nuestro panel de valla de bambú Misugaki sigue ese patrón: cañas horizontales de 13–18 mm, listones verticales atados con nudos de cuerda negra y un marco de madera oscura que realza el bambú claro."
+                "p": "El Misugaki es un estilo tradicional de valla japonesa de bambú construido con finas cañas dispuestas en horizontal y sujetas por listones verticales. Nuestro panel de valla de bambú Misugaki sigue ese patrón: cañas horizontales de 20–30 mm, listones verticales atados con nudos de cuerda negra y un marco de madera oscura que realza el bambú claro."
               },
               {
-                "p": "El panel se apoya en patas cortas, que elevan ligeramente el bambú del suelo. Cinco tamaños estándar van desde un panel de acento de 45 × 120 cm hasta una pantalla de 88 × 190 cm, con una opción ancha de 165 × 120 cm para tramos bajos. Las líneas horizontales hacen que un espacio parezca más amplio y sereno, motivo por el que este estilo se usa tanto para enmarcar jardines japoneses, entradas y senderos de jardines de té."
+                "p": "El panel se apoya en patas cortas de 15–20 cm, que elevan el bambú del suelo. Cinco tamaños estándar van desde un panel bajo de bordura de 90 × 60 cm hasta una pantalla de 120 × 150 cm, con una opción ancha de 180 × 120 cm para tramos más largos. Las líneas horizontales hacen que un espacio parezca más amplio y sereno, motivo por el que este estilo se usa tanto para enmarcar jardines japoneses, entradas y senderos de jardines de té."
               },
               {
                 "h3": "Aplicaciones"
@@ -5421,7 +5559,7 @@
             },
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Cinco tamaños (ancho × alto): 45 × 120, 88 × 120, 165 × 120, 88 × 150 y 88 × 190 cm. Tamaños a medida bajo pedido."
+              "a": "Cinco tamaños (ancho × alto con las patas incluidas): 90 × 60, 90 × 90, 120 × 120, 180 × 120 y 120 × 150 cm. Las patas miden 15–20 cm. Tamaños a medida bajo pedido."
             },
             {
               "q": "¿Cómo se instala?",
@@ -5440,7 +5578,7 @@
           "eyebrow": "Panel enmarcado · Textura rústica",
           "pill": "Ramas de bambú · marco de madera",
           "lead": "Un panel con marco de madera relleno de ramas densas de bambú y atravesado por travesaños de bambú atados con nudos negros — textura rústica en un marco pulcro. Natural o negro natural.",
-          "desc": "El panel de ramas lleva la suave textura de ramaje de las ramas de bambú a un marco rígido de madera. Travesaños horizontales de bambú con nudos negros sujetan las ramas en su sitio, en ramas naturales o negras naturales y en cinco tamaños estándar.",
+          "desc": "El panel de ramas lleva la suave textura de ramaje de las ramas de bambú a un marco rígido de madera. Travesaños horizontales de bambú con nudos negros sujetan las ramas en su sitio, en ramas naturales o negras naturales y en 13 tamaños estándar.",
           "facts": [
             {
               "k": "Relleno",
@@ -5479,35 +5617,43 @@
             },
             {
               "k": "Tamaños",
-              "v": "Ancho 45–165 cm × Alto 120–190 cm (5 tamaños)"
+              "v": "Ancho 45–180 cm × Alto 90–180 cm (13 tamaños)"
             },
             {
               "k": "Por 40HC",
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Cinco tamaños estándar, indicados como ancho × alto, en ambas versiones.",
+            "lead": "Trece tamaños estándar, indicados como ancho × alto, en ambas versiones.",
             "cols": [
               "Ancho",
               "Alto"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5515,12 +5661,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tamaños a medida bajo pedido."
@@ -5533,7 +5707,7 @@
                 "p": "Nuestro panel de valla de ramas de bambú es un marco de madera relleno de ramas densas de bambú. Travesaños horizontales de bambú cruzan la cara y se atan con nudos negros, que sujetan las ramas en su sitio y añaden un detalle artesanal. El relleno oculta bien las vistas, mientras que las ramas finas conservan una textura suave y natural. Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
               },
               {
-                "p": "Se fabrican dos versiones: ramas naturales en un cálido tono paja y ramas negras naturales para un panel más oscuro y dramático. En ambas, el color es el propio del bambú. Las dos versiones comparten el mismo marco de madera, los mismos travesaños y los mismos cinco tamaños estándar, por lo que pueden combinarse en un mismo pedido."
+                "p": "Se fabrican dos versiones: ramas naturales en un cálido tono paja y ramas negras naturales para un panel más oscuro y dramático. En ambas, el color es el propio del bambú. Las dos versiones comparten el mismo marco de abeto chino con acabado carbonizado, los mismos travesaños y los mismos 13 tamaños estándar, por lo que pueden combinarse en un mismo pedido."
               },
               {
                 "h3": "Aplicaciones"
@@ -5557,7 +5731,7 @@
           "faq": [
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Cinco tamaños (ancho × alto): 45 × 120, 88 × 120, 165 × 120, 88 × 150 y 88 × 190 cm, en ramas naturales o negras naturales. El tamaño de 165 × 120 cm es adecuado para lindes bajas. Tamaños a medida bajo pedido."
+              "a": "Trece tamaños (ancho × alto): 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 y 180 × 180 cm, en ramas naturales o negras naturales. El tamaño de 165 × 120 cm es adecuado para lindes bajas. Tamaños a medida bajo pedido."
             },
             {
               "q": "¿La versión negra está pintada?",
@@ -5579,7 +5753,7 @@
           "cardDesc": "Valla manga japonesa estrecha con poste alto y remate superior en celosía curva.",
           "eyebrow": "Estilo japonés · Pantalla de acento",
           "pill": "Bambú amarillo natural · 90 mm de espesor",
-          "lead": "Una valla manga japonesa: un panel estrecho de bambú con poste alto, remate superior en celosía curva y cañas verticales debajo. Cuatro tamaños de 45 × 120 a 90 × 170 cm.",
+          "lead": "Una valla manga japonesa: un panel estrecho de bambú con poste alto, remate superior en celosía curva y cañas verticales debajo. Cinco tamaños de 45 × 120 a 90 × 170 cm.",
           "desc": "Sode-gaki significa «valla manga» — una pantalla corta y decorativa que parte de un muro, una puerta o la esquina de un edificio. La nuestra es de bambú amarillo natural con un poste alto de bambú, un remate superior en celosía curva y cañas verticales, de 90 mm de espesor.",
           "facts": [
             {
@@ -5611,7 +5785,7 @@
             },
             {
               "k": "Tamaños",
-              "v": "4 tamaños, ancho 45–90 cm × alto 120–170 cm"
+              "v": "5 tamaños, ancho 45–90 cm × alto 120–170 cm"
             },
             {
               "k": "Espesor",
@@ -5626,17 +5800,21 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Cuatro tamaños estándar, indicados como ancho × alto, con las dimensiones embaladas.",
+            "lead": "Cinco tamaños estándar, indicados como ancho × alto, con las dimensiones embaladas.",
             "cols": [
               "Ancho × alto (in)",
               "Ancho × alto (cm)",
@@ -5663,6 +5841,12 @@
                 "72 × 172 cm · espesor 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · espesor 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5679,7 +5863,7 @@
                 "p": "En los jardines japoneses, un sode-gaki o valla manga es una pantalla corta que sale de un edificio, un muro o una puerta, como la manga de un kimono. No cierra un espacio; enmarca una vista, oculta algo funcional o da un fondo a un grupo de plantas."
               },
               {
-                "p": "Nuestra valla manga Sode-gaki de bambú se fabrica con bambú amarillo natural. Un poste alto de bambú forma uno de los lados, un remate superior en celosía curva se aleja de él y cañas verticales rellenan el panel por debajo. El panel tiene 90 mm de espesor y se presenta en cuatro tamaños, desde un compacto 45 × 120 cm (18 × 48 in) hasta 90 × 170 cm (36 × 68 in). Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
+                "p": "Nuestra valla manga Sode-gaki de bambú se fabrica con bambú amarillo natural. Un poste alto de bambú forma uno de los lados, un remate superior en celosía curva se aleja de él y cañas verticales rellenan el panel por debajo. El panel tiene 90 mm de espesor y se presenta en cinco tamaños, desde un compacto 45 × 120 cm (18 × 48 in) hasta 90 × 170 cm (36 × 68 in). Como todo nuestro bambú, es renovable y se fabrica sin pesticidas, formaldehído ni colas tóxicas."
               },
               {
                 "h3": "Aplicaciones"
@@ -5707,11 +5891,11 @@
             },
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Cuatro tamaños (ancho × alto): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) y 36 × 68 in (90 × 170 cm), todos de 90 mm de espesor."
+              "a": "Cinco tamaños (ancho × alto): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) y 36 × 68 in (90 × 170 cm), todos de 90 mm de espesor."
             },
             {
               "q": "¿Cuáles son las dimensiones embaladas?",
-              "a": "47 × 122, 62 × 172, 72 × 172 y 92 × 172 cm respectivamente, todos de 95 mm de espesor, lo que ayuda a planificar cajas y contenedores."
+              "a": "47 × 122, 62 × 172, 72 × 172, 77 × 172 y 92 × 172 cm respectivamente, todos de 95 mm de espesor, lo que ayuda a planificar cajas y contenedores."
             },
             {
               "q": "¿Cómo se instala?",
@@ -5725,8 +5909,8 @@
           "cardDesc": "Valla ala japonesa: travesaño superior curvo sobre rombos abiertos de bambú partido.",
           "eyebrow": "Estilo japonés · Celosía abierta",
           "pill": "Bambú amarillo natural · 90 mm de espesor",
-          "lead": "Una valla ala japonesa con poste de bambú, travesaño superior curvo y celosía abierta en rombos de bambú partido. Seis tamaños de 60 × 60 a 200 × 90 cm.",
-          "desc": "El Koetsu-gaki es un estilo de valla japonesa de bambú conocido por su remate curvo y su celosía abierta en rombos. La nuestra es de bambú amarillo natural con un poste de bambú en un extremo, de 90 mm de espesor, en seis tamaños, desde un acento bajo de 60 × 60 cm hasta un ala de 180 × 120 cm.",
+          "lead": "Una valla ala japonesa con poste de bambú, travesaño superior curvo y celosía abierta en rombos de bambú partido. Cinco tamaños de 60 × 60 a 180 × 118 cm.",
+          "desc": "El Koetsu-gaki es un estilo de valla japonesa de bambú conocido por su remate curvo y su celosía abierta en rombos. La nuestra es de bambú amarillo natural con un poste de bambú en un extremo, de 90 mm de espesor, en cinco tamaños, desde un acento bajo de 60 × 60 cm hasta un ala de 180 × 118 cm.",
           "facts": [
             {
               "k": "Estilo",
@@ -5742,7 +5926,7 @@
             },
             {
               "k": "Tamaños",
-              "v": "24 × 24 in a 79 × 36 in"
+              "v": "24 × 24 in a 72 × 46 in"
             }
           ],
           "why": "Es la pieza más abierta y escultórica de la gama: enmarca y separa sin ocultar, de modo que las plantas siguen visibles a través de la celosía. Elíjala para acentos bajos y elementos de jardín y no para la privacidad.",
@@ -5757,7 +5941,7 @@
             },
             {
               "k": "Tamaños",
-              "v": "6 tamaños, ancho 60–200 cm × alto 60–120 cm"
+              "v": "5 tamaños, ancho 60–180 cm × alto 60–118 cm"
             },
             {
               "k": "Espesor",
@@ -5772,17 +5956,21 @@
               "v": "Bajo consulta"
             },
             {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shanghái, China"
             }
           ],
           "sizes": {
             "title": "Tamaños estándar",
-            "lead": "Seis tamaños estándar, indicados como ancho × alto.",
+            "lead": "Cinco tamaños estándar, indicados como ancho × alto.",
             "cols": [
               "Ancho × alto (in)",
               "Ancho × alto (cm)",
@@ -5795,8 +5983,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5810,13 +5998,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5830,7 +6013,7 @@
                 "p": "El Koetsu-gaki es un estilo tradicional de valla japonesa de bambú que lleva el nombre del templo Koetsu-ji de Kioto. Su rasgo distintivo es un largo travesaño superior que desciende en curva desde un poste, sobre una celosía abierta de bambú cruzado. Es una valla para mirar y para mirar a través, no una pantalla tras la que esconderse."
               },
               {
-                "p": "Nuestra valla ala Koetsu-gaki de bambú se fabrica con bambú amarillo natural. Un poste de bambú ancla uno de los extremos, el travesaño superior curvo se aleja de él y el bambú partido forma una celosía abierta en rombos debajo. El panel tiene 90 mm de espesor y se presenta en seis tamaños, desde un acento de 60 × 60 cm (24 × 24 in) hasta un tramo bajo de 200 × 90 cm (79 × 36 in)."
+                "p": "Nuestra valla ala Koetsu-gaki de bambú se fabrica con bambú amarillo natural. Un poste de bambú ancla uno de los extremos, el travesaño superior curvo se aleja de él y el bambú partido forma una celosía abierta en rombos debajo. El panel tiene 90 mm de espesor y se presenta en cinco tamaños, desde un acento de 60 × 60 cm (24 × 24 in) hasta un ala de 180 × 118 cm (72 × 46 in)."
               },
               {
                 "h3": "Aplicaciones"
@@ -5858,7 +6041,7 @@
             },
             {
               "q": "¿Qué tamaños hay disponibles?",
-              "a": "Seis tamaños (ancho × alto): 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) y 79 × 36 in (200 × 90 cm), todos de 90 mm de espesor."
+              "a": "Cinco tamaños (ancho × alto): 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) y 72 × 46 in (180 × 118 cm), todos de 90 mm de espesor."
             },
             {
               "q": "¿Cómo se embala?",
@@ -5923,12 +6106,20 @@
               "v": "Espuma de plástico + palé"
             },
             {
+              "k": "También en rollo",
+              "v": "Alto 1,0 · 1,5 · 1,8 · 2,0 m × Ancho 1,8 o 3,0 m"
+            },
+            {
+              "k": "Plazo de entrega",
+              "v": "Muestras 5–10 días · 15–30 días por 40HC"
+            },
+            {
               "k": "MOQ y OEM",
-              "v": "Negociable · marca propia bienvenida"
+              "v": "1 × 20GP o 40HQ · productos combinables · marca propia bienvenida"
             },
             {
               "k": "Puerto de carga",
-              "v": "Xiamen, China"
+              "v": "Shenzhen, China"
             }
           ],
           "sizes": {

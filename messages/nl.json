@@ -467,11 +467,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -541,7 +541,7 @@
                 "h3": "Groothandel, private label en verzending"
               },
               {
-                "p": "Onze bamboe schuttingen worden vanuit Xiamen, China, in volle containers verscheept naar importeurs en winkelketens. Minimale afnamehoeveelheden zijn bespreekbaar en private-labelorders zijn welkom: uw eigen etiketten, barcodes, verpakking en rolmaten. Laat ons weten welke producten, maten en aantallen u nodig heeft, dan sturen wij een offerte met verpakkingsgegevens."
+                "p": "Onze bamboe schuttingen worden vanuit Shanghai, China, in volle containers verscheept naar importeurs en winkelketens. De minimale afname is één 20GP- of 40HQ-container, en verschillende producten kunnen daarin worden gecombineerd. Private-labelorders zijn welkom: uw eigen etiketten, barcodes, verpakking en rolmaten. Laat ons weten welke producten, maten en aantallen u nodig heeft, dan sturen wij een offerte met verpakkingsgegevens."
               },
               {
                 "h3": "Een duurzaam natuurproduct"
@@ -674,11 +674,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -743,7 +743,7 @@
                 "h3": "Groothandel en private label"
               },
               {
-                "p": "Wij leveren bamboe schuttingpanelen aan importeurs, tuincentra en groothandels voor hoveniers, geladen in Xiamen, China. Minimale afnamehoeveelheden zijn bespreekbaar en panelen kunnen onder uw eigen merk worden verpakt en geëtiketteerd. Stuur ons de stijlen, maten en aantallen die u zoekt, dan ontvangt u een offerte met verpakkingsgegevens."
+                "p": "Wij leveren bamboe schuttingpanelen aan importeurs, tuincentra en groothandels voor hoveniers, geladen in Shanghai, China. De minimale afname is één 20GP- of 40HQ-container, en panelen kunnen met bamboe schuttingrollen worden gecombineerd om die te vullen. Panelen kunnen onder uw eigen merk worden verpakt en geëtiketteerd. Stuur ons de stijlen, maten en aantallen die u zoekt, dan ontvangt u een offerte met verpakkingsgegevens."
               }
             ]
           },
@@ -2938,20 +2938,20 @@
           "lead": "Standaard export- en retailverpakkingen voor rollen bamboe schutting, klimrekken en borderranden — of geef uw eigen specificatie door en wij verpakken op maat.",
           "options": [
             {
-              "t": "Plastic zak of krimpfolie",
-              "d": "Elke rol afzonderlijk verpakt, zodat hij schoon en netjes in het schap ligt."
+              "t": "Bedrukte geweven zak",
+              "d": "Elke rol in een witte geweven zak, bedrukt met uw tekst of logo."
             },
             {
-              "t": "Bundels",
-              "d": "Rollen met bandjes tot bundels samengebonden voor efficiënt containerladen."
+              "t": "Zak met venster en kleurenkaart",
+              "d": "Een draagbare zak met venster en kleureninlegkaart, klaar voor het winkelschap."
             },
             {
-              "t": "Label, inlegkaart of barcode",
-              "d": "Uw eigen bedrukte label, kleureninlegkaart of barcode — klaar voor de retail."
+              "t": "Zonder zak, uiteinden in folie",
+              "d": "Rollen zonder zak, beide uiteinden in folie gewikkeld, met bedrukking, een kleurenkaart of een hanglabel."
             },
             {
-              "t": "Dozen of pallets",
-              "d": "Exportdozen of gepalletiseerde ladingen op aanvraag."
+              "t": "Uw etiketten en barcodes",
+              "d": "Uw eigen etiketten, barcodes of hanglabels. Beste stuksprijs vanaf 500 stuks per maat."
             }
           ]
         },
@@ -3001,7 +3001,7 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt ijzerdraad (reuzenstokken: draad, bamboepaal of nylondraad)"
+              "v": "Verzinkt ijzerdraad, Ø 1,6 mm, 3–4 strengen (reuzenstokken: draad, bamboepaal of nylondraad)"
             },
             {
               "k": "Afwerking",
@@ -3016,12 +3016,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Rolgewicht",
+              "v": "Ø 25–28 mm: ≈ 10,5 kg (1,0 × 1,8 m) · ≈ 15,5 kg (1,5 × 1,8 m) · ≈ 23,5 kg (1,8 × 1,8 m) · ≈ 27 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3153,7 +3161,7 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt draad"
+              "v": "Verzinkt draad, Ø 1,6 mm · 3 strengen tot 1,0 m hoog, daarboven 4"
             },
             {
               "k": "Rolmaten",
@@ -3164,12 +3172,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Rolgewicht",
+              "v": "Ø 25–28 mm: ≈ 10,7 kg (1,0 × 1,8 m) · ≈ 15,4 kg (1,5 × 1,8 m) · ≈ 21,4 kg (1,8 × 1,8 m) · ≈ 25,3 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3301,7 +3317,7 @@
             },
             {
               "k": "Kwaliteiten",
-              "v": "Camelbruin, Ø 20–30 mm · voordelig donker, Ø 10–20 mm"
+              "v": "Camelbruin (licht gecarboniseerd), Ø 20–30 mm · voordelig donker (ook gecarboniseerd), Ø 10–20 mm · Ø 30–35, 40–60 en 50–70 mm op aanvraag"
             },
             {
               "k": "Afwerking",
@@ -3309,7 +3325,7 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt draad"
+              "v": "Verzinkt draad, Ø 1,6 mm · 3 strengen tot 1,0 m hoog, daarboven 4"
             },
             {
               "k": "Rolmaten",
@@ -3320,12 +3336,16 @@
               "v": "≈ 2.300 m² (camelbruin 20–30 mm) · ≈ 2.600 m² (voordelig donker 10–20 mm)"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3417,7 +3437,7 @@
             },
             {
               "q": "Kunt u maatwerk of private-labelverpakking leveren?",
-              "a": "Ja. Naast de zeven standaardmaten maken wij maatwerk in hoogte en breedte en verpakken wij met uw eigen labels, inlegkaarten of barcodes. De MOQ is bespreekbaar."
+              "a": "Ja. Naast de zeven standaardmaten maken wij maatwerk in hoogte en breedte en verpakken wij met uw eigen labels, inlegkaarten of barcodes. De MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
@@ -3463,7 +3483,7 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt draad"
+              "v": "Verzinkt draad, Ø 1,6 mm · 3 strengen tot 1,0 m hoog, daarboven 4"
             },
             {
               "k": "Rolmaten",
@@ -3474,12 +3494,16 @@
               "v": "≈ 2.300 m²"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3573,18 +3597,18 @@
             },
             {
               "q": "Kan ik mahonie met andere kleuren in één order mengen?",
-              "a": "Ja. Mahonie heeft dezelfde rolmaten als onze naturel, zwarte en gecarboniseerde rollen, dus een gemengde container is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is bespreekbaar."
+              "a": "Ja. Mahonie heeft dezelfde rolmaten als onze naturel, zwarte en gecarboniseerde rollen, dus een gemengde container is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Halfronde natuurlijke bamboe schutting",
           "metaTitle": "Halfronde bamboe schutting — reuzenbamboe, groothandel",
-          "cardDesc": "Reuzenstokken van 40–50 mm in tweeën gespleten — platter, lichter, meer per doos.",
+          "cardDesc": "Reuzenstokken van 40–60 mm in tweeën gespleten — platter, lichter, meer per doos.",
           "eyebrow": "Reuzenstokken · Halfrond",
-          "pill": "Gespleten reuzenbamboe · Ø 40–50 mm",
-          "lead": "Natuurlijke reuzenbamboestokken van 40–50 mm in de lengte gespleten, ronde kant naar buiten — de uitstraling van reuzenbamboe in een platter, lichter gewicht per rol.",
-          "desc": "Door reuzenbamboe in tweeën te splijten blijft de krachtige, forse uitstraling van stokken van 40–50 mm aan de voorkant behouden, terwijl de diepte van de rol wordt gehalveerd. Het resultaat ligt platter tegen een schutting en is veel efficiënter te verpakken: circa 2.600–2.800 m² per 40HC.",
+          "pill": "Gespleten reuzenbamboe · Ø 40–60 mm",
+          "lead": "Natuurlijke reuzenbamboestokken van 40–60 mm in de lengte gespleten, ronde kant naar buiten — de uitstraling van reuzenbamboe in een platter, lichter gewicht per rol.",
+          "desc": "Door reuzenbamboe in tweeën te splijten blijft de krachtige, forse uitstraling van stokken van 40–60 mm aan de voorkant behouden, terwijl de diepte van de rol wordt gehalveerd. Het resultaat ligt platter tegen een schutting en is veel efficiënter te verpakken: circa 2.600–2.800 m² per 40HC.",
           "facts": [
             {
               "k": "Stok",
@@ -3592,7 +3616,7 @@
             },
             {
               "k": "Diameter",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Uitvoering",
@@ -3611,7 +3635,7 @@
             },
             {
               "k": "Stokdiameter",
-              "v": "40–50 mm (halfrond)"
+              "v": "40–60 mm (halfrond)"
             },
             {
               "k": "Voorzijde",
@@ -3619,28 +3643,36 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt draad"
+              "v": "Verzinkt draad, Ø 1,6 mm · 3 strengen tot 1,0 m hoog, daarboven 4"
             },
             {
               "k": "Rolmaten",
-              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 m · maatwerk op aanvraag"
+              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · maatwerk op aanvraag"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Rolgewicht",
+              "v": "≈ 9,2 kg (1,0 × 1,8 m) · ≈ 14,2 kg (1,5 × 1,8 m) · ≈ 18,8 kg (1,8 × 1,8 m) · ≈ 23,7 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Drie standaardhoogtes, allemaal 1,8 m breed.",
+            "lead": "Vier standaardhoogtes, allemaal 1,8 m breed.",
             "cols": [
               "Hoogte",
               "Breedte",
@@ -3661,6 +3693,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Andere hoogtes en breedtes op aanvraag."
@@ -3670,7 +3707,7 @@
             "title": "Reuzenbamboe, gespleten voor een platter rol",
             "body": [
               {
-                "p": "Onze halfronde natuurlijke bamboe schutting begint met reuzenbamboestokken van 40–50 mm. Elke stok wordt in de lengte doormidden gespleten en de helften worden naast elkaar gelegd met de ronde kant naar buiten. Aan de voorkant oogt de schutting als een wand van grote, ronde stokken; aan de achterkant is hij vlak, zodat hij strak tegen een bestaande schutting of muur ligt. Het is natuurlijk geel bamboe, met de kleur- en nerfvariatie die daarbij hoort."
+                "p": "Onze halfronde natuurlijke bamboe schutting begint met reuzenbamboestokken van 40–60 mm. Elke stok wordt in de lengte doormidden gespleten en de helften worden naast elkaar gelegd met de ronde kant naar buiten. Aan de voorkant oogt de schutting als een wand van grote, ronde stokken; aan de achterkant is hij vlak, zodat hij strak tegen een bestaande schutting of muur ligt. Het is natuurlijk geel bamboe, met de kleur- en nerfvariatie die daarbij hoort."
               },
               {
                 "p": "Door de stokken te halveren wordt ook de diepte van de rol gehalveerd. Dat maakt het scherm lichter in de hantering en veel compacter te verschepen — circa 2.600–2.800 m² per 40HC-container, vergeleken met ruwweg 2.100–2.400 m² voor onze ronde bamboe schuttingen op rol."
@@ -3692,7 +3729,7 @@
           "faq": [
             {
               "q": "Wat betekent „halfrond”?",
-              "a": "Elke reuzenbamboestok van 40–50 mm wordt in de lengte doormidden gespleten. De helften worden naast elkaar vastgedraad met de ronde kant naar buiten, zodat de voorkant eruitziet als hele stokken terwijl de achterkant vlak is."
+              "a": "Elke reuzenbamboestok van 40–60 mm wordt in de lengte doormidden gespleten. De helften worden naast elkaar vastgedraad met de ronde kant naar buiten, zodat de voorkant eruitziet als hele stokken terwijl de achterkant vlak is."
             },
             {
               "q": "Waarom is de containerhoeveelheid hoger dan bij ronde rollen?",
@@ -3700,7 +3737,7 @@
             },
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Standaardrollen zijn 1,8 m breed in hoogtes van 1,0, 1,5 en 1,8 m. Andere maten kunnen op aanvraag worden gemaakt."
+              "a": "Standaardrollen zijn 1,8 m breed in hoogtes van 1,0, 1,5, 1,8 en 2,0 m. Andere maten kunnen op aanvraag worden gemaakt."
             },
             {
               "q": "Hoe monteer ik hem?",
@@ -3713,9 +3750,9 @@
           "metaTitle": "Halfronde bamboe schutting zwart — groothandel",
           "cardDesc": "Natuurlijk zwarte reuzenstokken in tweeën gespleten voor een gedurfd, donker scherm.",
           "eyebrow": "Reuzenstokken · Natuurlijk zwart",
-          "pill": "Gespleten natuurlijk zwart bamboe · Ø 40–50 mm",
+          "pill": "Gespleten natuurlijk zwart bamboe · Ø 40–60 mm",
           "lead": "Natuurlijk zwarte reuzenbamboe in tweeën gespleten, ronde kant naar buiten — een gedurfde, donkere bamboe schutting zwart die plat ligt en circa 2.600–2.800 m² per 40HC oplevert.",
-          "desc": "De donkerste, meest gedurfde schutting in de serie bamboe schutting. Natuurlijk zwarte reuzenstokken van 40–50 mm worden in de lengte gespleten en met de ronde kant naar buiten vastgedraad, waarmee de schaal van reuzenstokken wordt gecombineerd met de eigen donkere kleur van het bamboe — geen verf of kleurstof.",
+          "desc": "De donkerste, meest gedurfde schutting in de serie bamboe schutting. Natuurlijk zwarte reuzenstokken van 40–60 mm worden in de lengte gespleten en met de ronde kant naar buiten vastgedraad, waarmee de schaal van reuzenstokken wordt gecombineerd met de eigen donkere kleur van het bamboe — geen verf of kleurstof.",
           "facts": [
             {
               "k": "Stok",
@@ -3727,7 +3764,7 @@
             },
             {
               "k": "Diameter",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Per 40HC",
@@ -3742,7 +3779,7 @@
             },
             {
               "k": "Stokdiameter",
-              "v": "40–50 mm (halfrond)"
+              "v": "40–60 mm (halfrond)"
             },
             {
               "k": "Kleur",
@@ -3750,28 +3787,36 @@
             },
             {
               "k": "Binding",
-              "v": "Verzinkt draad"
+              "v": "Verzinkt draad, Ø 1,6 mm · 3 strengen tot 1,0 m hoog, daarboven 4"
             },
             {
               "k": "Rolmaten",
-              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 m · maatwerk op aanvraag"
+              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · maatwerk op aanvraag"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Rolgewicht",
+              "v": "≈ 8,9 kg (1,0 × 1,8 m) · ≈ 13,8 kg (1,5 × 1,8 m) · ≈ 15,3 kg (1,8 × 1,8 m) · ≈ 18,1 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Drie standaardhoogtes, allemaal 1,8 m breed — hetzelfde als de naturel halfronde.",
+            "lead": "Vier standaardhoogtes, allemaal 1,8 m breed — hetzelfde als de naturel halfronde.",
             "cols": [
               "Hoogte",
               "Breedte",
@@ -3792,6 +3837,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Andere hoogtes en breedtes op aanvraag; naturel en zwarte halfronde rollen kunnen een container delen."
@@ -3801,7 +3851,7 @@
             "title": "Grote stokken, donkere kleur, vlakke achterkant",
             "body": [
               {
-                "p": "Dit is onze halfronde schutting van natuurlijk zwart bamboe. Reuzenstokken van 40–50 mm worden in de lengte doormidden gespleten en vervolgens naast elkaar vastgedraad met de ronde kant naar buiten. De voorkant toont een krachtig ritme van grote, donkere stokken; de vlakke achterkant laat het scherm dicht tegen een schutting of muur liggen. Door de stokken te halveren wordt de rol ook slanker, lichter in de hantering en compacter te verschepen dan hele stokken van dezelfde maat."
+                "p": "Dit is onze halfronde schutting van natuurlijk zwart bamboe. Reuzenstokken van 40–60 mm worden in de lengte doormidden gespleten en vervolgens naast elkaar vastgedraad met de ronde kant naar buiten. De voorkant toont een krachtig ritme van grote, donkere stokken; de vlakke achterkant laat het scherm dicht tegen een schutting of muur liggen. Door de stokken te halveren wordt de rol ook slanker, lichter in de hantering en compacter te verschepen dan hele stokken van dezelfde maat."
               },
               {
                 "p": "De kleur is die van het bamboe zelf. Natuurlijk zwart bamboe wordt tijdens de groei donker, dus er is geen coating die kan afbladderen en elke stok heeft een lichte variatie, van diepzwart tot bruinzwart. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
@@ -3832,7 +3882,7 @@
             },
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Standaardrollen zijn 1,8 m breed in hoogtes van 1,0, 1,5 en 1,8 m; de hoogte van 1,8 m komt het dichtst bij een scherm van 6 ft. Andere maten zijn op aanvraag beschikbaar."
+              "a": "Standaardrollen zijn 1,8 m breed in hoogtes van 1,0, 1,5, 1,8 en 2,0 m; de hoogte van 1,8 m komt het dichtst bij een scherm van 6 ft. Andere maten zijn op aanvraag beschikbaar."
             },
             {
               "q": "Hoeveel past er in een container?",
@@ -3840,7 +3890,7 @@
             },
             {
               "q": "Kan ik naturel en zwarte halfronde samen bestellen?",
-              "a": "Ja. Beide hebben dezelfde maten en containeropbrengst, dus u kunt ze in één lading mengen. Private-labelverpakking is welkom en de MOQ is bespreekbaar."
+              "a": "Ja. Beide hebben dezelfde maten en containeropbrengst, dus u kunt ze in één lading mengen. Private-labelverpakking is welkom en de MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
@@ -3897,12 +3947,16 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3988,7 +4042,7 @@
             },
             {
               "q": "Kunt u het voor de retail verpakken?",
-              "a": "Ja. Wij verpakken volgens uw specificatie, inclusief uw eigen labels, barcodes en inlegkaarten. Omdat het klimrek dichtvouwt, verpakt het compact voor transport en presentatie. De MOQ is bespreekbaar."
+              "a": "Ja. Wij verpakken volgens uw specificatie, inclusief uw eigen labels, barcodes en inlegkaarten. Omdat het klimrek dichtvouwt, verpakt het compact voor transport en presentatie. De MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
@@ -4045,12 +4099,16 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4136,7 +4194,7 @@
             },
             {
               "q": "Kan ik naturel en zwart klimrek samen bestellen?",
-              "a": "Ja. Ze hebben dezelfde maten, dus een gemengde order of een tweekleurige retailpresentatie is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is bespreekbaar."
+              "a": "Ja. Ze hebben dezelfde maten, dus een gemengde order of een tweekleurige retailpresentatie is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
@@ -4145,13 +4203,13 @@
           "metaTitle": "Bamboe borderrand rol naturel — groothandel",
           "cardDesc": "Gerolde bamboe borderrand, 20–45 cm hoog, buigt in elke vorm.",
           "eyebrow": "Tuinrand · Natuurlijk geel",
-          "pill": "Natuurlijk bamboe · stokken 35/40 mm",
-          "lead": "Gerolde bamboe kantopsluiting van natuurlijke stokken van 35/40 mm op verborgen verzinkt draad — buigt in elke bocht voor borders, gazons en paden. 20–45 cm hoog.",
+          "pill": "Natuurlijk bamboe · stokken 35–40 mm",
+          "lead": "Gerolde bamboe kantopsluiting van natuurlijke stokken van 35–40 mm op verborgen verzinkt draad — buigt in elke bocht voor borders, gazons en paden. 20–45 cm hoog.",
           "desc": "Een natuurlijke bamboe borderrand die borders, gazons en paden afbakent. De stokken worden bij de knopen afgezaagd en afgesloten, geboord en aan verborgen verzinkt draad geregen, zodat de rol in rechte lijnen of bochten buigt. Vijf hoogtes en vijf breedtes dekken de meeste tuinklussen af.",
           "facts": [
             {
               "k": "Stok",
-              "v": "Natuurlijk geel bamboe, 35/40 mm"
+              "v": "Natuurlijk geel bamboe, 35–40 mm"
             },
             {
               "k": "Bovenkant",
@@ -4174,7 +4232,7 @@
             },
             {
               "k": "Stokdiameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Constructie",
@@ -4193,12 +4251,20 @@
               "v": "Gecarboniseerd, dezelfde maten"
             },
             {
+              "k": "Rolgewicht",
+              "v": "≈ 6,75 kg per rol (H 45 cm × B 2 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4237,7 +4303,7 @@
             "title": "Bamboe borderrand die elke lijn volgt",
             "body": [
               {
-                "p": "Onze natuurlijke bamboe borderrand is gemaakt van natuurlijk gele stokken van 35/40 mm. Elke stok wordt bij een knoop afgezaagd, zodat de bovenkant van nature gesloten is, vervolgens geboord en aan verzinkt draad geregen dat verborgen in de stokken loopt. Aan de voorkant is alleen bamboe zichtbaar."
+                "p": "Onze natuurlijke bamboe borderrand is gemaakt van natuurlijk gele stokken van 35–40 mm. Elke stok wordt bij een knoop afgezaagd, zodat de bovenkant van nature gesloten is, vervolgens geboord en aan verzinkt draad geregen dat verborgen in de stokken loopt. Aan de voorkant is alleen bamboe zichtbaar."
               },
               {
                 "p": "Omdat de stokken geregen zijn en niet aan een rail bevestigd, buigt de rol vrij. Hij volgt een recht pad net zo gemakkelijk als een gebogen border of een ronde boomrand, en met breedtes van 100 tot 200 cm kunt u hem in lange, aaneengesloten stukken leggen. De lagere hoogtes vormen een nette gazonrand waar een maaier langs kan rijden; de hoogtes van 40 en 45 cm houden de grond vast in verhoogde borders en perken."
@@ -4286,13 +4352,13 @@
           "metaTitle": "Bamboe borderrand zwart — groothandel",
           "cardDesc": "Natuurlijk zwarte bamboe borderrand op verborgen draad — een strakke donkere lijn.",
           "eyebrow": "Tuinrand · Natuurlijk zwart",
-          "pill": "Natuurlijk zwart bamboe · 35/40 mm",
+          "pill": "Natuurlijk zwart bamboe · 35–40 mm",
           "lead": "Bamboe kantopsluiting van natuurlijk zwarte stokken, bij de knopen afgesloten en aan verborgen verzinkt draad geregen. Buigt naar vorm; 20–45 cm hoog.",
           "desc": "Een donkere, strakke afscheiding voor borders, gazons en paden. De natuurlijk zwarte stokken worden bij de knopen afgezaagd, geboord en aan verborgen verzinkt draad geregen, zodat de rol in elke lijn buigt. Een gecarboniseerde versie wordt ook in dezelfde maten gemaakt.",
           "facts": [
             {
               "k": "Stok",
-              "v": "Natuurlijk zwart bamboe, 35/40 mm"
+              "v": "Natuurlijk zwart bamboe, 35–40 mm"
             },
             {
               "k": "Kleur",
@@ -4315,7 +4381,7 @@
             },
             {
               "k": "Stokdiameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Kleur",
@@ -4334,12 +4400,20 @@
               "v": "Gecarboniseerd, dezelfde maten"
             },
             {
+              "k": "Rolgewicht",
+              "v": "≈ 7,25 kg per rol (H 45 cm × B 2 m)"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4378,7 +4452,7 @@
             "title": "Een strakke, donkere bamboe borderrand",
             "body": [
               {
-                "p": "Deze bamboe borderrand gebruikt natuurlijk zwarte stokken van 35/40 mm. Elke stok wordt bij een knoop afgezaagd zodat de bovenkant gesloten is, vervolgens geboord en aan verzinkt draad geregen dat verborgen in de stokken loopt. De donkere kleur is die van het bamboe zelf, dus er is geen verf die kan schuren wanneer u de rand in grond of grind plaatst."
+                "p": "Deze bamboe borderrand gebruikt natuurlijk zwarte stokken van 35–40 mm. Elke stok wordt bij een knoop afgezaagd zodat de bovenkant gesloten is, vervolgens geboord en aan verzinkt draad geregen dat verborgen in de stokken loopt. De donkere kleur is die van het bamboe zelf, dus er is geen verf die kan schuren wanneer u de rand in grond of grind plaatst."
               },
               {
                 "p": "Dankzij de geregen constructie buigt de rol vrij, zodat hij gebogen borders, boomringen en kronkelende paden net zo gemakkelijk volgt als rechte randen. Breedtes van 100 tot 200 cm kunt u voor lange stukken aan elkaar koppelen en de vijf hoogtes dekken alles af, van een lage gazonrand tot een rand voor verhoogde bedden."
@@ -4387,7 +4461,7 @@
                 "h3": "Natuurlijk zwart of gecarboniseerd"
               },
               {
-                "p": "Naast natuurlijk zwart maken wij gecarboniseerde borderrand in dezelfde maten. Gecarboniseerde stokken zijn hittebehandeld en geven een warme bruine tint die door de stok loopt — een zachter alternatief voor zwart. Beide zijn gemaakt van dezelfde stokken van 35/40 mm, met afgesloten bovenkanten en verborgen verzinkt draad."
+                "p": "Naast natuurlijk zwart maken wij gecarboniseerde borderrand in dezelfde maten. Gecarboniseerde stokken zijn hittebehandeld en geven een warme bruine tint die door de stok loopt — een zachter alternatief voor zwart. Beide zijn gemaakt van dezelfde stokken van 35–40 mm, met afgesloten bovenkanten en verborgen verzinkt draad."
               },
               {
                 "h3": "Toepassingen"
@@ -4427,13 +4501,13 @@
           "metaTitle": "Bamboe kantopsluiting met pootjes — groothandel",
           "cardDesc": "Getrapte bamboe borderrand op pennen — in de grond duwen, geen bevestiging.",
           "eyebrow": "Tuinrand · Vrijstaand",
-          "pill": "Natuurlijk bamboe · 35/40 mm",
+          "pill": "Natuurlijk bamboe · 35–40 mm",
           "lead": "Natuurlijke bamboe kantopsluiting met een getrapte bovenlijn, staand op bamboepennen die rechtstreeks in de grond worden gedrukt — geen sleuf en geen bevestiging nodig.",
           "desc": "Elk element staat op bamboepootjes: duw de pennen in de grond en de rand blijft zelf op zijn plaats. De getrapte bovenlijn geeft een decoratieve, ritmische afscheiding, in vijf hoogtestappen van 15/20 cm tot 55/60 cm.",
           "facts": [
             {
               "k": "Stok",
-              "v": "Natuurlijk geel bamboe, 35/40 mm"
+              "v": "Natuurlijk geel bamboe, 35–40 mm"
             },
             {
               "k": "Bovenlijn",
@@ -4456,7 +4530,7 @@
             },
             {
               "k": "Stokdiameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Constructie",
@@ -4468,19 +4542,23 @@
             },
             {
               "k": "Bevestiging",
-              "v": "Bamboepennen (pootjes) — geen bevestiging nodig"
+              "v": "Bamboepennen (pootjes), 10–15 cm in de grond — geen bevestiging nodig"
             },
             {
               "k": "Maten",
               "v": "B 100–200 cm × H 15/20–55/60 cm"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4519,7 +4597,7 @@
             "title": "Een rand die op eigen pootjes staat",
             "body": [
               {
-                "p": "Deze bamboe kantopsluiting is opgebouwd uit natuurlijk gele stokken van 35/40 mm, bij de knopen afgesloten en aan verborgen verzinkt draad geregen, net als onze gerolde borderrand. Het verschil zit eronder: sommige stokken steken onder de rand uit als bamboepennen, oftewel pootjes. Duw ze in de grond en het element staat stevig op zichzelf."
+                "p": "Deze bamboe kantopsluiting is opgebouwd uit natuurlijk gele stokken van 35–40 mm, bij de knopen afgesloten en aan verborgen verzinkt draad geregen, net als onze gerolde borderrand. Het verschil zit eronder: sommige stokken steken onder de rand uit als bamboepennen, oftewel pootjes. Duw ze in de grond en het element staat stevig op zichzelf."
               },
               {
                 "p": "De bovenlijn is getrapt en wisselt af tussen twee hoogtes, wat de afscheiding een levendig ritme geeft in plaats van een vlakke lijn. De hoogtes lopen in vijf stappen van 15/20 cm, een lage gazonrand, tot 55/60 cm, wat werkt als een klein decoratief hekje rond borders of een moestuin. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
@@ -4539,14 +4617,14 @@
                 "h3": "Hoe verhoudt het zich tot andere uitvoeringen"
               },
               {
-                "p": "Onze natuurlijke en natuurlijk zwarte borderranden op rol hebben een vlakke bovenkant en worden in een ondiepe sleuf geplaatst, wat een doorlopende lijn op grondniveau geeft. Kantopsluiting met pootjes ruilt dat in voor snelheid en een getrapt, decoratief profiel. Beide zijn opgebouwd uit dezelfde natuurlijke stokken van 35/40 mm met afgesloten bovenkanten en verborgen verzinkt draad, zodat ze in dezelfde tuin goed samengaan."
+                "p": "Onze natuurlijke en natuurlijk zwarte borderranden op rol hebben een vlakke bovenkant en worden in een ondiepe sleuf geplaatst, wat een doorlopende lijn op grondniveau geeft. Kantopsluiting met pootjes ruilt dat in voor snelheid en een getrapt, decoratief profiel. Beide zijn opgebouwd uit dezelfde natuurlijke stokken van 35–40 mm met afgesloten bovenkanten en verborgen verzinkt draad, zodat ze in dezelfde tuin goed samengaan."
               }
             ]
           },
           "faq": [
             {
               "q": "Hoe werken de pootjes?",
-              "a": "Bamboepennen steken onder elk element uit. Duw ze in de grond — op vaste grond helpt een rubberen hamer — en de rand staat op zijn plek zonder schroeven, binddraad of sleuf."
+              "a": "Bamboepennen steken 10–15 cm onder elk element uit (langer op aanvraag). Duw ze in de grond — op vaste grond helpt een rubberen hamer — en de rand staat op zijn plek zonder schroeven, binddraad of sleuf."
             },
             {
               "q": "Wat betekenen hoogtes als „25/30 cm”?",
@@ -4612,15 +4690,19 @@
             },
             {
               "k": "Per 40HC",
-              "v": "Op aanvraag"
+              "v": "≈ 3.300 m²"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4702,7 +4784,7 @@
             },
             {
               "q": "Kan ik het met mijn eigen branding bestellen?",
-              "a": "Ja. Wij verpakken volgens uw specificatie met uw eigen labels, barcodes of inlegkaarten en bevestigen containerhoeveelheden voor uw maatverdeling. De MOQ is bespreekbaar."
+              "a": "Ja. Wij verpakken volgens uw specificatie met uw eigen labels, barcodes of inlegkaarten en bevestigen containerhoeveelheden voor uw maatverdeling. De MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         }
@@ -4802,12 +4884,16 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4862,7 +4948,7 @@
                 "h3": "Hoe verhoudt het zich tot andere uitvoeringen"
               },
               {
-                "p": "Het vaste natuurlijk zwarte paneel is hetzelfde formaat in donkere stokken. Onze panelen met houten frame, zoals de Japanse Kumo of Misugaki, gebruiken dunnere stokken van 13–18 mm in een decoratief frame. Een natuurlijke bamboe schutting op rol is lichter en flexibel, bedoeld om uit te rollen over iets wat er al staat."
+                "p": "Het vaste natuurlijk zwarte paneel is hetzelfde formaat in donkere stokken. Onze panelen met houten frame, zoals de Japanse Kumo of Misugaki, gebruiken dunnere stokken van 20–30 mm in een decoratief frame. Een natuurlijke bamboe schutting op rol is lichter en flexibel, bedoeld om uit te rollen over iets wat er al staat."
               }
             ]
           },
@@ -4938,12 +5024,16 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -5017,18 +5107,18 @@
             },
             {
               "q": "Kan ik naturel en zwarte panelen in één zending mengen?",
-              "a": "Ja. Beide hebben dezelfde maten, dus een gemengde order is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is bespreekbaar."
+              "a": "Ja. Beide hebben dezelfde maten, dus een gemengde order is eenvoudig te plannen. Private-labelverpakking is welkom en de MOQ is één 20GP- of 40HQ-container (producten mogen gemengd)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Japanse Kumo bamboe schuttingpaneel",
           "metaTitle": "Japanse bamboe schutting Kumo — groothandel",
-          "cardDesc": "Japans paneel met frame: rechtopstaande stokken van 13–18 mm en horizontale regels.",
+          "cardDesc": "Japans paneel met frame: rechtopstaande stokken van 20–30 mm en horizontale regels.",
           "eyebrow": "Japanse stijl · Paneel met frame",
-          "pill": "Bamboeframe · stokken Ø 13–18 mm",
-          "lead": "Een Japans bamboe schuttingpaneel met een rond bamboeframe, rechtopstaande stokken van 13–18 mm en horizontale regels. Vijf maten van 45 × 120 tot 88 × 190 cm.",
-          "desc": "Het Kumo-paneel brengt een strakke Japanse tuinuitstraling in een kant-en-klaar frame. Slanke rechtopstaande stokken vullen een rond bamboeframe, doorkruist door horizontale regels, en een versie met houten frame is verkrijgbaar in vijf standaardmaten.",
+          "pill": "Bamboeframe · stokken Ø 20–30 mm",
+          "lead": "Een Japans bamboe schuttingpaneel met een rond bamboeframe, rechtopstaande stokken van 20–30 mm en horizontale regels. Zes maten van 90 × 90 tot 180 × 180 cm.",
+          "desc": "Het Kumo-paneel brengt een strakke Japanse tuinuitstraling in een kant-en-klaar frame. Slanke rechtopstaande stokken vullen een rond bamboeframe, doorkruist door horizontale regels, en er is ook een versie met houten frame. Beide zijn verkrijgbaar in zes standaardmaten.",
           "facts": [
             {
               "k": "Stijl",
@@ -5036,7 +5126,7 @@
             },
             {
               "k": "Stokken",
-              "v": "Rechtopstaand, 13–18 mm"
+              "v": "Rechtopstaand, 20–30 mm"
             },
             {
               "k": "Frame",
@@ -5044,7 +5134,7 @@
             },
             {
               "k": "Maten",
-              "v": "45 × 120 tot 88 × 190 cm"
+              "v": "90 × 90 tot 180 × 180 cm"
             }
           ],
           "why": "Het is het eenvoudigste van onze Japanse panelen: verticale stokken en horizontale regels in een net frame, zonder decoratieve bovenkant of knoopwerk. Kies het voor een rustige, geordende Japanse bamboe schutting die past bij zowel traditionele als moderne tuinen.",
@@ -5055,11 +5145,11 @@
             },
             {
               "k": "Frame",
-              "v": "Rond bamboeframe · versie met houten frame"
+              "v": "Rond frame van Moso-bamboe (Ø 70–80 mm) · of frame van geïmporteerd vurenhout"
             },
             {
               "k": "Stokken",
-              "v": "Rechtopstaand, Ø 13–18 mm"
+              "v": "Rechtopstaand, Ø 20–30 mm"
             },
             {
               "k": "Regels",
@@ -5067,48 +5157,56 @@
             },
             {
               "k": "Maten",
-              "v": "B 45–165 cm × H 120–190 cm (5 maten)"
+              "v": "B 90–180 cm × H 90–180 cm (6 maten)"
             },
             {
               "k": "Per 40HC",
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Vijf standaardmaten voor het paneel met houten frame, weergegeven als breedte × hoogte.",
+            "lead": "Zes standaardmaten, weergegeven als breedte × hoogte.",
             "cols": [
               "Breedte",
               "Hoogte"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Maatwerk op aanvraag."
@@ -5118,10 +5216,10 @@
             "title": "Een rustig, geordend Japans paneel",
             "body": [
               {
-                "p": "Ons Japanse Kumo bamboe schuttingpaneel is opgebouwd rond een rond bamboeframe. Daarbinnen staan slanke rechtopstaande stokken van 13–18 mm dicht op elkaar, doorkruist door horizontale regels die ze op één lijn houden. Het resultaat is een rustig, regelmatig patroon van verticalen — het soort schutting dat de beplanting omlijst in plaats van ermee te concurreren. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
+                "p": "Ons Japanse Kumo bamboe schuttingpaneel is opgebouwd rond een rond bamboeframe. Daarbinnen staan slanke rechtopstaande stokken van 20–30 mm dicht op elkaar, doorkruist door horizontale regels die ze op één lijn houden. Het resultaat is een rustig, regelmatig patroon van verticalen — het soort schutting dat de beplanting omlijst in plaats van ermee te concurreren. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
               },
               {
-                "p": "Een versie met houten frame wordt gemaakt in vijf standaardmaten, van een smal accentpaneel van 45 × 120 cm tot een hoog scherm van 88 × 190 cm. De maat van 165 × 120 cm werkt als lage, brede erfgrens langs een terras of pad."
+                "p": "Zes standaardmaten lopen van een vierkant accentpaneel van 90 × 90 cm tot een volledig scherm van 180 × 180 cm. De maat van 180 × 120 cm werkt als lage, brede erfgrens langs een terras of pad."
               },
               {
                 "h3": "Toepassingen"
@@ -5145,7 +5243,7 @@
           "faq": [
             {
               "q": "In welke maten wordt het Kumo-paneel gemaakt?",
-              "a": "Het paneel met houten frame is verkrijgbaar in vijf maten (breedte × hoogte): 45 × 120, 88 × 120, 165 × 120, 88 × 150 en 88 × 190 cm. De maat van 165 × 120 cm past bij lage erfgrenzen; 88 × 190 cm geeft afscherming op volle hoogte. Maatwerk maken wij op aanvraag."
+              "a": "Zes maten (breedte × hoogte): 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 en 180 × 180 cm. De maat van 180 × 120 cm past bij lage erfgrenzen; 180 × 180 cm geeft afscherming op volle hoogte. Maatwerk maken wij op aanvraag."
             },
             {
               "q": "Wat is het verschil tussen het Kumo- en het Misugaki-paneel?",
@@ -5157,7 +5255,7 @@
             },
             {
               "q": "Kunt u het onder ons eigen merk leveren?",
-              "a": "Ja. Private-labelverpakking met uw labels, barcodes of inlegkaarten is welkom en de MOQ is bespreekbaar. Kumo kan samen met onze andere panelen met frame worden verzonden, die dezelfde maten hebben."
+              "a": "Ja. Private-labelverpakking met uw labels, barcodes of inlegkaarten is welkom. De minimale afname is één 20GP- of 40HQ-container, en Kumo-panelen kunnen met onze andere panelen en bamboe schuttingrollen worden gecombineerd om die te vullen."
             }
           ]
         },
@@ -5166,8 +5264,8 @@
           "metaTitle": "Bamboe schuttingpaneel met lattentop — groothandel",
           "cardDesc": "Donker houten frame, open lattentop, voorzijde van naturel of gecarboniseerd bamboe.",
           "eyebrow": "Paneel met frame · Lattentop",
-          "pill": "Houten frame · bamboe Ø 13–18 mm",
-          "lead": "Een bamboe schuttingpaneel met donker houten frame en een decoratieve open lattentop boven een voorzijde van bamboe van 13–18 mm met geknoopte regels. Naturel of gecarboniseerd.",
+          "pill": "Houten frame · bamboe Ø 20–30 mm",
+          "lead": "Een bamboe schuttingpaneel met donker houten frame en een decoratieve open lattentop boven een voorzijde van bamboe van 20–30 mm met geknoopte regels. Naturel of gecarboniseerd.",
           "desc": "Het paneel met lattentop combineert privacy onderaan met een lichte, open band erboven. Een donker houten frame omvat een voorzijde van naturel bamboe, doorkruist door geknoopte regels, afgewerkt met een decoratieve lattentop. Een gecarboniseerde versie geeft een warmere, donkerdere tint.",
           "facts": [
             {
@@ -5176,7 +5274,7 @@
             },
             {
               "k": "Voorzijde",
-              "v": "Bamboe 13–18 mm, geknoopte regels"
+              "v": "Bamboe 20–30 mm, geknoopte regels"
             },
             {
               "k": "Bovenkant",
@@ -5195,7 +5293,7 @@
             },
             {
               "k": "Bamboevoorzijde",
-              "v": "Ø 13–18 mm, geknoopte regels"
+              "v": "Ø 20–30 mm, geknoopte regels"
             },
             {
               "k": "Bovenkant",
@@ -5207,35 +5305,47 @@
             },
             {
               "k": "Maten",
-              "v": "B 45–165 cm × H 120–190 cm (5 maten)"
+              "v": "B 90–180 cm × H 90–180 cm (10 maten)"
             },
             {
               "k": "Per 40HC",
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte, in naturel of gecarboniseerd.",
+            "lead": "Tien standaardmaten, weergegeven als breedte × hoogte, in naturel of gecarboniseerd.",
             "cols": [
               "Breedte",
               "Hoogte"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5243,12 +5353,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Maatwerk op aanvraag."
@@ -5258,10 +5380,10 @@
             "title": "Privacy onderaan, licht erboven",
             "body": [
               {
-                "p": "Ons bamboe schuttingpaneel met lattentop is opgebouwd in een donker houten frame. De hoofdvoorzijde is naturel bamboe van 13–18 mm, doorkruist door regels die met decoratieve knopen zijn vastgebonden. Erboven zit een open lattentop die licht en doorkijkjes doorlaat, zodat het paneel op ooghoogte afschermt zonder de lucht af te sluiten. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
+                "p": "Ons bamboe schuttingpaneel met lattentop is opgebouwd in een donker houten frame. De hoofdvoorzijde is naturel bamboe van 20–30 mm, doorkruist door regels die met decoratieve knopen zijn vastgebonden. Erboven zit een open lattentop die licht en doorkijkjes doorlaat, zodat het paneel op ooghoogte afschermt zonder de lucht af te sluiten. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
               },
               {
-                "p": "Het contrast tussen het donkere frame en het lichte bamboe geeft het paneel een strakke, afgewerkte contour. Het past bij tuinen waar de schutting onderdeel is van het ontwerp en niet slechts een achtergrond. Vijf standaardmaten lopen van een smal paneel van 45 × 120 cm tot een hoog scherm van 88 × 190 cm, met een brede optie van 165 × 120 cm voor lage erfgrenzen."
+                "p": "Het contrast tussen het donkere frame en het lichte bamboe geeft het paneel een strakke, afgewerkte contour. Het past bij tuinen waar de schutting onderdeel is van het ontwerp en niet slechts een achtergrond. Tien standaardmaten lopen van een paneel van 90 × 90 cm tot een volledig scherm van 180 × 180 cm, met brede opties van 165 × 120 en 180 × 120 cm voor lage erfgrenzen."
               },
               {
                 "h3": "Naturel of gecarboniseerd"
@@ -5285,7 +5407,7 @@
           "faq": [
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Vijf maten (breedte × hoogte): 45 × 120, 88 × 120, 165 × 120, 88 × 150 en 88 × 190 cm, in naturel of gecarboniseerd. Maatwerk maken wij op aanvraag."
+              "a": "Tien maten (breedte × hoogte): 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 en 180 × 180 cm, in naturel of gecarboniseerd. Maatwerk maken wij op aanvraag."
             },
             {
               "q": "Wat is het verschil tussen naturel en gecarboniseerd?",
@@ -5306,9 +5428,9 @@
           "metaTitle": "Japanse bamboe schutting Misugaki — groothandel",
           "cardDesc": "Horizontale stokken, rechtopstaande latten, zwarte touwknopen, op korte pootjes.",
           "eyebrow": "Japanse stijl · Traditioneel",
-          "pill": "Houten frame · stokken Ø 13–18 mm",
+          "pill": "Houten frame · stokken Ø 20–30 mm",
           "lead": "Een traditionele Japanse Misugaki bamboe schutting: dunne horizontale stokken, vastgehouden door rechtopstaande latten met zwarte touwknopen, in een donker houten frame op korte pootjes.",
-          "desc": "Misugaki is een van de klassieke Japanse bamboeschuttingstijlen. Wij bouwen hem in een donker houten frame met horizontale stokken van 13–18 mm, rechtopstaande latten en zwarte touwknopen, en plaatsen het paneel op korte pootjes, in vijf standaardmaten.",
+          "desc": "Misugaki is een van de klassieke Japanse bamboeschuttingstijlen. Wij bouwen hem in een donker houten frame met horizontale stokken van 20–30 mm, rechtopstaande latten en zwarte touwknopen, en plaatsen het paneel op korte pootjes, in vijf standaardmaten.",
           "facts": [
             {
               "k": "Stijl",
@@ -5316,7 +5438,7 @@
             },
             {
               "k": "Stokken",
-              "v": "Horizontaal, 13–18 mm"
+              "v": "Horizontaal, 20–30 mm"
             },
             {
               "k": "Detail",
@@ -5335,7 +5457,7 @@
             },
             {
               "k": "Stokken",
-              "v": "Horizontaal, Ø 13–18 mm"
+              "v": "Horizontaal, Ø 20–30 mm"
             },
             {
               "k": "Latten",
@@ -5347,48 +5469,64 @@
             },
             {
               "k": "Maten",
-              "v": "B 45–165 cm × H 120–190 cm (5 maten)"
+              "v": "B 90–180 cm × H 60–150 cm incl. pootjes (5 maten)"
             },
             {
               "k": "Per 40HC",
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte.",
+            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte inclusief de pootjes.",
             "cols": [
               "Breedte",
-              "Hoogte"
+              "Hoogte incl. pootjes",
+              "Hoogte excl. pootjes",
+              "Pootjes"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Maatwerk op aanvraag."
@@ -5398,10 +5536,10 @@
             "title": "Een klassieke Japanse schutting, klaar om te plaatsen",
             "body": [
               {
-                "p": "Misugaki is een traditionele stijl Japanse bamboeschutting, opgebouwd uit dunne stokken die horizontaal liggen en door rechtopstaande latten worden vastgehouden. Ons Misugaki bamboe schuttingpaneel volgt dat patroon: horizontale stokken van 13–18 mm, rechtopstaande latten die met zwarte touwknopen zijn vastgebonden en een donker houten frame dat het lichte bamboe doet uitkomen."
+                "p": "Misugaki is een traditionele stijl Japanse bamboeschutting, opgebouwd uit dunne stokken die horizontaal liggen en door rechtopstaande latten worden vastgehouden. Ons Misugaki bamboe schuttingpaneel volgt dat patroon: horizontale stokken van 20–30 mm, rechtopstaande latten die met zwarte touwknopen zijn vastgebonden en een donker houten frame dat het lichte bamboe doet uitkomen."
               },
               {
-                "p": "Het paneel staat op korte pootjes, waardoor het bamboe iets van de grond komt. Vijf standaardmaten lopen van een accentpaneel van 45 × 120 cm tot een scherm van 88 × 190 cm, met een brede optie van 165 × 120 cm voor lage stukken. De horizontale lijnen laten een ruimte breder en rustiger aanvoelen, en daarom wordt deze stijl zo vaak gebruikt om Japanse tuinen, entrees en theetuinpaden te omlijsten."
+                "p": "Het paneel staat op korte pootjes van 15–20 cm, waardoor het bamboe van de grond komt. Vijf standaardmaten lopen van een laag randpaneel van 90 × 60 cm tot een scherm van 120 × 150 cm, met een brede optie van 180 × 120 cm voor langere stukken. De horizontale lijnen laten een ruimte breder en rustiger aanvoelen, en daarom wordt deze stijl zo vaak gebruikt om Japanse tuinen, entrees en theetuinpaden te omlijsten."
               },
               {
                 "h3": "Toepassingen"
@@ -5429,7 +5567,7 @@
             },
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Vijf maten (breedte × hoogte): 45 × 120, 88 × 120, 165 × 120, 88 × 150 en 88 × 190 cm. Maatwerk op aanvraag."
+              "a": "Vijf maten (breedte × hoogte inclusief de pootjes): 90 × 60, 90 × 90, 120 × 120, 180 × 120 en 120 × 150 cm. De pootjes zijn 15–20 cm lang. Maatwerk op aanvraag."
             },
             {
               "q": "Hoe monteer ik het?",
@@ -5448,7 +5586,7 @@
           "eyebrow": "Paneel met frame · Rustieke structuur",
           "pill": "Bamboetakken · houten frame",
           "lead": "Een paneel met houten frame, gevuld met dichte bamboetakken en doorkruist door bamboeregels met zwarte knopen — rustieke structuur in een net frame. Naturel of natuurlijk zwart.",
-          "desc": "Het takkenpaneel brengt de zachte rijshoutstructuur van bamboetakken in een stijf houten frame. Horizontale bamboeregels met zwarte knopen houden de takken op hun plaats, in naturel of natuurlijk zwarte takken en vijf standaardmaten.",
+          "desc": "Het takkenpaneel brengt de zachte rijshoutstructuur van bamboetakken in een stijf houten frame. Horizontale bamboeregels met zwarte knopen houden de takken op hun plaats, in naturel of natuurlijk zwarte takken en 13 standaardmaten.",
           "facts": [
             {
               "k": "Vulling",
@@ -5487,35 +5625,43 @@
             },
             {
               "k": "Maten",
-              "v": "B 45–165 cm × H 120–190 cm (5 maten)"
+              "v": "B 45–180 cm × H 90–180 cm (13 maten)"
             },
             {
               "k": "Per 40HC",
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte, in beide uitvoeringen.",
+            "lead": "Dertien standaardmaten, weergegeven als breedte × hoogte, in beide uitvoeringen.",
             "cols": [
               "Breedte",
               "Hoogte"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5523,12 +5669,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Maatwerk op aanvraag."
@@ -5541,7 +5715,7 @@
                 "p": "Ons bamboe takkenpaneel is een houten frame vol dichte bamboetakken. Horizontale bamboeregels lopen over de voorzijde en zijn met zwarte knopen vastgebonden, waardoor ze de takken op hun plaats houden en een ambachtelijk detail toevoegen. De vulling schermt het zicht goed af, terwijl de fijne takken een zachte, natuurlijke structuur behouden. Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
               },
               {
-                "p": "Er worden twee versies gemaakt: naturel takken in een warme strokleur, en natuurlijk zwarte takken voor een donkerder, dramatischer paneel. In beide is de kleur die van het bamboe zelf. Beide versies hebben hetzelfde houten frame, dezelfde regels en vijf standaardmaten, zodat ze in één order kunnen worden gecombineerd."
+                "p": "Er worden twee versies gemaakt: naturel takken in een warme strokleur, en natuurlijk zwarte takken voor een donkerder, dramatischer paneel. In beide is de kleur die van het bamboe zelf. Beide versies hebben hetzelfde frame van Chinees sparrenhout met een gecarboniseerde afwerking, dezelfde regels en 13 standaardmaten, zodat ze in één order kunnen worden gecombineerd."
               },
               {
                 "h3": "Toepassingen"
@@ -5565,7 +5739,7 @@
           "faq": [
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Vijf maten (breedte × hoogte): 45 × 120, 88 × 120, 165 × 120, 88 × 150 en 88 × 190 cm, in naturel of natuurlijk zwarte takken. De maat van 165 × 120 cm past bij lage erfgrenzen. Maatwerk op aanvraag."
+              "a": "Dertien maten (breedte × hoogte): 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 en 180 × 180 cm, in naturel of natuurlijk zwarte takken. De maat van 165 × 120 cm past bij lage erfgrenzen. Maatwerk op aanvraag."
             },
             {
               "q": "Is de zwarte versie geverfd?",
@@ -5587,7 +5761,7 @@
           "cardDesc": "Smalle Japanse mouwschutting met hoge paal en gebogen lattentop.",
           "eyebrow": "Japanse stijl · Accentscherm",
           "pill": "Natuurlijk geel bamboe · 90 mm dik",
-          "lead": "Een Japanse mouwschutting: een smal bamboepaneel met een hoge paal, gebogen lattentop en rechtopstaande stokken eronder. Vier maten van 45 × 120 tot 90 × 170 cm.",
+          "lead": "Een Japanse mouwschutting: een smal bamboepaneel met een hoge paal, gebogen lattentop en rechtopstaande stokken eronder. Vijf maten van 45 × 120 tot 90 × 170 cm.",
           "desc": "Sode-gaki betekent „mouwschutting” — een kort, decoratief scherm dat uitsteekt vanaf een muur, een poort of de hoek van een gebouw. De onze is van natuurlijk geel bamboe met een hoge bamboepaal, een gebogen lattentop en rechtopstaande stokken, 90 mm dik.",
           "facts": [
             {
@@ -5619,7 +5793,7 @@
             },
             {
               "k": "Maten",
-              "v": "4 maten, B 45–90 cm × H 120–170 cm"
+              "v": "5 maten, B 45–90 cm × H 120–170 cm"
             },
             {
               "k": "Dikte",
@@ -5634,17 +5808,21 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Vier standaardmaten, weergegeven als breedte × hoogte, met verpakte afmetingen.",
+            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte, met verpakte afmetingen.",
             "cols": [
               "Breedte × hoogte (in)",
               "Breedte × hoogte (cm)",
@@ -5671,6 +5849,12 @@
                 "72 × 172 cm · D 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · D 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5687,7 +5871,7 @@
                 "p": "In Japanse tuinen is een sode-gaki of mouwschutting een kort scherm dat uitsteekt vanaf een gebouw, een muur of een poort, als een mouw van een kimono. Het sluit geen ruimte af; het omlijst een uitzicht, verbergt iets functioneels of geeft een beplantingsgroep een achtergrond."
               },
               {
-                "p": "Onze Sode-gaki bamboe mouwschutting is gemaakt van natuurlijk geel bamboe. Een hoge bamboepaal vormt één zijde, een gebogen lattentop zwiept ervan weg en rechtopstaande stokken vullen het paneel eronder. Het paneel is 90 mm dik en verkrijgbaar in vier maten, van een compacte 45 × 120 cm (18 × 48 in) tot 90 × 170 cm (36 × 68 in). Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
+                "p": "Onze Sode-gaki bamboe mouwschutting is gemaakt van natuurlijk geel bamboe. Een hoge bamboepaal vormt één zijde, een gebogen lattentop zwiept ervan weg en rechtopstaande stokken vullen het paneel eronder. Het paneel is 90 mm dik en verkrijgbaar in vijf maten, van een compacte 45 × 120 cm (18 × 48 in) tot 90 × 170 cm (36 × 68 in). Zoals al ons bamboe is het hernieuwbaar en gemaakt zonder pesticiden, formaldehyde of giftige lijmen."
               },
               {
                 "h3": "Toepassingen"
@@ -5715,11 +5899,11 @@
             },
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Vier maten (breedte × hoogte): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) en 36 × 68 in (90 × 170 cm), allemaal 90 mm dik."
+              "a": "Vijf maten (breedte × hoogte): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) en 36 × 68 in (90 × 170 cm), allemaal 90 mm dik."
             },
             {
               "q": "Wat zijn de verpakte afmetingen?",
-              "a": "Respectievelijk 47 × 122, 62 × 172, 72 × 172 en 92 × 172 cm, elk 95 mm dik, wat helpt bij de planning van dozen en containers."
+              "a": "Respectievelijk 47 × 122, 62 × 172, 72 × 172, 77 × 172 en 92 × 172 cm, elk 95 mm dik, wat helpt bij de planning van dozen en containers."
             },
             {
               "q": "Hoe monteer ik hem?",
@@ -5733,8 +5917,8 @@
           "cardDesc": "Japanse vleugelschutting: gebogen bovenregel boven open ruiten van gespleten bamboe.",
           "eyebrow": "Japanse stijl · Open latwerk",
           "pill": "Natuurlijk geel bamboe · 90 mm dik",
-          "lead": "Een Japanse vleugelschutting met een bamboepaal, een zwierige gebogen bovenregel en een open ruitvormig latwerk van gespleten bamboe. Zes maten van 60 × 60 tot 200 × 90 cm.",
-          "desc": "Koetsu-gaki is een Japanse bamboeschuttingstijl die bekendstaat om zijn gebogen bovenkant en open ruitvormig latwerk. De onze is van natuurlijk geel bamboe met aan één kant een bamboepaal, 90 mm dik, in zes maten van een laag accent van 60 × 60 cm tot een vleugel van 180 × 120 cm.",
+          "lead": "Een Japanse vleugelschutting met een bamboepaal, een zwierige gebogen bovenregel en een open ruitvormig latwerk van gespleten bamboe. Vijf maten van 60 × 60 tot 180 × 118 cm.",
+          "desc": "Koetsu-gaki is een Japanse bamboeschuttingstijl die bekendstaat om zijn gebogen bovenkant en open ruitvormig latwerk. De onze is van natuurlijk geel bamboe met aan één kant een bamboepaal, 90 mm dik, in vijf maten van een laag accent van 60 × 60 cm tot een vleugel van 180 × 118 cm.",
           "facts": [
             {
               "k": "Stijl",
@@ -5750,7 +5934,7 @@
             },
             {
               "k": "Maten",
-              "v": "24 × 24 in tot 79 × 36 in"
+              "v": "24 × 24 in tot 72 × 46 in"
             }
           ],
           "why": "Het is het meest open en beeldhouwkundige stuk in het assortiment: het omlijst en verdeelt zonder te verbergen, zodat beplanting zichtbaar blijft door het latwerk. Kies het voor lage accenten en tuinelementen en niet voor privacy.",
@@ -5765,7 +5949,7 @@
             },
             {
               "k": "Maten",
-              "v": "6 maten, B 60–200 cm × H 60–120 cm"
+              "v": "5 maten, B 60–180 cm × H 60–118 cm"
             },
             {
               "k": "Dikte",
@@ -5780,17 +5964,21 @@
               "v": "Op aanvraag"
             },
             {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standaardmaten",
-            "lead": "Zes standaardmaten, weergegeven als breedte × hoogte.",
+            "lead": "Vijf standaardmaten, weergegeven als breedte × hoogte.",
             "cols": [
               "Breedte × hoogte (in)",
               "Breedte × hoogte (cm)",
@@ -5803,8 +5991,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5818,13 +6006,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5838,7 +6021,7 @@
                 "p": "Koetsu-gaki is een traditionele Japanse bamboeschuttingstijl, vernoemd naar de Koetsu-ji-tempel in Kyoto. Het kenmerk is een lange bovenregel die vanaf een paal naar beneden buigt, over een open latwerk van gekruiste bamboe. Het is een schutting om naar en doorheen te kijken, geen scherm om achter te schuilen."
               },
               {
-                "p": "Onze Koetsu-gaki bamboe vleugelschutting is gemaakt van natuurlijk geel bamboe. Een bamboepaal verankert één uiteinde, de gebogen bovenregel zwiept ervan weg en gespleten bamboe vormt eronder een open ruitvormig latwerk. Het paneel is 90 mm dik en verkrijgbaar in zes maten, van een accent van 60 × 60 cm (24 × 24 in) tot een laag stuk van 200 × 90 cm (79 × 36 in)."
+                "p": "Onze Koetsu-gaki bamboe vleugelschutting is gemaakt van natuurlijk geel bamboe. Een bamboepaal verankert één uiteinde, de gebogen bovenregel zwiept ervan weg en gespleten bamboe vormt eronder een open ruitvormig latwerk. Het paneel is 90 mm dik en verkrijgbaar in vijf maten, van een accent van 60 × 60 cm (24 × 24 in) tot een vleugel van 180 × 118 cm (72 × 46 in)."
               },
               {
                 "h3": "Toepassingen"
@@ -5866,7 +6049,7 @@
             },
             {
               "q": "Welke maten zijn beschikbaar?",
-              "a": "Zes maten (breedte × hoogte): 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) en 79 × 36 in (200 × 90 cm), allemaal 90 mm dik."
+              "a": "Vijf maten (breedte × hoogte): 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) en 72 × 46 in (180 × 118 cm), allemaal 90 mm dik."
             },
             {
               "q": "Hoe wordt hij verpakt?",
@@ -5931,12 +6114,20 @@
               "v": "Plastic schuim + pallet"
             },
             {
+              "k": "Ook als rol",
+              "v": "H 1,0 · 1,5 · 1,8 · 2,0 m × B 1,8 of 3,0 m"
+            },
+            {
+              "k": "Levertijd",
+              "v": "Monsters 5–10 dagen · 15–30 dagen per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "1 × 20GP of 40HQ · producten mixen mag · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Shenzhen, China"
             }
           ],
           "sizes": {

@@ -467,11 +467,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -541,7 +541,7 @@
                 "h3": "Wholesale supply, private label and shipping"
               },
               {
-                "p": "Our bamboo fencing ships from Xiamen, China, in full container loads for importers and retail chains. Minimum order quantities are negotiable, and we welcome private-label orders: your own labels, barcodes, packaging and roll sizes. Tell us the products, sizes and quantities you need and we will send a quotation with packing details."
+                "p": "Our bamboo fencing ships from Shanghai, China, in full container loads for importers and retail chains. The minimum order is one 20GP or 40HQ container, and different products can be mixed in it. We welcome private-label orders: your own labels, barcodes, packaging and roll sizes. Tell us the products, sizes and quantities you need and we will send a quotation with packing details."
               },
               {
                 "h3": "A sustainable natural material"
@@ -674,11 +674,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -743,7 +743,7 @@
                 "h3": "Wholesale supply and private label"
               },
               {
-                "p": "We supply bamboo fence panels to importers, garden centres and landscaping wholesalers, loaded from Xiamen, China. Minimum order quantities are negotiable, and panels can be packed and labelled under your own brand. Send us the styles, sizes and quantities you are looking for and we will come back with a quotation and packing details."
+                "p": "We supply bamboo fence panels to importers, garden centres and landscaping wholesalers, loaded from Shanghai, China. The minimum order is one 20GP or 40HQ container, and panels can be mixed with bamboo fence rolls to fill it. Panels can be packed and labelled under your own brand. Send us the styles, sizes and quantities you are looking for and we will come back with a quotation and packing details."
               }
             ]
           },
@@ -2945,20 +2945,20 @@
           "lead": "Standard export and retail packing for bamboo fence rolls, trellis and edging — or tell us your own spec and we pack to order.",
           "options": [
             {
-              "t": "Plastic bag or shrink wrap",
-              "d": "Each roll wrapped individually to keep it clean and tidy on the shelf."
+              "t": "Printed woven bag",
+              "d": "Each roll in a white woven bag, printed with your text or logo."
             },
             {
-              "t": "Bundles",
-              "d": "Rolls strapped together in bundles for efficient container loading."
+              "t": "Window bag with colour page",
+              "d": "A portable bag with a window and a colour insert, ready for the retail shelf."
             },
             {
-              "t": "Label, insert or barcode",
-              "d": "Your own printed label, colour insert or barcode — ready for retail."
+              "t": "No bag, film-wrapped ends",
+              "d": "Rolls without a bag, both ends wrapped in film with printing, a colour page or a hang tag."
             },
             {
-              "t": "Cartons or pallets",
-              "d": "Export cartons or palletised loads on request."
+              "t": "Your labels and barcodes",
+              "d": "Your own labels, barcodes or hang tags. Best unit price from 500 pieces per size."
             }
           ]
         },
@@ -3008,7 +3008,7 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised iron wire (giant canes: wire, bamboo pole or nylon wire)"
+              "v": "Galvanised wire, Ø 1.6 mm, 3–4 strands (giant canes: wire, bamboo pole or nylon wire)"
             },
             {
               "k": "Finish",
@@ -3023,12 +3023,20 @@
               "v": "≈ 2,400 m² (14–20 mm) · ≈ 2,300 m² (20–30 mm) · ≈ 2,100 m² (30–35 mm)"
             },
             {
+              "k": "Roll weight",
+              "v": "Ø 25–28 mm: ≈ 10.5 kg (1.0 × 1.8 m) · ≈ 15.5 kg (1.5 × 1.8 m) · ≈ 23.5 kg (1.8 × 1.8 m) · ≈ 27 kg (2.0 × 1.8 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3160,7 +3168,7 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised wire"
+              "v": "Galvanised wire, Ø 1.6 mm · 3 strands up to 1.0 m high, 4 above"
             },
             {
               "k": "Roll sizes",
@@ -3171,12 +3179,20 @@
               "v": "≈ 2,400 m² (14–20 mm) · ≈ 2,300 m² (20–30 mm) · ≈ 2,100 m² (30–35 mm)"
             },
             {
+              "k": "Roll weight",
+              "v": "Ø 25–28 mm: ≈ 10.7 kg (1.0 × 1.8 m) · ≈ 15.4 kg (1.5 × 1.8 m) · ≈ 21.4 kg (1.8 × 1.8 m) · ≈ 25.3 kg (2.0 × 1.8 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3308,7 +3324,7 @@
             },
             {
               "k": "Grades",
-              "v": "Camel brown, Ø 20–30 mm · budget dark, Ø 10–20 mm"
+              "v": "Camel brown (light carbonized), Ø 20–30 mm · budget dark (also carbonized), Ø 10–20 mm · Ø 30–35, 40–60 and 50–70 mm on request"
             },
             {
               "k": "Finish",
@@ -3316,7 +3332,7 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised wire"
+              "v": "Galvanised wire, Ø 1.6 mm · 3 strands up to 1.0 m high, 4 above"
             },
             {
               "k": "Roll sizes",
@@ -3327,12 +3343,16 @@
               "v": "≈ 2,300 m² (camel brown 20–30 mm) · ≈ 2,600 m² (budget dark 10–20 mm)"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3424,7 +3444,7 @@
             },
             {
               "q": "Can you make custom sizes or private-label packing?",
-              "a": "Yes. Besides the seven standard sizes we make custom heights and widths, and we pack with your own labels, inserts or barcodes. MOQ is negotiable."
+              "a": "Yes. Besides the seven standard sizes we make custom heights and widths, and we pack with your own labels, inserts or barcodes. MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
@@ -3470,7 +3490,7 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised wire"
+              "v": "Galvanised wire, Ø 1.6 mm · 3 strands up to 1.0 m high, 4 above"
             },
             {
               "k": "Roll sizes",
@@ -3481,12 +3501,16 @@
               "v": "≈ 2,300 m²"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3580,18 +3604,18 @@
             },
             {
               "q": "Can I mix mahogany with other colours in one order?",
-              "a": "Yes. Mahogany uses the same roll sizes as our natural, black and carbonized rolls, so a mixed container is straightforward to plan. Private-label packing is welcome and MOQ is negotiable."
+              "a": "Yes. Mahogany uses the same roll sizes as our natural, black and carbonized rolls, so a mixed container is straightforward to plan. Private-label packing is welcome and MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Half-round natural bamboo fence",
           "metaTitle": "Half-Round Bamboo Fence Roll — Giant Canes, Wholesale",
-          "cardDesc": "Giant 40–50 mm canes split in half — flatter, lighter, more per box.",
+          "cardDesc": "Giant 40–60 mm canes split in half — flatter, lighter, more per box.",
           "eyebrow": "Giant canes · Half-round",
-          "pill": "Split giant bamboo · Ø 40–50 mm",
-          "lead": "Giant 40–50 mm natural bamboo canes split lengthwise, rounded side out — the look of giant bamboo in a flatter, lighter roll.",
-          "desc": "Splitting giant bamboo in half keeps the bold, chunky look of 40–50 mm canes from the front while halving the depth of the roll. The result sits flatter against a fence and packs more efficiently: about 2,600–2,800 m² per 40HC.",
+          "pill": "Split giant bamboo · Ø 40–60 mm",
+          "lead": "Giant 40–60 mm natural bamboo canes split lengthwise, rounded side out — the look of giant bamboo in a flatter, lighter roll.",
+          "desc": "Splitting giant bamboo in half keeps the bold, chunky look of 40–60 mm canes from the front while halving the depth of the roll. The result sits flatter against a fence and packs more efficiently: about 2,600–2,800 m² per 40HC.",
           "facts": [
             {
               "k": "Cane",
@@ -3599,7 +3623,7 @@
             },
             {
               "k": "Diameter",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Format",
@@ -3618,7 +3642,7 @@
             },
             {
               "k": "Cane diameter",
-              "v": "40–50 mm (half-round)"
+              "v": "40–60 mm (half-round)"
             },
             {
               "k": "Face",
@@ -3626,28 +3650,36 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised wire"
+              "v": "Galvanised wire, Ø 1.6 mm · 3 strands up to 1.0 m high, 4 above"
             },
             {
               "k": "Roll sizes",
-              "v": "W 1.8 m × H 1.0 · 1.5 · 1.8 m · custom on request"
+              "v": "W 1.8 m × H 1.0 · 1.5 · 1.8 · 2.0 m · custom on request"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2,600–2,800 m²"
             },
             {
+              "k": "Roll weight",
+              "v": "≈ 9.2 kg (1.0 × 1.8 m) · ≈ 14.2 kg (1.5 × 1.8 m) · ≈ 18.8 kg (1.8 × 1.8 m) · ≈ 23.7 kg (2.0 × 1.8 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Three standard heights, all 1.8 m wide.",
+            "lead": "Four standard heights, all 1.8 m wide.",
             "cols": [
               "Height",
               "Width",
@@ -3668,6 +3700,11 @@
                 "1.8 m",
                 "1.8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2.0 m",
+                "1.8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Other heights and widths on request."
@@ -3677,7 +3714,7 @@
             "title": "Giant bamboo, split for a flatter roll",
             "body": [
               {
-                "p": "Our half-round natural bamboo fence starts with giant bamboo canes of 40–50 mm. Each cane is split in half lengthwise, and the halves are lined up with the rounded side facing out. From the front the fence reads as a wall of big, round canes; from behind it is flat, so it sits snugly against an existing fence or wall. It is natural yellow bamboo, with the colour and grain variation that comes with it."
+                "p": "Our half-round natural bamboo fence starts with giant bamboo canes of 40–60 mm. Each cane is split in half lengthwise, and the halves are lined up with the rounded side facing out. From the front the fence reads as a wall of big, round canes; from behind it is flat, so it sits snugly against an existing fence or wall. It is natural yellow bamboo, with the colour and grain variation that comes with it."
               },
               {
                 "p": "Halving the canes also halves the depth of the roll. That makes the screen lighter to handle and much more compact to ship — about 2,600–2,800 m² per 40HC container, compared with roughly 2,100–2,400 m² for our round bamboo fence rolls."
@@ -3699,7 +3736,7 @@
           "faq": [
             {
               "q": "What does 'half-round' mean?",
-              "a": "Each giant 40–50 mm bamboo cane is split in half lengthwise. The halves are wired side by side with the rounded side facing out, so the front looks like whole canes while the back is flat."
+              "a": "Each giant 40–60 mm bamboo cane is split in half lengthwise. The halves are wired side by side with the rounded side facing out, so the front looks like whole canes while the back is flat."
             },
             {
               "q": "Why is the container quantity higher than for round rolls?",
@@ -3707,7 +3744,7 @@
             },
             {
               "q": "What sizes are available?",
-              "a": "Standard rolls are 1.8 m wide in heights of 1.0, 1.5 and 1.8 m. Other sizes can be made on request."
+              "a": "Standard rolls are 1.8 m wide in heights of 1.0, 1.5, 1.8 and 2.0 m. Other sizes can be made on request."
             },
             {
               "q": "How do I fit it?",
@@ -3720,9 +3757,9 @@
           "metaTitle": "Half-Round Black Bamboo Fence — Giant Canes, Wholesale",
           "cardDesc": "Giant natural black canes split in half for a bold, dark screen.",
           "eyebrow": "Giant canes · Natural black",
-          "pill": "Split natural black bamboo · Ø 40–50 mm",
+          "pill": "Split natural black bamboo · Ø 40–60 mm",
           "lead": "Giant natural black bamboo split in half, rounded side out — a bold, dark black bamboo fence that sits flat and ships about 2,600–2,800 m² per 40HC.",
-          "desc": "The darkest, boldest fence in the bamboo series. Giant 40–50 mm natural black canes are split lengthwise and wired with the rounded side out, combining the scale of giant canes with the bamboo's own dark colour — no paint or dye.",
+          "desc": "The darkest, boldest fence in the bamboo series. Giant 40–60 mm natural black canes are split lengthwise and wired with the rounded side out, combining the scale of giant canes with the bamboo's own dark colour — no paint or dye.",
           "facts": [
             {
               "k": "Cane",
@@ -3734,7 +3771,7 @@
             },
             {
               "k": "Diameter",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Per 40HC",
@@ -3749,7 +3786,7 @@
             },
             {
               "k": "Cane diameter",
-              "v": "40–50 mm (half-round)"
+              "v": "40–60 mm (half-round)"
             },
             {
               "k": "Colour",
@@ -3757,28 +3794,36 @@
             },
             {
               "k": "Binding",
-              "v": "Galvanised wire"
+              "v": "Galvanised wire, Ø 1.6 mm · 3 strands up to 1.0 m high, 4 above"
             },
             {
               "k": "Roll sizes",
-              "v": "W 1.8 m × H 1.0 · 1.5 · 1.8 m · custom on request"
+              "v": "W 1.8 m × H 1.0 · 1.5 · 1.8 · 2.0 m · custom on request"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2,600–2,800 m²"
             },
             {
+              "k": "Roll weight",
+              "v": "≈ 8.9 kg (1.0 × 1.8 m) · ≈ 13.8 kg (1.5 × 1.8 m) · ≈ 15.3 kg (1.8 × 1.8 m) · ≈ 18.1 kg (2.0 × 1.8 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Three standard heights, all 1.8 m wide — the same as the natural half-round.",
+            "lead": "Four standard heights, all 1.8 m wide — the same as the natural half-round.",
             "cols": [
               "Height",
               "Width",
@@ -3799,6 +3844,11 @@
                 "1.8 m",
                 "1.8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2.0 m",
+                "1.8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Other heights and widths on request; natural and black half-round rolls can share a container."
@@ -3808,7 +3858,7 @@
             "title": "Big canes, dark colour, flat back",
             "body": [
               {
-                "p": "This is our half-round fence made from natural black bamboo. Giant 40–50 mm canes are split in half lengthwise, then wired side by side with the rounded side out. The front shows a strong rhythm of large, dark canes; the flat back lets the screen sit close to a fence or wall. Halving the canes also makes the roll slimmer, lighter to handle and more compact to ship than whole canes of the same size."
+                "p": "This is our half-round fence made from natural black bamboo. Giant 40–60 mm canes are split in half lengthwise, then wired side by side with the rounded side out. The front shows a strong rhythm of large, dark canes; the flat back lets the screen sit close to a fence or wall. Halving the canes also makes the roll slimmer, lighter to handle and more compact to ship than whole canes of the same size."
               },
               {
                 "p": "The colour is the bamboo's own. Natural black bamboo darkens as it grows, so there is no coating to chip, and each cane carries slight variation from deep black to brown-black. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
@@ -3839,7 +3889,7 @@
             },
             {
               "q": "What sizes are available?",
-              "a": "Standard rolls are 1.8 m wide in heights of 1.0, 1.5 and 1.8 m; the 1.8 m height is the closest to a 6 ft screen. Other sizes are available on request."
+              "a": "Standard rolls are 1.8 m wide in heights of 1.0, 1.5, 1.8 and 2.0 m; the 1.8 m height is the closest to a 6 ft screen. Other sizes are available on request."
             },
             {
               "q": "How much fits in a container?",
@@ -3847,7 +3897,7 @@
             },
             {
               "q": "Can I order natural and black half-round together?",
-              "a": "Yes. Both share the same sizes and container yield, so you can mix them in one load. Private-label packing is welcome and MOQ is negotiable."
+              "a": "Yes. Both share the same sizes and container yield, so you can mix them in one load. Private-label packing is welcome and MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
@@ -3904,12 +3954,16 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3995,7 +4049,7 @@
             },
             {
               "q": "Can you pack it for retail?",
-              "a": "Yes. We pack to your specification, including your own labels, barcodes and inserts. Because the trellis folds closed, it packs compactly for shipping and display. MOQ is negotiable."
+              "a": "Yes. We pack to your specification, including your own labels, barcodes and inserts. Because the trellis folds closed, it packs compactly for shipping and display. MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
@@ -4052,12 +4106,16 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4143,7 +4201,7 @@
             },
             {
               "q": "Can I order natural and black trellis together?",
-              "a": "Yes. They share the same sizes, so a mixed order or a two-colour retail display is easy to plan. Private-label packing is welcome and MOQ is negotiable."
+              "a": "Yes. They share the same sizes, so a mixed order or a two-colour retail display is easy to plan. Private-label packing is welcome and MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
@@ -4152,13 +4210,13 @@
           "metaTitle": "Natural Bamboo Edging Roll — Lawn & Border, Wholesale",
           "cardDesc": "Rolled bamboo border edging, 20–45 cm high, bends to any shape.",
           "eyebrow": "Garden edging · Natural yellow",
-          "pill": "Natural bamboo · 35/40 mm canes",
-          "lead": "Rolled bamboo edging of natural 35/40 mm canes on hidden galvanised wire — bends to any curve for beds, lawns and paths. 20–45 cm high.",
+          "pill": "Natural bamboo · 35–40 mm canes",
+          "lead": "Rolled bamboo edging of natural 35–40 mm canes on hidden galvanised wire — bends to any curve for beds, lawns and paths. 20–45 cm high.",
           "desc": "A natural bamboo border edging that defines beds, lawns and walkways. The canes are cut and capped at the nodes, drilled and strung on hidden galvanised wire, so the roll bends to straight lines or curves. Five heights and five widths cover most garden jobs.",
           "facts": [
             {
               "k": "Cane",
-              "v": "Natural yellow bamboo, 35/40 mm"
+              "v": "Natural yellow bamboo, 35–40 mm"
             },
             {
               "k": "Tops",
@@ -4181,7 +4239,7 @@
             },
             {
               "k": "Cane diameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construction",
@@ -4200,12 +4258,20 @@
               "v": "Carbonized, same sizes"
             },
             {
+              "k": "Roll weight",
+              "v": "≈ 6.75 kg per roll (H 45 cm × W 2 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4244,7 +4310,7 @@
             "title": "Bamboo border edging that follows any line",
             "body": [
               {
-                "p": "Our natural bamboo edging is made from 35/40 mm natural yellow canes. Each cane is cut at a node, so the top is naturally closed, then drilled and strung on galvanised wire that runs hidden inside the canes. Nothing shows on the face but bamboo."
+                "p": "Our natural bamboo edging is made from 35–40 mm natural yellow canes. Each cane is cut at a node, so the top is naturally closed, then drilled and strung on galvanised wire that runs hidden inside the canes. Nothing shows on the face but bamboo."
               },
               {
                 "p": "Because the canes are threaded rather than fixed to a rail, the roll bends freely. It follows a straight path edge as easily as a curved bed or a round tree surround, and widths from 100 to 200 cm let you run it in long, joined lengths. The lower heights make a neat lawn edge that a mower can run alongside; the 40 and 45 cm heights hold soil in raised beds and borders."
@@ -4293,13 +4359,13 @@
           "metaTitle": "Black Bamboo Edging Roll — Border Edging, Wholesale",
           "cardDesc": "Natural black bamboo border edging on hidden wire — a crisp dark line.",
           "eyebrow": "Garden edging · Natural black",
-          "pill": "Natural black bamboo · 35/40 mm",
+          "pill": "Natural black bamboo · 35–40 mm",
           "lead": "Bamboo border edging in natural black canes, capped at the nodes and strung on hidden galvanised wire. Bends to shape; 20–45 cm high.",
           "desc": "A dark, crisp border for beds, lawns and paths. The natural black canes are cut at the nodes, drilled and threaded on hidden galvanised wire so the roll bends to any line. A carbonized version is also made in the same sizes.",
           "facts": [
             {
               "k": "Cane",
-              "v": "Natural black bamboo, 35/40 mm"
+              "v": "Natural black bamboo, 35–40 mm"
             },
             {
               "k": "Colour",
@@ -4322,7 +4388,7 @@
             },
             {
               "k": "Cane diameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Colour",
@@ -4341,12 +4407,20 @@
               "v": "Carbonized, same sizes"
             },
             {
+              "k": "Roll weight",
+              "v": "≈ 7.25 kg per roll (H 45 cm × W 2 m)"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4385,7 +4459,7 @@
             "title": "A crisp, dark bamboo border",
             "body": [
               {
-                "p": "This bamboo edging uses 35/40 mm natural black canes. Each one is cut at a node so the top is closed, then drilled and strung on galvanised wire that runs hidden inside the canes. The dark colour is the bamboo's own, so there is no paint to scuff when you set the edging into soil or gravel."
+                "p": "This bamboo edging uses 35–40 mm natural black canes. Each one is cut at a node so the top is closed, then drilled and strung on galvanised wire that runs hidden inside the canes. The dark colour is the bamboo's own, so there is no paint to scuff when you set the edging into soil or gravel."
               },
               {
                 "p": "The threaded construction lets the roll bend freely, so it follows curved beds, tree circles and winding paths as easily as straight edges. Widths from 100 to 200 cm can be joined end to end for long runs, and the five heights cover everything from a low lawn edge to a raised-bed border."
@@ -4394,7 +4468,7 @@
                 "h3": "Natural black or carbonized"
               },
               {
-                "p": "Alongside natural black we make carbonized edging in the same sizes. Carbonized canes are heat-treated, giving a warm brown tone that runs through the cane — a softer alternative to black. Both are made with the same 35/40 mm canes, capped tops and hidden galvanised wire."
+                "p": "Alongside natural black we make carbonized edging in the same sizes. Carbonized canes are heat-treated, giving a warm brown tone that runs through the cane — a softer alternative to black. Both are made with the same 35–40 mm canes, capped tops and hidden galvanised wire."
               },
               {
                 "h3": "Applications"
@@ -4434,13 +4508,13 @@
           "metaTitle": "Bamboo Edging with Feet — Stepped Border, Wholesale",
           "cardDesc": "Stepped-top bamboo border on stakes — push into the soil, no fixing.",
           "eyebrow": "Garden edging · Free-standing",
-          "pill": "Natural bamboo · 35/40 mm",
+          "pill": "Natural bamboo · 35–40 mm",
           "lead": "Natural bamboo edging with a stepped top line, standing on bamboo stakes that push straight into the soil — no trench and no fixings needed.",
           "desc": "Each section stands on bamboo feet: push the stakes into the ground and the edging holds itself in place. The stepped top line gives a decorative, rhythmic border, in five height steps from 15/20 cm to 55/60 cm.",
           "facts": [
             {
               "k": "Cane",
-              "v": "Natural yellow bamboo, 35/40 mm"
+              "v": "Natural yellow bamboo, 35–40 mm"
             },
             {
               "k": "Top line",
@@ -4463,7 +4537,7 @@
             },
             {
               "k": "Cane diameter",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construction",
@@ -4475,19 +4549,23 @@
             },
             {
               "k": "Fixing",
-              "v": "Bamboo stakes (feet) — no fixings needed"
+              "v": "Bamboo stakes (feet), 10–15 cm into the soil — no fixings needed"
             },
             {
               "k": "Sizes",
               "v": "W 100–200 cm × H 15/20–55/60 cm"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4526,7 +4604,7 @@
             "title": "Edging that stands on its own feet",
             "body": [
               {
-                "p": "This bamboo edging is built from 35/40 mm natural yellow canes, capped at the nodes and strung on hidden galvanised wire like our rolled edging. The difference is underneath: some canes extend below the edging as bamboo stakes, or feet. Push them into the soil and the section stands firmly on its own."
+                "p": "This bamboo edging is built from 35–40 mm natural yellow canes, capped at the nodes and strung on hidden galvanised wire like our rolled edging. The difference is underneath: some canes extend below the edging as bamboo stakes, or feet. Push them into the soil and the section stands firmly on its own."
               },
               {
                 "p": "The top line is stepped, alternating between two heights, which gives the border a lively rhythm rather than a flat line. Heights run in five steps from 15/20 cm, a low lawn edge, up to 55/60 cm, which works as a small decorative fence around beds or a vegetable plot. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
@@ -4546,14 +4624,14 @@
                 "h3": "How it compares"
               },
               {
-                "p": "Our natural and natural black edging rolls have a level top and are set into a shallow trench, which gives a continuous, ground-level line. Edging with feet trades that for speed and a stepped, decorative profile. Both are built from the same 35/40 mm natural canes with capped tops and hidden galvanised wire, so they look at home in the same garden."
+                "p": "Our natural and natural black edging rolls have a level top and are set into a shallow trench, which gives a continuous, ground-level line. Edging with feet trades that for speed and a stepped, decorative profile. Both are built from the same 35–40 mm natural canes with capped tops and hidden galvanised wire, so they look at home in the same garden."
               }
             ]
           },
           "faq": [
             {
               "q": "How do the feet work?",
-              "a": "Bamboo stakes extend below each section. Push them into the soil — on firm ground a rubber mallet helps — and the edging stands in place without screws, ties or a trench."
+              "a": "Bamboo stakes extend 10–15 cm below each section (longer on request). Push them into the soil — on firm ground a rubber mallet helps — and the edging stands in place without screws, ties or a trench."
             },
             {
               "q": "What do the heights like '25/30 cm' mean?",
@@ -4619,15 +4697,19 @@
             },
             {
               "k": "Per 40HC",
-              "v": "On request"
+              "v": "≈ 3,300 m²"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4709,7 +4791,7 @@
             },
             {
               "q": "Can I order it with my own branding?",
-              "a": "Yes. We pack to your specification with your own labels, barcodes or inserts, and confirm container quantities for your size mix. MOQ is negotiable."
+              "a": "Yes. We pack to your specification with your own labels, barcodes or inserts, and confirm container quantities for your size mix. MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         }
@@ -4809,12 +4891,16 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4869,7 +4955,7 @@
                 "h3": "How it compares"
               },
               {
-                "p": "The fixed natural black panel is the same format in dark canes. Our wood-framed panels, such as the Japanese Kumo or Misugaki, use thinner 13–18 mm canes in a decorative frame. A natural bamboo fence roll is lighter and flexible, made to unroll over something that already stands."
+                "p": "The fixed natural black panel is the same format in dark canes. Our wood-framed panels, such as the Japanese Kumo or Misugaki, use thinner 20–30 mm canes in a decorative frame. A natural bamboo fence roll is lighter and flexible, made to unroll over something that already stands."
               }
             ]
           },
@@ -4945,12 +5031,16 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -5024,18 +5114,18 @@
             },
             {
               "q": "Can I mix natural and black panels in one shipment?",
-              "a": "Yes. Both share the same sizes, so a mixed order is easy to plan. Private-label packing is welcome and MOQ is negotiable."
+              "a": "Yes. Both share the same sizes, so a mixed order is easy to plan. Private-label packing is welcome and MOQ is one 20GP or 40HQ container (products can be mixed)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Japanese Kumo bamboo fence panel",
           "metaTitle": "Japanese Kumo Bamboo Fence Panel — Wholesale",
-          "cardDesc": "Framed Japanese panel: upright 13–18 mm canes and horizontal rails.",
+          "cardDesc": "Framed Japanese panel: upright 20–30 mm canes and horizontal rails.",
           "eyebrow": "Japanese style · Framed panel",
-          "pill": "Bamboo frame · canes Ø 13–18 mm",
-          "lead": "A Japanese bamboo fence panel with a round bamboo frame, upright 13–18 mm canes and horizontal rails. Five sizes from 45 × 120 to 88 × 190 cm.",
-          "desc": "The Kumo panel brings a clean Japanese garden look in a ready-made frame. Slim upright canes fill a round bamboo frame, crossed by horizontal rails, and a wood-framed version is available in five standard sizes.",
+          "pill": "Bamboo frame · canes Ø 20–30 mm",
+          "lead": "A Japanese bamboo fence panel with a round bamboo frame, upright 20–30 mm canes and horizontal rails. Six sizes from 90 × 90 to 180 × 180 cm.",
+          "desc": "The Kumo panel brings a clean Japanese garden look in a ready-made frame. Slim upright canes fill a round bamboo frame, crossed by horizontal rails, and a wood-framed version is available. Both come in six standard sizes.",
           "facts": [
             {
               "k": "Style",
@@ -5043,7 +5133,7 @@
             },
             {
               "k": "Canes",
-              "v": "Upright, 13–18 mm"
+              "v": "Upright, 20–30 mm"
             },
             {
               "k": "Frame",
@@ -5051,7 +5141,7 @@
             },
             {
               "k": "Sizes",
-              "v": "45 × 120 to 88 × 190 cm"
+              "v": "90 × 90 to 180 × 180 cm"
             }
           ],
           "why": "It is the simplest of our Japanese panels: vertical canes and horizontal rails in a neat frame, with no decorative top or knotwork. Choose it for a calm, ordered Japanese bamboo fence that suits both traditional and modern gardens.",
@@ -5062,11 +5152,11 @@
             },
             {
               "k": "Frame",
-              "v": "Round bamboo frame · wood-framed version"
+              "v": "Round Moso bamboo frame (Ø 70–80 mm) · or imported spruce frame"
             },
             {
               "k": "Canes",
-              "v": "Upright, Ø 13–18 mm"
+              "v": "Upright, Ø 20–30 mm"
             },
             {
               "k": "Rails",
@@ -5074,48 +5164,56 @@
             },
             {
               "k": "Sizes",
-              "v": "W 45–165 cm × H 120–190 cm (5 sizes)"
+              "v": "W 90–180 cm × H 90–180 cm (6 sizes)"
             },
             {
               "k": "Per 40HC",
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Five standard sizes for the wood-framed panel, listed as width × height.",
+            "lead": "Six standard sizes, listed as width × height.",
             "cols": [
               "Width",
               "Height"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Custom sizes on request."
@@ -5125,10 +5223,10 @@
             "title": "A calm, ordered Japanese panel",
             "body": [
               {
-                "p": "Our Japanese Kumo bamboo fence panel is built around a round bamboo frame. Inside it, slim upright canes of 13–18 mm stand close together, crossed by horizontal rails that hold them in line. The result is a quiet, regular pattern of verticals — the kind of fence that frames planting rather than competing with it. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
+                "p": "Our Japanese Kumo bamboo fence panel is built around a round bamboo frame. Inside it, slim upright canes of 20–30 mm stand close together, crossed by horizontal rails that hold them in line. The result is a quiet, regular pattern of verticals — the kind of fence that frames planting rather than competing with it. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
               },
               {
-                "p": "A wood-framed version is made in five standard sizes, from a narrow 45 × 120 cm accent panel to a tall 88 × 190 cm screen. The 165 × 120 cm size works as a low, wide boundary along a terrace or path."
+                "p": "Six standard sizes run from a square 90 × 90 cm accent panel to a full 180 × 180 cm screen. The 180 × 120 cm size works as a low, wide boundary along a terrace or path."
               },
               {
                 "h3": "Applications"
@@ -5152,7 +5250,7 @@
           "faq": [
             {
               "q": "What sizes is the Kumo panel made in?",
-              "a": "The wood-framed panel comes in five sizes (width × height): 45 × 120, 88 × 120, 165 × 120, 88 × 150 and 88 × 190 cm. The 165 × 120 cm size suits low boundaries; 88 × 190 cm gives full-height screening. Custom sizes are made on request."
+              "a": "Six sizes (width × height): 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 and 180 × 180 cm. The 180 × 120 cm size suits low boundaries; 180 × 180 cm gives full-height screening. Custom sizes are made on request."
             },
             {
               "q": "What is the difference between the Kumo and Misugaki panels?",
@@ -5164,7 +5262,7 @@
             },
             {
               "q": "Can you supply it under our own brand?",
-              "a": "Yes. Private-label packing with your labels, barcodes or inserts is welcome, and MOQ is negotiable. Kumo can ship together with our other framed panels, which share the same sizes."
+              "a": "Yes. Private-label packing with your labels, barcodes or inserts is welcome. The minimum order is one 20GP or 40HQ container, and Kumo panels can be mixed with our other panels and bamboo fence rolls to fill it."
             }
           ]
         },
@@ -5173,8 +5271,8 @@
           "metaTitle": "Lattice-Top Bamboo Fence Panel — Wood Frame, Wholesale",
           "cardDesc": "Dark wood frame, open lattice top, natural or carbonized bamboo face.",
           "eyebrow": "Framed panel · Lattice top",
-          "pill": "Wood frame · bamboo Ø 13–18 mm",
-          "lead": "A dark wood-framed bamboo fence panel with a decorative open lattice top over a face of 13–18 mm bamboo with knotted rails. Natural or carbonized.",
+          "pill": "Wood frame · bamboo Ø 20–30 mm",
+          "lead": "A dark wood-framed bamboo fence panel with a decorative open lattice top over a face of 20–30 mm bamboo with knotted rails. Natural or carbonized.",
           "desc": "The lattice-top panel combines privacy below with a light, open band above. A dark wood frame holds a natural bamboo face crossed by knotted rails, topped with a decorative lattice. A carbonized version gives a warmer, darker tone.",
           "facts": [
             {
@@ -5183,7 +5281,7 @@
             },
             {
               "k": "Face",
-              "v": "Bamboo 13–18 mm, knotted rails"
+              "v": "Bamboo 20–30 mm, knotted rails"
             },
             {
               "k": "Top",
@@ -5202,7 +5300,7 @@
             },
             {
               "k": "Bamboo face",
-              "v": "Ø 13–18 mm, knotted rails"
+              "v": "Ø 20–30 mm, knotted rails"
             },
             {
               "k": "Top",
@@ -5214,35 +5312,47 @@
             },
             {
               "k": "Sizes",
-              "v": "W 45–165 cm × H 120–190 cm (5 sizes)"
+              "v": "W 90–180 cm × H 90–180 cm (10 sizes)"
             },
             {
               "k": "Per 40HC",
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Five standard sizes, listed as width × height, in natural or carbonized.",
+            "lead": "Ten standard sizes, listed as width × height, in natural or carbonized.",
             "cols": [
               "Width",
               "Height"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5250,12 +5360,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Custom sizes on request."
@@ -5265,10 +5387,10 @@
             "title": "Privacy below, light above",
             "body": [
               {
-                "p": "Our lattice-top bamboo fence panel is built in a dark wood frame. The main face is natural bamboo of 13–18 mm, crossed by rails tied with decorative knots. Above it sits an open lattice that lets light and glimpses through, so the panel screens at eye level without closing off the sky. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
+                "p": "Our lattice-top bamboo fence panel is built in a dark wood frame. The main face is natural bamboo of 20–30 mm, crossed by rails tied with decorative knots. Above it sits an open lattice that lets light and glimpses through, so the panel screens at eye level without closing off the sky. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
               },
               {
-                "p": "The contrast between the dark frame and the pale bamboo gives the panel a crisp, finished outline. It suits gardens where the fence is part of the design rather than a background. Five standard sizes run from a narrow 45 × 120 cm panel to a tall 88 × 190 cm screen, with a wide 165 × 120 cm option for low boundaries."
+                "p": "The contrast between the dark frame and the pale bamboo gives the panel a crisp, finished outline. It suits gardens where the fence is part of the design rather than a background. Ten standard sizes run from a 90 × 90 cm panel to a full 180 × 180 cm screen, with wide 165 × 120 and 180 × 120 cm options for low boundaries."
               },
               {
                 "h3": "Natural or carbonized"
@@ -5292,7 +5414,7 @@
           "faq": [
             {
               "q": "What sizes are available?",
-              "a": "Five sizes (width × height): 45 × 120, 88 × 120, 165 × 120, 88 × 150 and 88 × 190 cm, in natural or carbonized. Custom sizes are made on request."
+              "a": "Ten sizes (width × height): 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 and 180 × 180 cm, in natural or carbonized. Custom sizes are made on request."
             },
             {
               "q": "What is the difference between natural and carbonized?",
@@ -5313,9 +5435,9 @@
           "metaTitle": "Misugaki Japanese Bamboo Fence Panel — Wholesale",
           "cardDesc": "Horizontal canes, upright battens, black rope knots, on short legs.",
           "eyebrow": "Japanese style · Traditional",
-          "pill": "Wood frame · canes Ø 13–18 mm",
+          "pill": "Wood frame · canes Ø 20–30 mm",
           "lead": "A traditional Japanese Misugaki bamboo fence: thin horizontal canes held by upright battens tied with black rope knots, in a dark wood frame on short legs.",
-          "desc": "Misugaki is one of the classic Japanese bamboo fence styles. We build it in a dark wood frame with horizontal 13–18 mm canes, upright battens and black rope knots, and set the panel on short legs, in five standard sizes.",
+          "desc": "Misugaki is one of the classic Japanese bamboo fence styles. We build it in a dark wood frame with horizontal 20–30 mm canes, upright battens and black rope knots, and set the panel on short legs, in five standard sizes.",
           "facts": [
             {
               "k": "Style",
@@ -5323,7 +5445,7 @@
             },
             {
               "k": "Canes",
-              "v": "Horizontal, 13–18 mm"
+              "v": "Horizontal, 20–30 mm"
             },
             {
               "k": "Detail",
@@ -5342,7 +5464,7 @@
             },
             {
               "k": "Canes",
-              "v": "Horizontal, Ø 13–18 mm"
+              "v": "Horizontal, Ø 20–30 mm"
             },
             {
               "k": "Battens",
@@ -5354,48 +5476,64 @@
             },
             {
               "k": "Sizes",
-              "v": "W 45–165 cm × H 120–190 cm (5 sizes)"
+              "v": "W 90–180 cm × H 60–150 cm incl. legs (5 sizes)"
             },
             {
               "k": "Per 40HC",
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Five standard sizes, listed as width × height.",
+            "lead": "Five standard sizes, listed as width × height including the legs.",
             "cols": [
               "Width",
-              "Height"
+              "Height incl. legs",
+              "Height excl. legs",
+              "Legs"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Custom sizes on request."
@@ -5405,10 +5543,10 @@
             "title": "A classic Japanese fence, ready to fit",
             "body": [
               {
-                "p": "Misugaki is a traditional style of Japanese bamboo fence built from thin canes laid horizontally and held by upright battens. Our Misugaki bamboo fence panel follows that pattern: horizontal 13–18 mm canes, upright battens tied in place with black rope knots, and a dark wood frame that sets off the pale bamboo."
+                "p": "Misugaki is a traditional style of Japanese bamboo fence built from thin canes laid horizontally and held by upright battens. Our Misugaki bamboo fence panel follows that pattern: horizontal 20–30 mm canes, upright battens tied in place with black rope knots, and a dark wood frame that sets off the pale bamboo."
               },
               {
-                "p": "The panel stands on short legs, lifting the bamboo slightly off the ground. Five standard sizes run from a 45 × 120 cm accent panel to an 88 × 190 cm screen, with a wide 165 × 120 cm option for low runs. The horizontal lines make a space feel wider and calmer, which is why this style is so often used to frame Japanese gardens, entrances and tea-garden paths."
+                "p": "The panel stands on short legs of 15–20 cm, lifting the bamboo off the ground. Five standard sizes run from a low 90 × 60 cm border panel to a 120 × 150 cm screen, with a wide 180 × 120 cm option for longer runs. The horizontal lines make a space feel wider and calmer, which is why this style is so often used to frame Japanese gardens, entrances and tea-garden paths."
               },
               {
                 "h3": "Applications"
@@ -5436,7 +5574,7 @@
             },
             {
               "q": "What sizes are available?",
-              "a": "Five sizes (width × height): 45 × 120, 88 × 120, 165 × 120, 88 × 150 and 88 × 190 cm. Custom sizes on request."
+              "a": "Five sizes (width × height including the legs): 90 × 60, 90 × 90, 120 × 120, 180 × 120 and 120 × 150 cm. The legs are 15–20 cm long. Custom sizes on request."
             },
             {
               "q": "How do I install it?",
@@ -5455,7 +5593,7 @@
           "eyebrow": "Framed panel · Rustic texture",
           "pill": "Bamboo branches · wood frame",
           "lead": "A wood-framed panel filled with dense bamboo branches and crossed by bamboo rails tied with black knots — rustic texture in a tidy frame. Natural or natural black.",
-          "desc": "The branch panel puts the soft, brushwood texture of bamboo branches into a rigid wood frame. Horizontal bamboo rails with black knots hold the branches in place, in natural or natural black branches and five standard sizes.",
+          "desc": "The branch panel puts the soft, brushwood texture of bamboo branches into a rigid wood frame. Horizontal bamboo rails with black knots hold the branches in place, in natural or natural black branches and 13 standard sizes.",
           "facts": [
             {
               "k": "Fill",
@@ -5494,35 +5632,43 @@
             },
             {
               "k": "Sizes",
-              "v": "W 45–165 cm × H 120–190 cm (5 sizes)"
+              "v": "W 45–180 cm × H 90–180 cm (13 sizes)"
             },
             {
               "k": "Per 40HC",
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Five standard sizes, listed as width × height, in both versions.",
+            "lead": "Thirteen standard sizes, listed as width × height, in both versions.",
             "cols": [
               "Width",
               "Height"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5530,12 +5676,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Custom sizes on request."
@@ -5548,7 +5722,7 @@
                 "p": "Our bamboo branch fence panel is a wood frame packed with dense bamboo branches. Horizontal bamboo rails cross the face and are tied with black knots, holding the branches in place and adding a crafted detail. The fill screens views well, while the fine branches keep a soft, natural texture. Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
               },
               {
-                "p": "Two versions are made: natural branches in a warm straw tone, and natural black branches for a darker, more dramatic panel. In both, the colour is the bamboo's own. Both versions share the same wood frame, rails and five standard sizes, so they can be combined in one order."
+                "p": "Two versions are made: natural branches in a warm straw tone, and natural black branches for a darker, more dramatic panel. In both, the colour is the bamboo's own. Both versions share the same frame of Chinese fir with a carbonized finish, the same rails and 13 standard sizes, so they can be combined in one order."
               },
               {
                 "h3": "Applications"
@@ -5572,7 +5746,7 @@
           "faq": [
             {
               "q": "What sizes are available?",
-              "a": "Five sizes (width × height): 45 × 120, 88 × 120, 165 × 120, 88 × 150 and 88 × 190 cm, in natural or natural black branches. The 165 × 120 cm size suits low boundaries. Custom sizes on request."
+              "a": "Thirteen sizes (width × height): 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 and 180 × 180 cm, in natural or natural black branches. The 165 × 120 cm size suits low boundaries. Custom sizes on request."
             },
             {
               "q": "Is the black version painted?",
@@ -5594,7 +5768,7 @@
           "cardDesc": "Narrow Japanese sleeve fence with tall post and curved lattice top.",
           "eyebrow": "Japanese style · Accent screen",
           "pill": "Natural yellow bamboo · 90 mm thick",
-          "lead": "A Japanese sleeve fence: a narrow bamboo panel with a tall post, curved lattice top and upright canes below. Four sizes from 45 × 120 to 90 × 170 cm.",
+          "lead": "A Japanese sleeve fence: a narrow bamboo panel with a tall post, curved lattice top and upright canes below. Five sizes from 45 × 120 to 90 × 170 cm.",
           "desc": "Sode-gaki means 'sleeve fence' — a short, decorative screen that extends from a wall, a gate or the corner of a building. Ours is natural yellow bamboo with a tall bamboo post, a curved lattice top and upright canes, 90 mm thick.",
           "facts": [
             {
@@ -5626,7 +5800,7 @@
             },
             {
               "k": "Sizes",
-              "v": "4 sizes, W 45–90 cm × H 120–170 cm"
+              "v": "5 sizes, W 45–90 cm × H 120–170 cm"
             },
             {
               "k": "Thickness",
@@ -5641,17 +5815,21 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Four standard sizes, listed as width × height, with packed dimensions.",
+            "lead": "Five standard sizes, listed as width × height, with packed dimensions.",
             "cols": [
               "Width × height (in)",
               "Width × height (cm)",
@@ -5678,6 +5856,12 @@
                 "72 × 172 cm · T 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · T 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5694,7 +5878,7 @@
                 "p": "In Japanese gardens, a sode-gaki or sleeve fence is a short screen that projects from a building, a wall or a gate, like a sleeve from a kimono. It does not enclose a space; it frames a view, hides something functional or gives a planting group a backdrop."
               },
               {
-                "p": "Our Sode-gaki bamboo sleeve fence is made from natural yellow bamboo. A tall bamboo post forms one side, a curved lattice top sweeps away from it, and upright canes fill the panel below. The panel is 90 mm thick and comes in four sizes, from a compact 45 × 120 cm (18 × 48 in) to 90 × 170 cm (36 × 68 in). Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
+                "p": "Our Sode-gaki bamboo sleeve fence is made from natural yellow bamboo. A tall bamboo post forms one side, a curved lattice top sweeps away from it, and upright canes fill the panel below. The panel is 90 mm thick and comes in five sizes, from a compact 45 × 120 cm (18 × 48 in) to 90 × 170 cm (36 × 68 in). Like all our bamboo, it is renewable and made without pesticides, formaldehyde or toxic glues."
               },
               {
                 "h3": "Applications"
@@ -5722,11 +5906,11 @@
             },
             {
               "q": "What sizes are available?",
-              "a": "Four sizes (width × height): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) and 36 × 68 in (90 × 170 cm), all 90 mm thick."
+              "a": "Five sizes (width × height): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) and 36 × 68 in (90 × 170 cm), all 90 mm thick."
             },
             {
               "q": "What are the packed dimensions?",
-              "a": "47 × 122, 62 × 172, 72 × 172 and 92 × 172 cm respectively, each 95 mm thick, which helps with carton and container planning."
+              "a": "47 × 122, 62 × 172, 72 × 172, 77 × 172 and 92 × 172 cm respectively, each 95 mm thick, which helps with carton and container planning."
             },
             {
               "q": "How is it installed?",
@@ -5740,8 +5924,8 @@
           "cardDesc": "Japanese wing fence: curved top rail over open split-bamboo diamonds.",
           "eyebrow": "Japanese style · Open lattice",
           "pill": "Natural yellow bamboo · 90 mm thick",
-          "lead": "A Japanese wing fence with a bamboo post, sweeping curved top rail and open diamond lattice of split bamboo. Six sizes from 60 × 60 to 200 × 90 cm.",
-          "desc": "Koetsu-gaki is a Japanese bamboo fence style known for its curved top and open diamond lattice. Ours is natural yellow bamboo with a bamboo post at one end, 90 mm thick, in six sizes from a low 60 × 60 cm accent to a 180 × 120 cm wing.",
+          "lead": "A Japanese wing fence with a bamboo post, sweeping curved top rail and open diamond lattice of split bamboo. Five sizes from 60 × 60 to 180 × 118 cm.",
+          "desc": "Koetsu-gaki is a Japanese bamboo fence style known for its curved top and open diamond lattice. Ours is natural yellow bamboo with a bamboo post at one end, 90 mm thick, in five sizes from a low 60 × 60 cm accent to a 180 × 118 cm wing.",
           "facts": [
             {
               "k": "Style",
@@ -5757,7 +5941,7 @@
             },
             {
               "k": "Sizes",
-              "v": "24 × 24 in to 79 × 36 in"
+              "v": "24 × 24 in to 72 × 46 in"
             }
           ],
           "why": "It is the most open and sculptural piece in the range: it frames and divides without hiding, so planting stays visible through the lattice. Choose it for low accents and garden features rather than privacy.",
@@ -5772,7 +5956,7 @@
             },
             {
               "k": "Sizes",
-              "v": "6 sizes, W 60–200 cm × H 60–120 cm"
+              "v": "5 sizes, W 60–180 cm × H 60–118 cm"
             },
             {
               "k": "Thickness",
@@ -5787,17 +5971,21 @@
               "v": "On request"
             },
             {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standard sizes",
-            "lead": "Six standard sizes, listed as width × height.",
+            "lead": "Five standard sizes, listed as width × height.",
             "cols": [
               "Width × height (in)",
               "Width × height (cm)",
@@ -5810,8 +5998,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5825,13 +6013,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5845,7 +6028,7 @@
                 "p": "Koetsu-gaki is a traditional Japanese bamboo fence style named after Koetsu-ji temple in Kyoto. Its signature is a long top rail that curves down from a post, over an open lattice of crossed bamboo. It is a fence to look at and through, not a screen to hide behind."
               },
               {
-                "p": "Our Koetsu-gaki bamboo wing fence is made from natural yellow bamboo. A bamboo post anchors one end, the curved top rail sweeps away from it, and split bamboo forms an open diamond lattice below. The panel is 90 mm thick and comes in six sizes, from a 60 × 60 cm (24 × 24 in) accent to a 200 × 90 cm (79 × 36 in) low run."
+                "p": "Our Koetsu-gaki bamboo wing fence is made from natural yellow bamboo. A bamboo post anchors one end, the curved top rail sweeps away from it, and split bamboo forms an open diamond lattice below. The panel is 90 mm thick and comes in five sizes, from a 60 × 60 cm (24 × 24 in) accent to a 180 × 118 cm (72 × 46 in) wing."
               },
               {
                 "h3": "Applications"
@@ -5873,7 +6056,7 @@
             },
             {
               "q": "What sizes are available?",
-              "a": "Six sizes (width × height): 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) and 79 × 36 in (200 × 90 cm), all 90 mm thick."
+              "a": "Five sizes (width × height): 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) and 72 × 46 in (180 × 118 cm), all 90 mm thick."
             },
             {
               "q": "How is it packed?",
@@ -5938,12 +6121,20 @@
               "v": "Plastic foam + pallet"
             },
             {
+              "k": "Also as roll",
+              "v": "H 1.0 · 1.5 · 1.8 · 2.0 m × W 1.8 or 3.0 m"
+            },
+            {
+              "k": "Lead time",
+              "v": "Samples 5–10 days · 15–30 days per 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "1 × 20GP or 40HQ · mixed products OK · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Shenzhen, China"
             }
           ],
           "sizes": {

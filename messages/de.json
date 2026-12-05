@@ -467,11 +467,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -541,7 +541,7 @@
                 "h3": "Großhandel, Private Label und Versand"
               },
               {
-                "p": "Unsere Bambuszäune werden ab Xiamen, China, in vollen Containerladungen an Importeure und Handelsketten verschifft. Mindestbestellmengen sind verhandelbar, und Private-Label-Aufträge sind willkommen: eigene Etiketten, Barcodes, Verpackungen und Rollengrößen. Nennen Sie uns die gewünschten Produkte, Maße und Mengen, und wir senden Ihnen ein Angebot mit Verpackungsdetails."
+                "p": "Unsere Bambuszäune werden ab Shanghai, China, in vollen Containerladungen an Importeure und Handelsketten verschifft. Die Mindestbestellmenge ist ein 20GP- oder 40HQ-Container, in dem verschiedene Produkte gemischt werden können. Private-Label-Aufträge sind willkommen: eigene Etiketten, Barcodes, Verpackungen und Rollengrößen. Nennen Sie uns die gewünschten Produkte, Maße und Mengen, und wir senden Ihnen ein Angebot mit Verpackungsdetails."
               },
               {
                 "h3": "Ein nachhaltiger Naturwerkstoff"
@@ -674,11 +674,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "about": {
@@ -743,7 +743,7 @@
                 "h3": "Großhandel und Private Label"
               },
               {
-                "p": "Wir liefern Bambuszaun Elemente an Importeure, Gartencenter und Großhändler für den Garten- und Landschaftsbau, verladen ab Xiamen, China. Mindestbestellmengen sind verhandelbar, und die Elemente können unter Ihrer eigenen Marke verpackt und etikettiert werden. Senden Sie uns die gewünschten Stile, Maße und Mengen, und wir melden uns mit einem Angebot und Verpackungsdetails."
+                "p": "Wir liefern Bambuszaun Elemente an Importeure, Gartencenter und Großhändler für den Garten- und Landschaftsbau, verladen ab Shanghai, China. Die Mindestbestellmenge ist ein 20GP- oder 40HQ-Container, und die Elemente lassen sich mit Bambuszaun-Rollen mischen, um ihn zu füllen. Die Elemente können unter Ihrer eigenen Marke verpackt und etikettiert werden. Senden Sie uns die gewünschten Stile, Maße und Mengen, und wir melden uns mit einem Angebot und Verpackungsdetails."
               }
             ]
           },
@@ -2938,20 +2938,20 @@
           "lead": "Standardmäßige Export- und Einzelhandelsverpackung für Bambuszaun-Rollen, Rankgitter und Beeteinfassungen — oder nennen Sie uns Ihre eigene Spezifikation, und wir verpacken nach Auftrag.",
           "options": [
             {
-              "t": "Plastikbeutel oder Schrumpffolie",
-              "d": "Jede Rolle einzeln verpackt, damit sie im Regal sauber und ordentlich bleibt."
+              "t": "Bedruckter Gewebesack",
+              "d": "Jede Rolle in einem weißen Gewebesack, bedruckt mit Ihrem Text oder Logo."
             },
             {
-              "t": "Bündel",
-              "d": "Rollen zu Bündeln verschnürt für eine effiziente Containerverladung."
+              "t": "Sichtfensterbeutel mit Farbeinleger",
+              "d": "Eine Tragetasche mit Sichtfenster und Farbeinleger, regalfertig für den Handel."
             },
             {
-              "t": "Etikett, Einleger oder Barcode",
-              "d": "Ihr eigenes bedrucktes Etikett, Farbeinleger oder Barcode — regalfertig für den Handel."
+              "t": "Ohne Beutel, Enden in Folie",
+              "d": "Rollen ohne Beutel, beide Enden in Folie gewickelt, mit Bedruckung, Farbeinleger oder Hängeetikett."
             },
             {
-              "t": "Kartons oder Paletten",
-              "d": "Exportkartons oder palettierte Ladungen auf Anfrage."
+              "t": "Ihre Etiketten und Barcodes",
+              "d": "Ihre eigenen Etiketten, Barcodes oder Hängeetiketten. Bester Stückpreis ab 500 Stück pro Größe."
             }
           ]
         },
@@ -3001,7 +3001,7 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Eisendraht (Riesenstäbe: Draht, Bambusstange oder Nylondraht)"
+              "v": "Verzinkter Eisendraht, Ø 1,6 mm, 3–4 Stränge (Riesenstäbe: Draht, Bambusstange oder Nylondraht)"
             },
             {
               "k": "Oberfläche",
@@ -3016,12 +3016,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Rollengewicht",
+              "v": "Ø 25–28 mm: ≈ 10,5 kg (1,0 × 1,8 m) · ≈ 15,5 kg (1,5 × 1,8 m) · ≈ 23,5 kg (1,8 × 1,8 m) · ≈ 27 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3153,7 +3161,7 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Draht"
+              "v": "Verzinkter Draht, Ø 1,6 mm · 3 Stränge bis 1,0 m Höhe, 4 darüber"
             },
             {
               "k": "Rollengrößen",
@@ -3164,12 +3172,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Rollengewicht",
+              "v": "Ø 25–28 mm: ≈ 10,7 kg (1,0 × 1,8 m) · ≈ 15,4 kg (1,5 × 1,8 m) · ≈ 21,4 kg (1,8 × 1,8 m) · ≈ 25,3 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3301,7 +3317,7 @@
             },
             {
               "k": "Qualitäten",
-              "v": "Kamelbraun, Ø 20–30 mm · preisgünstig dunkel, Ø 10–20 mm"
+              "v": "Kamelbraun (leicht karbonisiert), Ø 20–30 mm · preisgünstig dunkel (ebenfalls karbonisiert), Ø 10–20 mm · Ø 30–35, 40–60 und 50–70 mm auf Anfrage"
             },
             {
               "k": "Oberfläche",
@@ -3309,7 +3325,7 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Draht"
+              "v": "Verzinkter Draht, Ø 1,6 mm · 3 Stränge bis 1,0 m Höhe, 4 darüber"
             },
             {
               "k": "Rollengrößen",
@@ -3320,12 +3336,16 @@
               "v": "≈ 2.300 m² (kamelbraun 20–30 mm) · ≈ 2.600 m² (preisgünstig dunkel 10–20 mm)"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3417,7 +3437,7 @@
             },
             {
               "q": "Können Sie Sondergrößen oder Eigenmarken-Verpackung liefern?",
-              "a": "Ja. Neben den sieben Standardgrößen fertigen wir Sonderhöhen und -breiten und verpacken mit Ihren eigenen Etiketten, Einlegern oder Barcodes. Die MOQ ist verhandelbar."
+              "a": "Ja. Neben den sieben Standardgrößen fertigen wir Sonderhöhen und -breiten und verpacken mit Ihren eigenen Etiketten, Einlegern oder Barcodes. Die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
@@ -3463,7 +3483,7 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Draht"
+              "v": "Verzinkter Draht, Ø 1,6 mm · 3 Stränge bis 1,0 m Höhe, 4 darüber"
             },
             {
               "k": "Rollengrößen",
@@ -3474,12 +3494,16 @@
               "v": "≈ 2.300 m²"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3573,18 +3597,18 @@
             },
             {
               "q": "Kann ich Mahagoni mit anderen Farben in einer Bestellung mischen?",
-              "a": "Ja. Mahagoni hat dieselben Rollengrößen wie unsere Rollen in Natur, Schwarz und karbonisiert, sodass ein gemischter Container einfach zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist verhandelbar."
+              "a": "Ja. Mahagoni hat dieselben Rollengrößen wie unsere Rollen in Natur, Schwarz und karbonisiert, sodass ein gemischter Container einfach zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Halbrunder Bambuszaun natur",
           "metaTitle": "Bambus Sichtschutz halbrund – Riesenstäbe, Großhandel",
-          "cardDesc": "Riesenstäbe (40–50 mm) halbiert — flacher, leichter, mehr pro Container.",
+          "cardDesc": "Riesenstäbe (40–60 mm) halbiert — flacher, leichter, mehr pro Container.",
           "eyebrow": "Riesenstäbe · Halbrund",
-          "pill": "Gespaltener Riesenbambus · Ø 40–50 mm",
-          "lead": "Riesige Naturbambusstäbe mit 40–50 mm, der Länge nach gespalten, runde Seite nach außen — die Optik von Riesenbambus in einer flacheren, leichteren Rolle.",
-          "desc": "Das Spalten von Riesenbambus bewahrt von vorn die markante, wuchtige Optik von Stäben mit 40–50 mm und halbiert dabei die Tiefe der Rolle. Das Ergebnis liegt flacher am Zaun an und lässt sich deutlich effizienter verpacken: etwa 2.600–2.800 m² pro 40HC.",
+          "pill": "Gespaltener Riesenbambus · Ø 40–60 mm",
+          "lead": "Riesige Naturbambusstäbe mit 40–60 mm, der Länge nach gespalten, runde Seite nach außen — die Optik von Riesenbambus in einer flacheren, leichteren Rolle.",
+          "desc": "Das Spalten von Riesenbambus bewahrt von vorn die markante, wuchtige Optik von Stäben mit 40–60 mm und halbiert dabei die Tiefe der Rolle. Das Ergebnis liegt flacher am Zaun an und lässt sich deutlich effizienter verpacken: etwa 2.600–2.800 m² pro 40HC.",
           "facts": [
             {
               "k": "Stab",
@@ -3592,7 +3616,7 @@
             },
             {
               "k": "Durchmesser",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Format",
@@ -3611,7 +3635,7 @@
             },
             {
               "k": "Stabdurchmesser",
-              "v": "40–50 mm (halbrund)"
+              "v": "40–60 mm (halbrund)"
             },
             {
               "k": "Sichtseite",
@@ -3619,28 +3643,36 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Draht"
+              "v": "Verzinkter Draht, Ø 1,6 mm · 3 Stränge bis 1,0 m Höhe, 4 darüber"
             },
             {
               "k": "Rollengrößen",
-              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 m · Sondermaße auf Anfrage"
+              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · Sondermaße auf Anfrage"
             },
             {
               "k": "Pro 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Rollengewicht",
+              "v": "≈ 9,2 kg (1,0 × 1,8 m) · ≈ 14,2 kg (1,5 × 1,8 m) · ≈ 18,8 kg (1,8 × 1,8 m) · ≈ 23,7 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Drei Standardhöhen, alle 1,8 m breit.",
+            "lead": "Vier Standardhöhen, alle 1,8 m breit.",
             "cols": [
               "Höhe",
               "Breite",
@@ -3661,6 +3693,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Andere Höhen und Breiten auf Anfrage."
@@ -3670,7 +3707,7 @@
             "title": "Riesenbambus, gespalten für eine flachere Rolle",
             "body": [
               {
-                "p": "Unser halbrunder Bambuszaun natur beginnt mit Riesenbambusstäben von 40–50 mm. Jeder Stab wird der Länge nach halbiert, und die Hälften werden mit der runden Seite nach außen aufgereiht. Von vorn wirkt der Zaun wie eine Wand aus großen runden Stäben; von hinten ist er flach und liegt daher eng an einem vorhandenen Zaun oder einer Mauer an. Es ist naturgelber Bambus, mit der Farb- und Maserungsvarianz, die dazugehört."
+                "p": "Unser halbrunder Bambuszaun natur beginnt mit Riesenbambusstäben von 40–60 mm. Jeder Stab wird der Länge nach halbiert, und die Hälften werden mit der runden Seite nach außen aufgereiht. Von vorn wirkt der Zaun wie eine Wand aus großen runden Stäben; von hinten ist er flach und liegt daher eng an einem vorhandenen Zaun oder einer Mauer an. Es ist naturgelber Bambus, mit der Farb- und Maserungsvarianz, die dazugehört."
               },
               {
                 "p": "Das Halbieren der Stäbe halbiert auch die Tiefe der Rolle. Dadurch ist die Matte leichter zu handhaben und deutlich kompakter im Versand — etwa 2.600–2.800 m² pro 40HC-Container, verglichen mit rund 2.100–2.400 m² bei unseren runden Bambus-Rollzäunen."
@@ -3692,7 +3729,7 @@
           "faq": [
             {
               "q": "Was bedeutet „halbrund“?",
-              "a": "Jeder riesige Bambusstab mit 40–50 mm wird der Länge nach halbiert. Die Hälften werden mit der runden Seite nach außen nebeneinander verdrahtet, sodass die Vorderseite wie ganze Stäbe aussieht, während die Rückseite flach ist."
+              "a": "Jeder riesige Bambusstab mit 40–60 mm wird der Länge nach halbiert. Die Hälften werden mit der runden Seite nach außen nebeneinander verdrahtet, sodass die Vorderseite wie ganze Stäbe aussieht, während die Rückseite flach ist."
             },
             {
               "q": "Warum ist die Containermenge höher als bei runden Rollen?",
@@ -3700,7 +3737,7 @@
             },
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Standardrollen sind 1,8 m breit in Höhen von 1,0, 1,5 und 1,8 m. Andere Größen können auf Anfrage gefertigt werden."
+              "a": "Standardrollen sind 1,8 m breit in Höhen von 1,0, 1,5, 1,8 und 2,0 m. Andere Größen können auf Anfrage gefertigt werden."
             },
             {
               "q": "Wie montiere ich ihn?",
@@ -3713,9 +3750,9 @@
           "metaTitle": "Bambus Sichtschutz schwarz halbrund – Großhandel",
           "cardDesc": "Riesige naturschwarze Stäbe halbiert für einen markanten, dunklen Zaun.",
           "eyebrow": "Riesenstäbe · Naturschwarz",
-          "pill": "Gespaltener naturschwarzer Bambus · Ø 40–50 mm",
+          "pill": "Gespaltener naturschwarzer Bambus · Ø 40–60 mm",
           "lead": "Riesiger naturschwarzer Bambus, halbiert, runde Seite nach außen — ein markanter, dunkler schwarzer Bambuszaun, der flach anliegt und etwa 2.600–2.800 m² pro 40HC lädt.",
-          "desc": "Der dunkelste, markanteste Zaun der Bambusserie. Riesige naturschwarze Stäbe mit 40–50 mm werden der Länge nach gespalten und mit der runden Seite nach außen verdrahtet — die Dimension von Riesenstäben kombiniert mit der eigenen dunklen Farbe des Bambus, ohne Farbe oder Färbung.",
+          "desc": "Der dunkelste, markanteste Zaun der Bambusserie. Riesige naturschwarze Stäbe mit 40–60 mm werden der Länge nach gespalten und mit der runden Seite nach außen verdrahtet — die Dimension von Riesenstäben kombiniert mit der eigenen dunklen Farbe des Bambus, ohne Farbe oder Färbung.",
           "facts": [
             {
               "k": "Stab",
@@ -3727,7 +3764,7 @@
             },
             {
               "k": "Durchmesser",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Pro 40HC",
@@ -3742,7 +3779,7 @@
             },
             {
               "k": "Stabdurchmesser",
-              "v": "40–50 mm (halbrund)"
+              "v": "40–60 mm (halbrund)"
             },
             {
               "k": "Farbe",
@@ -3750,28 +3787,36 @@
             },
             {
               "k": "Bindung",
-              "v": "Verzinkter Draht"
+              "v": "Verzinkter Draht, Ø 1,6 mm · 3 Stränge bis 1,0 m Höhe, 4 darüber"
             },
             {
               "k": "Rollengrößen",
-              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 m · Sondermaße auf Anfrage"
+              "v": "B 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · Sondermaße auf Anfrage"
             },
             {
               "k": "Pro 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Rollengewicht",
+              "v": "≈ 8,9 kg (1,0 × 1,8 m) · ≈ 13,8 kg (1,5 × 1,8 m) · ≈ 15,3 kg (1,8 × 1,8 m) · ≈ 18,1 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Drei Standardhöhen, alle 1,8 m breit — wie beim halbrunden Naturzaun.",
+            "lead": "Vier Standardhöhen, alle 1,8 m breit — wie beim halbrunden Naturzaun.",
             "cols": [
               "Höhe",
               "Breite",
@@ -3792,6 +3837,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Andere Höhen und Breiten auf Anfrage; halbrunde Natur- und Schwarzrollen können sich einen Container teilen."
@@ -3801,7 +3851,7 @@
             "title": "Große Stäbe, dunkle Farbe, flache Rückseite",
             "body": [
               {
-                "p": "Dies ist unser halbrunder Zaun aus naturschwarzem Bambus. Riesige Stäbe mit 40–50 mm werden der Länge nach halbiert und dann mit der runden Seite nach außen nebeneinander verdrahtet. Die Vorderseite zeigt einen kräftigen Rhythmus großer, dunkler Stäbe; die flache Rückseite lässt die Matte eng an einem Zaun oder einer Mauer anliegen. Das Halbieren der Stäbe macht die Rolle außerdem schlanker, leichter zu handhaben und kompakter im Versand als ganze Stäbe gleicher Größe."
+                "p": "Dies ist unser halbrunder Zaun aus naturschwarzem Bambus. Riesige Stäbe mit 40–60 mm werden der Länge nach halbiert und dann mit der runden Seite nach außen nebeneinander verdrahtet. Die Vorderseite zeigt einen kräftigen Rhythmus großer, dunkler Stäbe; die flache Rückseite lässt die Matte eng an einem Zaun oder einer Mauer anliegen. Das Halbieren der Stäbe macht die Rolle außerdem schlanker, leichter zu handhaben und kompakter im Versand als ganze Stäbe gleicher Größe."
               },
               {
                 "p": "Die Farbe ist die des Bambus selbst. Naturschwarzer Bambus dunkelt beim Wachsen nach, es gibt also keine Beschichtung, die abplatzen könnte, und jeder Stab zeigt leichte Unterschiede von tiefem Schwarz bis Braunschwarz. Wie unser gesamter Bambus ist er nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
@@ -3832,7 +3882,7 @@
             },
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Standardrollen sind 1,8 m breit in Höhen von 1,0, 1,5 und 1,8 m; die Höhe von 1,8 m kommt einem 6-ft-Zaun am nächsten. Andere Größen sind auf Anfrage erhältlich."
+              "a": "Standardrollen sind 1,8 m breit in Höhen von 1,0, 1,5, 1,8 und 2,0 m; die Höhe von 1,8 m kommt einem 6-ft-Zaun am nächsten. Andere Größen sind auf Anfrage erhältlich."
             },
             {
               "q": "Wie viel passt in einen Container?",
@@ -3840,7 +3890,7 @@
             },
             {
               "q": "Kann ich halbrunde Natur- und Schwarzrollen zusammen bestellen?",
-              "a": "Ja. Beide haben dieselben Größen und dieselbe Containermenge, sodass Sie sie in einer Ladung mischen können. Eigenmarken-Verpackung ist willkommen, die MOQ ist verhandelbar."
+              "a": "Ja. Beide haben dieselben Größen und dieselbe Containermenge, sodass Sie sie in einer Ladung mischen können. Eigenmarken-Verpackung ist willkommen, die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
@@ -3897,12 +3947,16 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -3988,7 +4042,7 @@
             },
             {
               "q": "Können Sie es für den Handel verpacken?",
-              "a": "Ja. Wir verpacken nach Ihrer Spezifikation, auch mit Ihren eigenen Etiketten, Barcodes und Einlegern. Da sich das Rankgitter zusammenfalten lässt, ist es kompakt für Versand und Präsentation. Die MOQ ist verhandelbar."
+              "a": "Ja. Wir verpacken nach Ihrer Spezifikation, auch mit Ihren eigenen Etiketten, Barcodes und Einlegern. Da sich das Rankgitter zusammenfalten lässt, ist es kompakt für Versand und Präsentation. Die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
@@ -4045,12 +4099,16 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4136,7 +4194,7 @@
             },
             {
               "q": "Kann ich Natur- und Schwarz-Rankgitter zusammen bestellen?",
-              "a": "Ja. Sie haben dieselben Größen, sodass eine gemischte Bestellung oder eine zweifarbige Präsentation im Handel leicht zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist verhandelbar."
+              "a": "Ja. Sie haben dieselben Größen, sodass eine gemischte Bestellung oder eine zweifarbige Präsentation im Handel leicht zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
@@ -4145,13 +4203,13 @@
           "metaTitle": "Bambus Rasenkante natur – Beeteinfassung Rolle",
           "cardDesc": "Bambus-Beeteinfassung als Rolle, 20–45 cm hoch, biegsam in jede Form.",
           "eyebrow": "Gartenbeeteinfassung · Naturgelb",
-          "pill": "Naturbambus · Stäbe 35/40 mm",
-          "lead": "Bambus-Beeteinfassung als Rolle aus natürlichen Stäben mit 35/40 mm auf verdecktem verzinktem Draht — biegt sich in jede Kurve für Beete, Rasen und Wege. 20–45 cm hoch.",
+          "pill": "Naturbambus · Stäbe 35–40 mm",
+          "lead": "Bambus-Beeteinfassung als Rolle aus natürlichen Stäben mit 35–40 mm auf verdecktem verzinktem Draht — biegt sich in jede Kurve für Beete, Rasen und Wege. 20–45 cm hoch.",
           "desc": "Eine natürliche Bambus-Beeteinfassung, die Beete, Rasenflächen und Wege einfasst. Die Stäbe werden an den Knoten gekappt und verschlossen, gebohrt und auf verdeckten verzinkten Draht gezogen, sodass sich die Rolle für gerade Linien oder Kurven biegen lässt. Fünf Höhen und fünf Breiten decken die meisten Gartenarbeiten ab.",
           "facts": [
             {
               "k": "Stab",
-              "v": "Naturgelber Bambus, 35/40 mm"
+              "v": "Naturgelber Bambus, 35–40 mm"
             },
             {
               "k": "Oberkante",
@@ -4174,7 +4232,7 @@
             },
             {
               "k": "Stabdurchmesser",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Konstruktion",
@@ -4193,12 +4251,20 @@
               "v": "Karbonisiert, gleiche Größen"
             },
             {
+              "k": "Rollengewicht",
+              "v": "≈ 6,75 kg pro Rolle (H 45 cm × B 2 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4237,7 +4303,7 @@
             "title": "Bambus-Beeteinfassung, die jeder Linie folgt",
             "body": [
               {
-                "p": "Unsere Bambus-Beeteinfassung natur besteht aus naturgelben Stäben mit 35/40 mm. Jeder Stab wird an einem Knoten gekappt, sodass die Oberkante von Natur aus geschlossen ist, dann gebohrt und auf verzinkten Draht gezogen, der verdeckt im Inneren der Stäbe verläuft. An der Vorderseite ist nichts als Bambus zu sehen."
+                "p": "Unsere Bambus-Beeteinfassung natur besteht aus naturgelben Stäben mit 35–40 mm. Jeder Stab wird an einem Knoten gekappt, sodass die Oberkante von Natur aus geschlossen ist, dann gebohrt und auf verzinkten Draht gezogen, der verdeckt im Inneren der Stäbe verläuft. An der Vorderseite ist nichts als Bambus zu sehen."
               },
               {
                 "p": "Da die Stäbe aufgefädelt und nicht an einer Schiene befestigt sind, biegt sich die Rolle frei. Sie folgt einer geraden Beetkante ebenso leicht wie einem gebogenen Beet oder einer runden Baumscheibe, und Breiten von 100 bis 200 cm erlauben lange, aneinandergesetzte Abschnitte. Die niedrigeren Höhen ergeben eine saubere Rasenkante, an der ein Mäher entlangfahren kann; die Höhen 40 und 45 cm halten Erde in Hochbeeten und Beeträndern."
@@ -4286,13 +4352,13 @@
           "metaTitle": "Bambus Beeteinfassung schwarz – Rolle, Großhandel",
           "cardDesc": "Naturschwarze Bambus-Beeteinfassung auf verdecktem Draht — eine klare dunkle Linie.",
           "eyebrow": "Gartenbeeteinfassung · Naturschwarz",
-          "pill": "Naturschwarzer Bambus · 35/40 mm",
+          "pill": "Naturschwarzer Bambus · 35–40 mm",
           "lead": "Bambus-Beeteinfassung aus naturschwarzen Stäben, an den Knoten gekappt und auf verdeckten verzinkten Draht gezogen. Biegbar; 20–45 cm hoch.",
           "desc": "Eine dunkle, klare Einfassung für Beete, Rasen und Wege. Die naturschwarzen Stäbe werden an den Knoten gekappt, gebohrt und auf verdeckten verzinkten Draht gezogen, sodass sich die Rolle in jede Linie biegen lässt. Eine karbonisierte Ausführung gibt es in denselben Größen.",
           "facts": [
             {
               "k": "Stab",
-              "v": "Naturschwarzer Bambus, 35/40 mm"
+              "v": "Naturschwarzer Bambus, 35–40 mm"
             },
             {
               "k": "Farbe",
@@ -4315,7 +4381,7 @@
             },
             {
               "k": "Stabdurchmesser",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Farbe",
@@ -4334,12 +4400,20 @@
               "v": "Karbonisiert, gleiche Größen"
             },
             {
+              "k": "Rollengewicht",
+              "v": "≈ 7,25 kg pro Rolle (H 45 cm × B 2 m)"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4378,7 +4452,7 @@
             "title": "Eine klare, dunkle Bambuseinfassung",
             "body": [
               {
-                "p": "Diese Bambus-Beeteinfassung verwendet naturschwarze Stäbe mit 35/40 mm. Jeder wird an einem Knoten gekappt, sodass die Oberkante geschlossen ist, dann gebohrt und auf verzinkten Draht gezogen, der verdeckt im Inneren der Stäbe verläuft. Die dunkle Farbe ist die des Bambus selbst, es gibt also keine Farbe, die beim Einsetzen in Erde oder Kies abgeschabt werden könnte."
+                "p": "Diese Bambus-Beeteinfassung verwendet naturschwarze Stäbe mit 35–40 mm. Jeder wird an einem Knoten gekappt, sodass die Oberkante geschlossen ist, dann gebohrt und auf verzinkten Draht gezogen, der verdeckt im Inneren der Stäbe verläuft. Die dunkle Farbe ist die des Bambus selbst, es gibt also keine Farbe, die beim Einsetzen in Erde oder Kies abgeschabt werden könnte."
               },
               {
                 "p": "Durch die aufgefädelte Konstruktion lässt sich die Rolle frei biegen und folgt gebogenen Beeten, Baumscheiben und geschwungenen Wegen ebenso leicht wie geraden Kanten. Breiten von 100 bis 200 cm lassen sich Ende an Ende für lange Abschnitte aneinandersetzen, und die fünf Höhen decken alles ab, von der niedrigen Rasenkante bis zur Hochbeet-Einfassung."
@@ -4387,7 +4461,7 @@
                 "h3": "Naturschwarz oder karbonisiert"
               },
               {
-                "p": "Neben Naturschwarz fertigen wir karbonisierte Einfassung in denselben Größen. Karbonisierte Stäbe sind hitzebehandelt und ergeben einen warmen Braunton, der durch den ganzen Stab geht — eine weichere Alternative zu Schwarz. Beide werden mit denselben Stäben von 35/40 mm, gekappten Oberkanten und verdecktem verzinktem Draht gefertigt."
+                "p": "Neben Naturschwarz fertigen wir karbonisierte Einfassung in denselben Größen. Karbonisierte Stäbe sind hitzebehandelt und ergeben einen warmen Braunton, der durch den ganzen Stab geht — eine weichere Alternative zu Schwarz. Beide werden mit denselben Stäben von 35–40 mm, gekappten Oberkanten und verdecktem verzinktem Draht gefertigt."
               },
               {
                 "h3": "Anwendungen"
@@ -4427,13 +4501,13 @@
           "metaTitle": "Bambus Beeteinfassung mit Füßen – Großhandel",
           "cardDesc": "Beeteinfassung mit gestufter Oberkante auf Pflöcken — in den Boden stecken, ohne Befestigung.",
           "eyebrow": "Gartenbeeteinfassung · Freistehend",
-          "pill": "Naturbambus · 35/40 mm",
+          "pill": "Naturbambus · 35–40 mm",
           "lead": "Natürliche Bambus-Beeteinfassung mit gestufter Oberkante, auf Bambuspflöcken stehend, die sich direkt in den Boden stecken lassen — ohne Graben und ohne Befestigung.",
           "desc": "Jedes Element steht auf Bambusfüßen: Pflöcke in den Boden stecken, und die Einfassung hält sich selbst. Die gestufte Oberkante ergibt eine dekorative, rhythmische Einfassung, in fünf Höhenstufen von 15/20 cm bis 55/60 cm.",
           "facts": [
             {
               "k": "Stab",
-              "v": "Naturgelber Bambus, 35/40 mm"
+              "v": "Naturgelber Bambus, 35–40 mm"
             },
             {
               "k": "Oberkante",
@@ -4456,7 +4530,7 @@
             },
             {
               "k": "Stabdurchmesser",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Konstruktion",
@@ -4468,19 +4542,23 @@
             },
             {
               "k": "Befestigung",
-              "v": "Bambuspflöcke (Füße) — keine Befestigung nötig"
+              "v": "Bambuspflöcke (Füße), 10–15 cm in die Erde — keine Befestigung nötig"
             },
             {
               "k": "Größen",
               "v": "B 100–200 cm × H 15/20–55/60 cm"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4519,7 +4597,7 @@
             "title": "Einfassung, die auf eigenen Füßen steht",
             "body": [
               {
-                "p": "Diese Bambus-Beeteinfassung besteht aus naturgelben Stäben mit 35/40 mm, an den Knoten gekappt und wie unsere Einfassung als Rolle auf verdeckten verzinkten Draht gezogen. Der Unterschied liegt darunter: Einige Stäbe reichen als Bambuspflöcke, oder Füße, unter die Einfassung hinaus. Stecken Sie sie in die Erde, und das Element steht fest von selbst."
+                "p": "Diese Bambus-Beeteinfassung besteht aus naturgelben Stäben mit 35–40 mm, an den Knoten gekappt und wie unsere Einfassung als Rolle auf verdeckten verzinkten Draht gezogen. Der Unterschied liegt darunter: Einige Stäbe reichen als Bambuspflöcke, oder Füße, unter die Einfassung hinaus. Stecken Sie sie in die Erde, und das Element steht fest von selbst."
               },
               {
                 "p": "Die Oberkante ist gestuft und wechselt zwischen zwei Höhen, was der Einfassung einen lebendigen Rhythmus statt einer flachen Linie gibt. Die Höhen reichen in fünf Stufen von 15/20 cm, einer niedrigen Rasenkante, bis 55/60 cm, die als kleiner dekorativer Zaun um Beete oder ein Gemüsebeet funktioniert. Wie unser gesamter Bambus ist sie nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
@@ -4539,14 +4617,14 @@
                 "h3": "Der Vergleich"
               },
               {
-                "p": "Unsere Einfassungsrollen in Natur und Naturschwarz haben eine ebene Oberkante und werden in einen flachen Graben gesetzt, was eine durchgehende Linie auf Bodenhöhe ergibt. Die Einfassung mit Füßen tauscht das gegen Schnelligkeit und ein gestuftes, dekoratives Profil. Beide bestehen aus denselben natürlichen Stäben mit 35/40 mm, gekappten Oberkanten und verdecktem verzinktem Draht und passen daher gut in denselben Garten."
+                "p": "Unsere Einfassungsrollen in Natur und Naturschwarz haben eine ebene Oberkante und werden in einen flachen Graben gesetzt, was eine durchgehende Linie auf Bodenhöhe ergibt. Die Einfassung mit Füßen tauscht das gegen Schnelligkeit und ein gestuftes, dekoratives Profil. Beide bestehen aus denselben natürlichen Stäben mit 35–40 mm, gekappten Oberkanten und verdecktem verzinktem Draht und passen daher gut in denselben Garten."
               }
             ]
           },
           "faq": [
             {
               "q": "Wie funktionieren die Füße?",
-              "a": "Bambuspflöcke ragen unter jedem Element hinaus. Stecken Sie sie in die Erde — auf festem Boden hilft ein Gummihammer —, und die Einfassung steht ohne Schrauben, Binder oder Graben an Ort und Stelle."
+              "a": "Bambuspflöcke ragen 10–15 cm unter jedem Element hinaus (länger auf Anfrage). Stecken Sie sie in die Erde — auf festem Boden hilft ein Gummihammer —, und die Einfassung steht ohne Schrauben, Binder oder Graben an Ort und Stelle."
             },
             {
               "q": "Was bedeuten Höhen wie „25/30 cm“?",
@@ -4612,15 +4690,19 @@
             },
             {
               "k": "Pro 40HC",
-              "v": "Auf Anfrage"
+              "v": "≈ 3.300 m²"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4702,7 +4784,7 @@
             },
             {
               "q": "Kann ich ihn mit eigener Marke bestellen?",
-              "a": "Ja. Wir verpacken nach Ihrer Spezifikation mit Ihren eigenen Etiketten, Barcodes oder Einlegern und bestätigen die Containermengen für Ihren Größenmix. Die MOQ ist verhandelbar."
+              "a": "Ja. Wir verpacken nach Ihrer Spezifikation mit Ihren eigenen Etiketten, Barcodes oder Einlegern und bestätigen die Containermengen für Ihren Größenmix. Die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         }
@@ -4802,12 +4884,16 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -4862,7 +4948,7 @@
                 "h3": "Der Vergleich"
               },
               {
-                "p": "Das feste naturschwarze Element hat dasselbe Format mit dunklen Stäben. Unsere holzgerahmten Elemente, etwa das japanische Kumo oder Misugaki, verwenden dünnere Stäbe mit 13–18 mm in einem dekorativen Rahmen. Ein Bambus-Rollzaun natur ist leichter und flexibel, gemacht zum Ausrollen über etwas, das bereits steht."
+                "p": "Das feste naturschwarze Element hat dasselbe Format mit dunklen Stäben. Unsere holzgerahmten Elemente, etwa das japanische Kumo oder Misugaki, verwenden dünnere Stäbe mit 20–30 mm in einem dekorativen Rahmen. Ein Bambus-Rollzaun natur ist leichter und flexibel, gemacht zum Ausrollen über etwas, das bereits steht."
               }
             ]
           },
@@ -4938,12 +5024,16 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
@@ -5017,18 +5107,18 @@
             },
             {
               "q": "Kann ich Natur- und Schwarz-Elemente in einer Lieferung mischen?",
-              "a": "Ja. Beide haben dieselben Größen, sodass eine gemischte Bestellung leicht zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist verhandelbar."
+              "a": "Ja. Beide haben dieselben Größen, sodass eine gemischte Bestellung leicht zu planen ist. Eigenmarken-Verpackung ist willkommen, die MOQ ist ein 20GP- oder 40HQ-Container (Produkte mischbar)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Japanisches Kumo Bambus-Zaunelement",
           "metaTitle": "Japanischer Bambuszaun Kumo – Element, Großhandel",
-          "cardDesc": "Gerahmtes japanisches Element: senkrechte Stäbe (13–18 mm) und waagerechte Riegel.",
+          "cardDesc": "Gerahmtes japanisches Element: senkrechte Stäbe (20–30 mm) und waagerechte Riegel.",
           "eyebrow": "Japanischer Stil · Gerahmtes Element",
-          "pill": "Bambusrahmen · Stäbe Ø 13–18 mm",
-          "lead": "Ein japanisches Bambuszaun-Element mit rundem Bambusrahmen, senkrechten Stäben mit 13–18 mm und waagerechten Riegeln. Fünf Größen von 45 × 120 bis 88 × 190 cm.",
-          "desc": "Das Kumo-Element bringt einen klaren japanischen Gartenlook in einem fertigen Rahmen. Schlanke senkrechte Stäbe füllen einen runden Bambusrahmen, durchzogen von waagerechten Riegeln; eine holzgerahmte Ausführung ist in fünf Standardgrößen erhältlich.",
+          "pill": "Bambusrahmen · Stäbe Ø 20–30 mm",
+          "lead": "Ein japanisches Bambuszaun-Element mit rundem Bambusrahmen, senkrechten Stäben mit 20–30 mm und waagerechten Riegeln. Sechs Größen von 90 × 90 bis 180 × 180 cm.",
+          "desc": "Das Kumo-Element bringt einen klaren japanischen Gartenlook in einem fertigen Rahmen. Schlanke senkrechte Stäbe füllen einen runden Bambusrahmen, durchzogen von waagerechten Riegeln; eine holzgerahmte Ausführung ist ebenfalls erhältlich. Beide gibt es in sechs Standardgrößen.",
           "facts": [
             {
               "k": "Stil",
@@ -5036,7 +5126,7 @@
             },
             {
               "k": "Stäbe",
-              "v": "Senkrecht, 13–18 mm"
+              "v": "Senkrecht, 20–30 mm"
             },
             {
               "k": "Rahmen",
@@ -5044,7 +5134,7 @@
             },
             {
               "k": "Größen",
-              "v": "45 × 120 bis 88 × 190 cm"
+              "v": "90 × 90 bis 180 × 180 cm"
             }
           ],
           "why": "Es ist das schlichteste unserer japanischen Elemente: senkrechte Stäbe und waagerechte Riegel in einem sauberen Rahmen, ohne dekorative Oberkante oder Knotenarbeit. Wählen Sie es für einen ruhigen, geordneten japanischen Bambuszaun, der sowohl zu traditionellen als auch zu modernen Gärten passt.",
@@ -5055,11 +5145,11 @@
             },
             {
               "k": "Rahmen",
-              "v": "Runder Bambusrahmen · holzgerahmte Ausführung"
+              "v": "Runder Moso-Bambusrahmen (Ø 70–80 mm) · oder Rahmen aus importierter Fichte"
             },
             {
               "k": "Stäbe",
-              "v": "Senkrecht, Ø 13–18 mm"
+              "v": "Senkrecht, Ø 20–30 mm"
             },
             {
               "k": "Riegel",
@@ -5067,48 +5157,56 @@
             },
             {
               "k": "Größen",
-              "v": "B 45–165 cm × H 120–190 cm (5 Größen)"
+              "v": "B 90–180 cm × H 90–180 cm (6 Größen)"
             },
             {
               "k": "Pro 40HC",
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Fünf Standardgrößen für das holzgerahmte Element, angegeben als Breite × Höhe.",
+            "lead": "Sechs Standardgrößen, angegeben als Breite × Höhe.",
             "cols": [
               "Breite",
               "Höhe"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Sondergrößen auf Anfrage."
@@ -5118,10 +5216,10 @@
             "title": "Ein ruhiges, geordnetes japanisches Element",
             "body": [
               {
-                "p": "Unser japanisches Kumo Bambus-Zaunelement ist um einen runden Bambusrahmen herum aufgebaut. Darin stehen schlanke senkrechte Stäbe mit 13–18 mm dicht beieinander, durchzogen von waagerechten Riegeln, die sie in Reihe halten. Das Ergebnis ist ein ruhiges, regelmäßiges Muster aus Senkrechten — die Art von Zaun, die Bepflanzung einrahmt, statt mit ihr zu konkurrieren. Wie unser gesamter Bambus ist es nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
+                "p": "Unser japanisches Kumo Bambus-Zaunelement ist um einen runden Bambusrahmen herum aufgebaut. Darin stehen schlanke senkrechte Stäbe mit 20–30 mm dicht beieinander, durchzogen von waagerechten Riegeln, die sie in Reihe halten. Das Ergebnis ist ein ruhiges, regelmäßiges Muster aus Senkrechten — die Art von Zaun, die Bepflanzung einrahmt, statt mit ihr zu konkurrieren. Wie unser gesamter Bambus ist es nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
               },
               {
-                "p": "Eine holzgerahmte Ausführung gibt es in fünf Standardgrößen, vom schmalen Akzentelement 45 × 120 cm bis zum hohen Sichtschutz 88 × 190 cm. Die Größe 165 × 120 cm eignet sich als niedrige, breite Abgrenzung entlang einer Terrasse oder eines Wegs."
+                "p": "Sechs Standardgrößen reichen vom quadratischen Akzentelement 90 × 90 cm bis zum vollen Sichtschutz 180 × 180 cm. Die Größe 180 × 120 cm eignet sich als niedrige, breite Abgrenzung entlang einer Terrasse oder eines Wegs."
               },
               {
                 "h3": "Anwendungen"
@@ -5145,7 +5243,7 @@
           "faq": [
             {
               "q": "In welchen Größen wird das Kumo-Element gefertigt?",
-              "a": "Das holzgerahmte Element gibt es in fünf Größen (Breite × Höhe): 45 × 120, 88 × 120, 165 × 120, 88 × 150 und 88 × 190 cm. Die Größe 165 × 120 cm eignet sich für niedrige Abgrenzungen; 88 × 190 cm bietet raumhohen Sichtschutz. Sondergrößen werden auf Anfrage gefertigt."
+              "a": "Sechs Größen (Breite × Höhe): 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 und 180 × 180 cm. Die Größe 180 × 120 cm eignet sich für niedrige Abgrenzungen; 180 × 180 cm bietet raumhohen Sichtschutz. Sondergrößen werden auf Anfrage gefertigt."
             },
             {
               "q": "Was ist der Unterschied zwischen Kumo- und Misugaki-Element?",
@@ -5157,7 +5255,7 @@
             },
             {
               "q": "Können Sie es unter unserer eigenen Marke liefern?",
-              "a": "Ja. Eigenmarken-Verpackung mit Ihren Etiketten, Barcodes oder Einlegern ist willkommen, die MOQ ist verhandelbar. Kumo kann zusammen mit unseren anderen gerahmten Elementen versendet werden, die dieselben Größen haben."
+              "a": "Ja. Eigenmarken-Verpackung mit Ihren Etiketten, Barcodes oder Einlegern ist willkommen. Die Mindestbestellmenge ist ein 20GP- oder 40HQ-Container, und Kumo-Elemente lassen sich mit unseren anderen Elementen und Bambuszaun-Rollen mischen, um ihn zu füllen."
             }
           ]
         },
@@ -5166,8 +5264,8 @@
           "metaTitle": "Bambus Zaunelement mit Gitteraufsatz – Großhandel",
           "cardDesc": "Dunkler Holzrahmen, offener Gitteraufsatz, Bambusfront natur oder karbonisiert.",
           "eyebrow": "Gerahmtes Element · Gitteraufsatz",
-          "pill": "Holzrahmen · Bambus Ø 13–18 mm",
-          "lead": "Ein Bambuszaun-Element mit dunklem Holzrahmen und dekorativem offenem Gitteraufsatz über einer Front aus Bambus mit 13–18 mm und geknoteten Riegeln. Natur oder karbonisiert.",
+          "pill": "Holzrahmen · Bambus Ø 20–30 mm",
+          "lead": "Ein Bambuszaun-Element mit dunklem Holzrahmen und dekorativem offenem Gitteraufsatz über einer Front aus Bambus mit 20–30 mm und geknoteten Riegeln. Natur oder karbonisiert.",
           "desc": "Das Element mit Gitteraufsatz verbindet Sichtschutz unten mit einem leichten, offenen Band oben. Ein dunkler Holzrahmen fasst eine Naturbambusfront mit geknoteten Riegeln, gekrönt von einem dekorativen Gitter. Eine karbonisierte Ausführung ergibt einen wärmeren, dunkleren Ton.",
           "facts": [
             {
@@ -5176,7 +5274,7 @@
             },
             {
               "k": "Front",
-              "v": "Bambus 13–18 mm, geknotete Riegel"
+              "v": "Bambus 20–30 mm, geknotete Riegel"
             },
             {
               "k": "Oberkante",
@@ -5195,7 +5293,7 @@
             },
             {
               "k": "Bambusfront",
-              "v": "Ø 13–18 mm, geknotete Riegel"
+              "v": "Ø 20–30 mm, geknotete Riegel"
             },
             {
               "k": "Oberkante",
@@ -5207,35 +5305,47 @@
             },
             {
               "k": "Größen",
-              "v": "B 45–165 cm × H 120–190 cm (5 Größen)"
+              "v": "B 90–180 cm × H 90–180 cm (10 Größen)"
             },
             {
               "k": "Pro 40HC",
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe, in Natur oder karbonisiert.",
+            "lead": "Zehn Standardgrößen, angegeben als Breite × Höhe, in Natur oder karbonisiert.",
             "cols": [
               "Breite",
               "Höhe"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5243,12 +5353,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Sondergrößen auf Anfrage."
@@ -5258,10 +5380,10 @@
             "title": "Sichtschutz unten, Licht oben",
             "body": [
               {
-                "p": "Unser Bambus-Zaunelement mit Gitteraufsatz ist in einen dunklen Holzrahmen gefasst. Die Hauptfront besteht aus Naturbambus mit 13–18 mm, durchzogen von Riegeln, die mit dekorativen Knoten gebunden sind. Darüber sitzt ein offenes Gitter, das Licht und Durchblicke zulässt, sodass das Element auf Augenhöhe schützt, ohne den Himmel auszusperren. Wie unser gesamter Bambus ist es nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
+                "p": "Unser Bambus-Zaunelement mit Gitteraufsatz ist in einen dunklen Holzrahmen gefasst. Die Hauptfront besteht aus Naturbambus mit 20–30 mm, durchzogen von Riegeln, die mit dekorativen Knoten gebunden sind. Darüber sitzt ein offenes Gitter, das Licht und Durchblicke zulässt, sodass das Element auf Augenhöhe schützt, ohne den Himmel auszusperren. Wie unser gesamter Bambus ist es nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
               },
               {
-                "p": "Der Kontrast zwischen dunklem Rahmen und hellem Bambus gibt dem Element eine klare, fertige Kontur. Es passt zu Gärten, in denen der Zaun Teil der Gestaltung ist und nicht nur Hintergrund. Fünf Standardgrößen reichen vom schmalen Element 45 × 120 cm bis zum hohen Sichtschutz 88 × 190 cm, dazu eine breite Option 165 × 120 cm für niedrige Abgrenzungen."
+                "p": "Der Kontrast zwischen dunklem Rahmen und hellem Bambus gibt dem Element eine klare, fertige Kontur. Es passt zu Gärten, in denen der Zaun Teil der Gestaltung ist und nicht nur Hintergrund. Zehn Standardgrößen reichen vom Element 90 × 90 cm bis zum vollen Sichtschutz 180 × 180 cm, dazu breite Optionen 165 × 120 und 180 × 120 cm für niedrige Abgrenzungen."
               },
               {
                 "h3": "Natur oder karbonisiert"
@@ -5285,7 +5407,7 @@
           "faq": [
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Fünf Größen (Breite × Höhe): 45 × 120, 88 × 120, 165 × 120, 88 × 150 und 88 × 190 cm, in Natur oder karbonisiert. Sondergrößen werden auf Anfrage gefertigt."
+              "a": "Zehn Größen (Breite × Höhe): 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 und 180 × 180 cm, in Natur oder karbonisiert. Sondergrößen werden auf Anfrage gefertigt."
             },
             {
               "q": "Was ist der Unterschied zwischen Natur und karbonisiert?",
@@ -5306,9 +5428,9 @@
           "metaTitle": "Japanischer Bambuszaun Misugaki – Großhandel",
           "cardDesc": "Waagerechte Stäbe, senkrechte Latten, schwarze Seilknoten, auf kurzen Füßen.",
           "eyebrow": "Japanischer Stil · Traditionell",
-          "pill": "Holzrahmen · Stäbe Ø 13–18 mm",
+          "pill": "Holzrahmen · Stäbe Ø 20–30 mm",
           "lead": "Ein traditioneller japanischer Misugaki-Bambuszaun: dünne waagerechte Stäbe, von senkrechten Latten mit schwarzen Seilknoten gehalten, in einem dunklen Holzrahmen auf kurzen Füßen.",
-          "desc": "Misugaki ist einer der klassischen japanischen Bambuszaun-Stile. Wir bauen ihn in einem dunklen Holzrahmen mit waagerechten Stäben von 13–18 mm, senkrechten Latten und schwarzen Seilknoten und stellen das Element auf kurze Füße, in fünf Standardgrößen.",
+          "desc": "Misugaki ist einer der klassischen japanischen Bambuszaun-Stile. Wir bauen ihn in einem dunklen Holzrahmen mit waagerechten Stäben von 20–30 mm, senkrechten Latten und schwarzen Seilknoten und stellen das Element auf kurze Füße, in fünf Standardgrößen.",
           "facts": [
             {
               "k": "Stil",
@@ -5316,7 +5438,7 @@
             },
             {
               "k": "Stäbe",
-              "v": "Waagerecht, 13–18 mm"
+              "v": "Waagerecht, 20–30 mm"
             },
             {
               "k": "Detail",
@@ -5335,7 +5457,7 @@
             },
             {
               "k": "Stäbe",
-              "v": "Waagerecht, Ø 13–18 mm"
+              "v": "Waagerecht, Ø 20–30 mm"
             },
             {
               "k": "Latten",
@@ -5347,48 +5469,64 @@
             },
             {
               "k": "Größen",
-              "v": "B 45–165 cm × H 120–190 cm (5 Größen)"
+              "v": "B 90–180 cm × H 60–150 cm inkl. Füße (5 Größen)"
             },
             {
               "k": "Pro 40HC",
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe.",
+            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe einschließlich der Füße.",
             "cols": [
               "Breite",
-              "Höhe"
+              "Höhe inkl. Füße",
+              "Höhe ohne Füße",
+              "Füße"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Sondergrößen auf Anfrage."
@@ -5398,10 +5536,10 @@
             "title": "Ein klassischer japanischer Zaun, fertig zur Montage",
             "body": [
               {
-                "p": "Misugaki ist ein traditioneller japanischer Bambuszaun-Stil aus dünnen, waagerecht gelegten Stäben, die von senkrechten Latten gehalten werden. Unser Misugaki Bambus-Zaunelement folgt diesem Muster: waagerechte Stäbe mit 13–18 mm, senkrechte Latten, mit schwarzen Seilknoten befestigt, und ein dunkler Holzrahmen, der den hellen Bambus hervorhebt."
+                "p": "Misugaki ist ein traditioneller japanischer Bambuszaun-Stil aus dünnen, waagerecht gelegten Stäben, die von senkrechten Latten gehalten werden. Unser Misugaki Bambus-Zaunelement folgt diesem Muster: waagerechte Stäbe mit 20–30 mm, senkrechte Latten, mit schwarzen Seilknoten befestigt, und ein dunkler Holzrahmen, der den hellen Bambus hervorhebt."
               },
               {
-                "p": "Das Element steht auf kurzen Füßen, die den Bambus leicht vom Boden abheben. Fünf Standardgrößen reichen vom Akzentelement 45 × 120 cm bis zum Sichtschutz 88 × 190 cm, dazu eine breite Option 165 × 120 cm für niedrige Abschnitte. Die waagerechten Linien lassen einen Raum weiter und ruhiger wirken, weshalb dieser Stil so oft zur Einfassung japanischer Gärten, Eingänge und Teegartenwege verwendet wird."
+                "p": "Das Element steht auf kurzen Füßen von 15–20 cm, die den Bambus vom Boden abheben. Fünf Standardgrößen reichen vom niedrigen Beetelement 90 × 60 cm bis zum Sichtschutz 120 × 150 cm, dazu eine breite Option 180 × 120 cm für längere Abschnitte. Die waagerechten Linien lassen einen Raum weiter und ruhiger wirken, weshalb dieser Stil so oft zur Einfassung japanischer Gärten, Eingänge und Teegartenwege verwendet wird."
               },
               {
                 "h3": "Anwendungen"
@@ -5429,7 +5567,7 @@
             },
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Fünf Größen (Breite × Höhe): 45 × 120, 88 × 120, 165 × 120, 88 × 150 und 88 × 190 cm. Sondergrößen auf Anfrage."
+              "a": "Fünf Größen (Breite × Höhe einschließlich der Füße): 90 × 60, 90 × 90, 120 × 120, 180 × 120 und 120 × 150 cm. Die Füße sind 15–20 cm lang. Sondergrößen auf Anfrage."
             },
             {
               "q": "Wie montiere ich es?",
@@ -5448,7 +5586,7 @@
           "eyebrow": "Gerahmtes Element · Rustikale Struktur",
           "pill": "Bambusäste · Holzrahmen",
           "lead": "Ein holzgerahmtes Element, gefüllt mit dichten Bambusästen und durchzogen von Bambusriegeln mit schwarzen Knoten — rustikale Struktur in einem sauberen Rahmen. Natur oder naturschwarz.",
-          "desc": "Das Astelement bringt die weiche Reisigstruktur von Bambusästen in einen starren Holzrahmen. Waagerechte Bambusriegel mit schwarzen Knoten halten die Äste an Ort und Stelle, in natürlichen oder naturschwarzen Ästen und fünf Standardgrößen.",
+          "desc": "Das Astelement bringt die weiche Reisigstruktur von Bambusästen in einen starren Holzrahmen. Waagerechte Bambusriegel mit schwarzen Knoten halten die Äste an Ort und Stelle, in natürlichen oder naturschwarzen Ästen und 13 Standardgrößen.",
           "facts": [
             {
               "k": "Füllung",
@@ -5487,35 +5625,43 @@
             },
             {
               "k": "Größen",
-              "v": "B 45–165 cm × H 120–190 cm (5 Größen)"
+              "v": "B 45–180 cm × H 90–180 cm (13 Größen)"
             },
             {
               "k": "Pro 40HC",
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe, in beiden Ausführungen.",
+            "lead": "Dreizehn Standardgrößen, angegeben als Breite × Höhe, in beiden Ausführungen.",
             "cols": [
               "Breite",
               "Höhe"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5523,12 +5669,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Sondergrößen auf Anfrage."
@@ -5541,7 +5715,7 @@
                 "p": "Unser Bambusast-Zaunelement ist ein Holzrahmen, gefüllt mit dichten Bambusästen. Waagerechte Bambusriegel queren die Front und sind mit schwarzen Knoten gebunden, halten die Äste an Ort und Stelle und setzen ein handwerkliches Detail. Die Füllung schirmt Blicke gut ab, während die feinen Äste eine weiche, natürliche Struktur behalten. Wie unser gesamter Bambus ist es nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
               },
               {
-                "p": "Es gibt zwei Ausführungen: natürliche Äste in warmem Strohton und naturschwarze Äste für ein dunkleres, dramatischeres Element. In beiden ist die Farbe die des Bambus selbst. Beide Ausführungen haben denselben Holzrahmen, dieselben Riegel und fünf Standardgrößen und lassen sich in einer Bestellung kombinieren."
+                "p": "Es gibt zwei Ausführungen: natürliche Äste in warmem Strohton und naturschwarze Äste für ein dunkleres, dramatischeres Element. In beiden ist die Farbe die des Bambus selbst. Beide Ausführungen haben denselben Rahmen aus chinesischer Tanne mit karbonisierter Oberfläche, dieselben Riegel und 13 Standardgrößen und lassen sich in einer Bestellung kombinieren."
               },
               {
                 "h3": "Anwendungen"
@@ -5565,7 +5739,7 @@
           "faq": [
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Fünf Größen (Breite × Höhe): 45 × 120, 88 × 120, 165 × 120, 88 × 150 und 88 × 190 cm, mit natürlichen oder naturschwarzen Ästen. Die Größe 165 × 120 cm eignet sich für niedrige Abgrenzungen. Sondergrößen auf Anfrage."
+              "a": "Dreizehn Größen (Breite × Höhe): 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 und 180 × 180 cm, mit natürlichen oder naturschwarzen Ästen. Die Größe 165 × 120 cm eignet sich für niedrige Abgrenzungen. Sondergrößen auf Anfrage."
             },
             {
               "q": "Ist die schwarze Ausführung lackiert?",
@@ -5587,7 +5761,7 @@
           "cardDesc": "Schmaler japanischer Ärmelzaun mit hohem Pfosten und geschwungenem Gitteraufsatz.",
           "eyebrow": "Japanischer Stil · Akzent-Sichtschutz",
           "pill": "Naturgelber Bambus · 90 mm dick",
-          "lead": "Ein japanischer Ärmelzaun: ein schmales Bambuselement mit hohem Pfosten, geschwungenem Gitteraufsatz und senkrechten Stäben darunter. Vier Größen von 45 × 120 bis 90 × 170 cm.",
+          "lead": "Ein japanischer Ärmelzaun: ein schmales Bambuselement mit hohem Pfosten, geschwungenem Gitteraufsatz und senkrechten Stäben darunter. Fünf Größen von 45 × 120 bis 90 × 170 cm.",
           "desc": "Sode-gaki bedeutet „Ärmelzaun“ — ein kurzer, dekorativer Sichtschutz, der von einer Wand, einem Tor oder einer Gebäudeecke ausgeht. Unserer besteht aus naturgelbem Bambus mit hohem Bambuspfosten, geschwungenem Gitteraufsatz und senkrechten Stäben, 90 mm dick.",
           "facts": [
             {
@@ -5619,7 +5793,7 @@
             },
             {
               "k": "Größen",
-              "v": "4 Größen, B 45–90 cm × H 120–170 cm"
+              "v": "5 Größen, B 45–90 cm × H 120–170 cm"
             },
             {
               "k": "Dicke",
@@ -5634,17 +5808,21 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Vier Standardgrößen, angegeben als Breite × Höhe, mit Verpackungsmaßen.",
+            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe, mit Verpackungsmaßen.",
             "cols": [
               "Breite × Höhe (in)",
               "Breite × Höhe (cm)",
@@ -5671,6 +5849,12 @@
                 "72 × 172 cm · T 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · T 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5687,7 +5871,7 @@
                 "p": "In japanischen Gärten ist ein Sode-gaki oder Ärmelzaun ein kurzer Sichtschutz, der von einem Gebäude, einer Mauer oder einem Tor ausgeht, wie ein Ärmel vom Kimono. Er umschließt keinen Raum; er rahmt eine Aussicht, verbirgt etwas Funktionales oder gibt einer Pflanzengruppe einen Hintergrund."
               },
               {
-                "p": "Unser Sode-gaki Bambus-Ärmelzaun besteht aus naturgelbem Bambus. Ein hoher Bambuspfosten bildet eine Seite, ein geschwungener Gitteraufsatz schwingt von ihm weg, und senkrechte Stäbe füllen das Element darunter. Das Element ist 90 mm dick und gibt es in vier Größen, vom kompakten 45 × 120 cm (18 × 48 in) bis 90 × 170 cm (36 × 68 in). Wie unser gesamter Bambus ist er nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
+                "p": "Unser Sode-gaki Bambus-Ärmelzaun besteht aus naturgelbem Bambus. Ein hoher Bambuspfosten bildet eine Seite, ein geschwungener Gitteraufsatz schwingt von ihm weg, und senkrechte Stäbe füllen das Element darunter. Das Element ist 90 mm dick und gibt es in fünf Größen, vom kompakten 45 × 120 cm (18 × 48 in) bis 90 × 170 cm (36 × 68 in). Wie unser gesamter Bambus ist er nachwachsend und wird ohne Pestizide, Formaldehyd oder giftige Klebstoffe hergestellt."
               },
               {
                 "h3": "Anwendungen"
@@ -5715,11 +5899,11 @@
             },
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Vier Größen (Breite × Höhe): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) und 36 × 68 in (90 × 170 cm), alle 90 mm dick."
+              "a": "Fünf Größen (Breite × Höhe): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) und 36 × 68 in (90 × 170 cm), alle 90 mm dick."
             },
             {
               "q": "Wie lauten die Verpackungsmaße?",
-              "a": "Jeweils 47 × 122, 62 × 172, 72 × 172 und 92 × 172 cm, jeweils 95 mm dick, was bei der Karton- und Containerplanung hilft."
+              "a": "Jeweils 47 × 122, 62 × 172, 72 × 172, 77 × 172 und 92 × 172 cm, jeweils 95 mm dick, was bei der Karton- und Containerplanung hilft."
             },
             {
               "q": "Wie wird er montiert?",
@@ -5733,8 +5917,8 @@
           "cardDesc": "Japanischer Flügelzaun: geschwungene Oberschiene über offenen Rauten aus gespaltenem Bambus.",
           "eyebrow": "Japanischer Stil · Offenes Gitter",
           "pill": "Naturgelber Bambus · 90 mm dick",
-          "lead": "Ein japanischer Flügelzaun mit Bambuspfosten, weit geschwungener Oberschiene und offenem Rautengitter aus gespaltenem Bambus. Sechs Größen von 60 × 60 bis 200 × 90 cm.",
-          "desc": "Koetsu-gaki ist ein japanischer Bambuszaun-Stil, bekannt für seine geschwungene Oberkante und das offene Rautengitter. Unserer besteht aus naturgelbem Bambus mit einem Bambuspfosten an einem Ende, 90 mm dick, in sechs Größen vom niedrigen Akzent 60 × 60 cm bis zum Flügel 180 × 120 cm.",
+          "lead": "Ein japanischer Flügelzaun mit Bambuspfosten, weit geschwungener Oberschiene und offenem Rautengitter aus gespaltenem Bambus. Fünf Größen von 60 × 60 bis 180 × 118 cm.",
+          "desc": "Koetsu-gaki ist ein japanischer Bambuszaun-Stil, bekannt für seine geschwungene Oberkante und das offene Rautengitter. Unserer besteht aus naturgelbem Bambus mit einem Bambuspfosten an einem Ende, 90 mm dick, in fünf Größen vom niedrigen Akzent 60 × 60 cm bis zum Flügel 180 × 118 cm.",
           "facts": [
             {
               "k": "Stil",
@@ -5750,7 +5934,7 @@
             },
             {
               "k": "Größen",
-              "v": "24 × 24 in bis 79 × 36 in"
+              "v": "24 × 24 in bis 72 × 46 in"
             }
           ],
           "why": "Er ist das offenste, skulpturalste Stück im Sortiment: Er rahmt und teilt, ohne zu verbergen, sodass die Bepflanzung durch das Gitter sichtbar bleibt. Wählen Sie ihn für niedrige Akzente und Gartenelemente statt für Sichtschutz.",
@@ -5765,7 +5949,7 @@
             },
             {
               "k": "Größen",
-              "v": "6 Größen, B 60–200 cm × H 60–120 cm"
+              "v": "5 Größen, B 60–180 cm × H 60–118 cm"
             },
             {
               "k": "Dicke",
@@ -5780,17 +5964,21 @@
               "v": "Auf Anfrage"
             },
             {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shanghai, China"
             }
           ],
           "sizes": {
             "title": "Standardgrößen",
-            "lead": "Sechs Standardgrößen, angegeben als Breite × Höhe.",
+            "lead": "Fünf Standardgrößen, angegeben als Breite × Höhe.",
             "cols": [
               "Breite × Höhe (in)",
               "Breite × Höhe (cm)",
@@ -5803,8 +5991,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5818,13 +6006,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5838,7 +6021,7 @@
                 "p": "Koetsu-gaki ist ein traditioneller japanischer Bambuszaun-Stil, benannt nach dem Koetsu-ji-Tempel in Kyoto. Sein Markenzeichen ist eine lange Oberschiene, die sich von einem Pfosten über ein offenes Gitter aus gekreuztem Bambus herabschwingt. Es ist ein Zaun zum Anschauen und Hindurchsehen, kein Sichtschutz zum Dahinterverstecken."
               },
               {
-                "p": "Unser Koetsu-gaki Bambus-Flügelzaun besteht aus naturgelbem Bambus. Ein Bambuspfosten verankert ein Ende, die geschwungene Oberschiene schwingt von ihm weg, und gespaltener Bambus bildet darunter ein offenes Rautengitter. Das Element ist 90 mm dick und gibt es in sechs Größen, vom Akzent 60 × 60 cm (24 × 24 in) bis zum niedrigen Abschnitt 200 × 90 cm (79 × 36 in)."
+                "p": "Unser Koetsu-gaki Bambus-Flügelzaun besteht aus naturgelbem Bambus. Ein Bambuspfosten verankert ein Ende, die geschwungene Oberschiene schwingt von ihm weg, und gespaltener Bambus bildet darunter ein offenes Rautengitter. Das Element ist 90 mm dick und gibt es in fünf Größen, vom Akzent 60 × 60 cm (24 × 24 in) bis zum Flügel 180 × 118 cm (72 × 46 in)."
               },
               {
                 "h3": "Anwendungen"
@@ -5866,7 +6049,7 @@
             },
             {
               "q": "Welche Größen sind erhältlich?",
-              "a": "Sechs Größen (Breite × Höhe): 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) und 79 × 36 in (200 × 90 cm), alle 90 mm dick."
+              "a": "Fünf Größen (Breite × Höhe): 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) und 72 × 46 in (180 × 118 cm), alle 90 mm dick."
             },
             {
               "q": "Wie wird er verpackt?",
@@ -5931,12 +6114,20 @@
               "v": "Kunststoffschaum + Palette"
             },
             {
+              "k": "Auch als Rolle",
+              "v": "H 1,0 · 1,5 · 1,8 · 2,0 m × B 1,8 oder 3,0 m"
+            },
+            {
+              "k": "Lieferzeit",
+              "v": "Muster 5–10 Tage · 15–30 Tage pro 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "1 × 20GP oder 40HQ · Produkte mischbar · Eigenmarke willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Shenzhen, China"
             }
           ],
           "sizes": {

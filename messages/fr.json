@@ -467,11 +467,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque blanche bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, China"
+              "v": "Shanghai, Chine"
             }
           ],
           "about": {
@@ -541,7 +541,7 @@
                 "h3": "Vente en gros, marque de distributeur et expédition"
               },
               {
-                "p": "Nos clôtures en bambou sont expédiées depuis Xiamen, en Chine, par conteneurs complets à destination des importateurs et des chaînes de distribution. Les quantités minimales de commande sont négociables et nous acceptons volontiers les commandes en marque de distributeur : vos propres étiquettes, codes-barres, emballages et formats de rouleau. Indiquez-nous les produits, dimensions et quantités souhaités et nous vous enverrons un devis avec le détail du conditionnement."
+                "p": "Nos clôtures en bambou sont expédiées depuis Shanghai, en Chine, par conteneurs complets à destination des importateurs et des chaînes de distribution. La commande minimale est d'un conteneur 20GP ou 40HQ, dans lequel différents produits peuvent être panachés. Nous acceptons volontiers les commandes en marque de distributeur : vos propres étiquettes, codes-barres, emballages et formats de rouleau. Indiquez-nous les produits, dimensions et quantités souhaités et nous vous enverrons un devis avec le détail du conditionnement."
               },
               {
                 "h3": "Un matériau naturel et durable"
@@ -674,11 +674,11 @@
             },
             {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque blanche bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, China"
+              "v": "Shanghai, Chine"
             }
           ],
           "about": {
@@ -743,7 +743,7 @@
                 "h3": "Vente en gros et marque de distributeur"
               },
               {
-                "p": "Nous fournissons des panneaux bambou aux importateurs, jardineries et grossistes en aménagement paysager, avec chargement à Xiamen, en Chine. Les quantités minimales de commande sont négociables, et les panneaux peuvent être emballés et étiquetés sous votre propre marque. Envoyez-nous les styles, dimensions et quantités recherchés et nous reviendrons vers vous avec un devis et le détail du conditionnement."
+                "p": "Nous fournissons des panneaux bambou aux importateurs, jardineries et grossistes en aménagement paysager, avec chargement à Shanghai, en Chine. La commande minimale est d'un conteneur 20GP ou 40HQ, et les panneaux peuvent être panachés avec des rouleaux de clôture en bambou pour le compléter. Les panneaux peuvent être emballés et étiquetés sous votre propre marque. Envoyez-nous les styles, dimensions et quantités recherchés et nous reviendrons vers vous avec un devis et le détail du conditionnement."
               }
             ]
           },
@@ -2938,20 +2938,20 @@
           "lead": "Emballages standard export et vente au détail pour les rouleaux de clôture en bambou, les treillis et les bordures — ou communiquez-nous votre propre cahier des charges et nous emballons sur commande.",
           "options": [
             {
-              "t": "Sac plastique ou film rétractable",
-              "d": "Chaque rouleau emballé individuellement pour rester propre et net en rayon."
+              "t": "Sac tissé imprimé",
+              "d": "Chaque rouleau dans un sac tissé blanc, imprimé avec votre texte ou votre logo."
             },
             {
-              "t": "Bottes",
-              "d": "Rouleaux cerclés en bottes pour un chargement efficace du conteneur."
+              "t": "Sac à fenêtre avec page couleur",
+              "d": "Un sac de transport avec fenêtre et encart couleur, prêt pour la mise en rayon."
             },
             {
-              "t": "Étiquette, encart ou code-barres",
-              "d": "Votre propre étiquette imprimée, encart couleur ou code-barres — prêt pour la vente au détail."
+              "t": "Sans sac, extrémités filmées",
+              "d": "Rouleaux sans sac, les deux extrémités filmées avec impression, page couleur ou étiquette volante."
             },
             {
-              "t": "Cartons ou palettes",
-              "d": "Cartons export ou chargements palettisés sur demande."
+              "t": "Vos étiquettes et codes-barres",
+              "d": "Vos propres étiquettes, codes-barres ou étiquettes volantes. Meilleur prix unitaire à partir de 500 pièces par taille."
             }
           ]
         },
@@ -3001,7 +3001,7 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil de fer galvanisé (cannes géantes : fil, perche de bambou ou fil nylon)"
+              "v": "Fil galvanisé, Ø 1,6 mm, 3–4 rangs (cannes géantes : fil, perche de bambou ou fil nylon)"
             },
             {
               "k": "Finition",
@@ -3016,12 +3016,20 @@
               "v": "≈ 2 400 m² (14–20 mm) · ≈ 2 300 m² (20–30 mm) · ≈ 2 100 m² (30–35 mm)"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "Ø 25–28 mm : ≈ 10,5 kg (1,0 × 1,8 m) · ≈ 15,5 kg (1,5 × 1,8 m) · ≈ 23,5 kg (1,8 × 1,8 m) · ≈ 27 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -3153,7 +3161,7 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil galvanisé"
+              "v": "Fil galvanisé, Ø 1,6 mm · 3 rangs jusqu'à 1,0 m de haut, 4 au-delà"
             },
             {
               "k": "Tailles des rouleaux",
@@ -3164,12 +3172,20 @@
               "v": "≈ 2 400 m² (14–20 mm) · ≈ 2 300 m² (20–30 mm) · ≈ 2 100 m² (30–35 mm)"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "Ø 25–28 mm : ≈ 10,7 kg (1,0 × 1,8 m) · ≈ 15,4 kg (1,5 × 1,8 m) · ≈ 21,4 kg (1,8 × 1,8 m) · ≈ 25,3 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -3301,7 +3317,7 @@
             },
             {
               "k": "Qualités",
-              "v": "Brun caramel, Ø 20–30 mm · foncé économique, Ø 10–20 mm"
+              "v": "Brun caramel (carbonisation légère), Ø 20–30 mm · foncé économique (également carbonisé), Ø 10–20 mm · Ø 30–35, 40–60 et 50–70 mm sur demande"
             },
             {
               "k": "Finition",
@@ -3309,7 +3325,7 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil galvanisé"
+              "v": "Fil galvanisé, Ø 1,6 mm · 3 rangs jusqu'à 1,0 m de haut, 4 au-delà"
             },
             {
               "k": "Tailles des rouleaux",
@@ -3320,12 +3336,16 @@
               "v": "≈ 2 300 m² (brun caramel 20–30 mm) · ≈ 2 600 m² (foncé économique 10–20 mm)"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -3417,7 +3437,7 @@
             },
             {
               "q": "Pouvez-vous fabriquer des tailles sur mesure ou un emballage en marque distributeur ?",
-              "a": "Oui. Outre les sept tailles standard, nous fabriquons des hauteurs et largeurs sur mesure, et nous emballons avec vos propres étiquettes, encarts ou codes-barres. Le MOQ est négociable."
+              "a": "Oui. Outre les sept tailles standard, nous fabriquons des hauteurs et largeurs sur mesure, et nous emballons avec vos propres étiquettes, encarts ou codes-barres. Le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
@@ -3463,7 +3483,7 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil galvanisé"
+              "v": "Fil galvanisé, Ø 1,6 mm · 3 rangs jusqu'à 1,0 m de haut, 4 au-delà"
             },
             {
               "k": "Tailles des rouleaux",
@@ -3474,12 +3494,16 @@
               "v": "≈ 2 300 m²"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -3573,18 +3597,18 @@
             },
             {
               "q": "Puis-je mélanger l'acajou avec d'autres couleurs dans une même commande ?",
-              "a": "Oui. L'acajou utilise les mêmes tailles de rouleaux que nos rouleaux naturel, noir et carbonisé : un conteneur mixte est donc simple à préparer. L'emballage en marque distributeur est bienvenu et le MOQ est négociable."
+              "a": "Oui. L'acajou utilise les mêmes tailles de rouleaux que nos rouleaux naturel, noir et carbonisé : un conteneur mixte est donc simple à préparer. L'emballage en marque distributeur est bienvenu et le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Canisse bambou demi-rond naturel",
           "metaTitle": "Canisse bambou demi-rond naturel – grossiste",
-          "cardDesc": "Cannes géantes de 40–50 mm fendues en deux — plus plates, plus légères, plus par carton.",
+          "cardDesc": "Cannes géantes de 40–60 mm fendues en deux — plus plates, plus légères, plus par carton.",
           "eyebrow": "Cannes géantes · Demi-rond",
-          "pill": "Bambou géant fendu · Ø 40–50 mm",
-          "lead": "Des cannes de bambou naturel géantes de 40–50 mm fendues dans la longueur, face ronde à l'extérieur — l'aspect du bambou géant dans un rouleau plus plat et plus léger.",
-          "desc": "Fendre le bambou géant en deux conserve de face l'aspect imposant des cannes de 40–50 mm tout en divisant par deux l'épaisseur du rouleau. Le résultat se plaque mieux contre une clôture et se charge bien plus efficacement : environ 2 600–2 800 m² par 40HC.",
+          "pill": "Bambou géant fendu · Ø 40–60 mm",
+          "lead": "Des cannes de bambou naturel géantes de 40–60 mm fendues dans la longueur, face ronde à l'extérieur — l'aspect du bambou géant dans un rouleau plus plat et plus léger.",
+          "desc": "Fendre le bambou géant en deux conserve de face l'aspect imposant des cannes de 40–60 mm tout en divisant par deux l'épaisseur du rouleau. Le résultat se plaque mieux contre une clôture et se charge bien plus efficacement : environ 2 600–2 800 m² par 40HC.",
           "facts": [
             {
               "k": "Canne",
@@ -3592,7 +3616,7 @@
             },
             {
               "k": "Diamètre",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Format",
@@ -3611,7 +3635,7 @@
             },
             {
               "k": "Diamètre des cannes",
-              "v": "40–50 mm (demi-rond)"
+              "v": "40–60 mm (demi-rond)"
             },
             {
               "k": "Face",
@@ -3619,28 +3643,36 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil galvanisé"
+              "v": "Fil galvanisé, Ø 1,6 mm · 3 rangs jusqu'à 1,0 m de haut, 4 au-delà"
             },
             {
               "k": "Tailles des rouleaux",
-              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 m · sur mesure sur demande"
+              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · sur mesure sur demande"
             },
             {
               "k": "Par 40HC",
               "v": "≈ 2 600–2 800 m²"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "≈ 9,2 kg (1,0 × 1,8 m) · ≈ 14,2 kg (1,5 × 1,8 m) · ≈ 18,8 kg (1,8 × 1,8 m) · ≈ 23,7 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Trois hauteurs standard, toutes de 1,8 m de large.",
+            "lead": "Quatre hauteurs standard, toutes de 1,8 m de large.",
             "cols": [
               "Hauteur",
               "Largeur",
@@ -3661,6 +3693,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Autres hauteurs et largeurs sur demande."
@@ -3670,7 +3707,7 @@
             "title": "Du bambou géant, fendu pour un rouleau plus plat",
             "body": [
               {
-                "p": "Notre clôture en bambou demi-rond naturel part de cannes de bambou géant de 40–50 mm. Chaque canne est fendue en deux dans la longueur, et les moitiés sont alignées avec la face ronde vers l'extérieur. De face, la clôture donne l'impression d'un mur de grosses cannes rondes ; de dos, elle est plate et se plaque donc contre une clôture ou un mur existant. C'est du bambou jaune naturel, avec les variations de couleur et de grain qui vont avec."
+                "p": "Notre clôture en bambou demi-rond naturel part de cannes de bambou géant de 40–60 mm. Chaque canne est fendue en deux dans la longueur, et les moitiés sont alignées avec la face ronde vers l'extérieur. De face, la clôture donne l'impression d'un mur de grosses cannes rondes ; de dos, elle est plate et se plaque donc contre une clôture ou un mur existant. C'est du bambou jaune naturel, avec les variations de couleur et de grain qui vont avec."
               },
               {
                 "p": "Diviser les cannes en deux divise aussi l'épaisseur du rouleau par deux. Le brise-vue est ainsi plus léger à manipuler et bien plus compact à expédier — environ 2 600–2 800 m² par conteneur 40HC, contre environ 2 100–2 400 m² pour nos rouleaux de clôture en bambou ronds."
@@ -3692,7 +3729,7 @@
           "faq": [
             {
               "q": "Que signifie « demi-rond » ?",
-              "a": "Chaque canne de bambou géant de 40–50 mm est fendue en deux dans la longueur. Les moitiés sont liées côte à côte, face ronde vers l'extérieur : la face avant ressemble à des cannes entières tandis que le dos est plat."
+              "a": "Chaque canne de bambou géant de 40–60 mm est fendue en deux dans la longueur. Les moitiés sont liées côte à côte, face ronde vers l'extérieur : la face avant ressemble à des cannes entières tandis que le dos est plat."
             },
             {
               "q": "Pourquoi la quantité par conteneur est-elle plus élevée que pour les rouleaux ronds ?",
@@ -3700,7 +3737,7 @@
             },
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Les rouleaux standard font 1,8 m de large, en hauteurs de 1,0, 1,5 et 1,8 m. D'autres tailles peuvent être fabriquées sur demande."
+              "a": "Les rouleaux standard font 1,8 m de large, en hauteurs de 1,0, 1,5, 1,8 et 2,0 m. D'autres tailles peuvent être fabriquées sur demande."
             },
             {
               "q": "Comment la poser ?",
@@ -3713,9 +3750,9 @@
           "metaTitle": "Canisse bambou demi-rond noir – grossiste",
           "cardDesc": "Cannes géantes noires naturelles fendues en deux pour un écran sombre et affirmé.",
           "eyebrow": "Cannes géantes · Noir naturel",
-          "pill": "Bambou noir naturel fendu · Ø 40–50 mm",
+          "pill": "Bambou noir naturel fendu · Ø 40–60 mm",
           "lead": "Du bambou noir naturel géant fendu en deux, face ronde à l'extérieur — une clôture en bambou noir affirmée, plate, qui se charge à environ 2 600–2 800 m² par 40HC.",
-          "desc": "La clôture la plus sombre et la plus affirmée de la série bambou. Des cannes noires naturelles géantes de 40–50 mm sont fendues dans la longueur et liées face ronde à l'extérieur, alliant l'échelle des cannes géantes à la couleur sombre propre du bambou — sans peinture ni teinture.",
+          "desc": "La clôture la plus sombre et la plus affirmée de la série bambou. Des cannes noires naturelles géantes de 40–60 mm sont fendues dans la longueur et liées face ronde à l'extérieur, alliant l'échelle des cannes géantes à la couleur sombre propre du bambou — sans peinture ni teinture.",
           "facts": [
             {
               "k": "Canne",
@@ -3727,7 +3764,7 @@
             },
             {
               "k": "Diamètre",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Par 40HC",
@@ -3742,7 +3779,7 @@
             },
             {
               "k": "Diamètre des cannes",
-              "v": "40–50 mm (demi-rond)"
+              "v": "40–60 mm (demi-rond)"
             },
             {
               "k": "Couleur",
@@ -3750,28 +3787,36 @@
             },
             {
               "k": "Liaison",
-              "v": "Fil galvanisé"
+              "v": "Fil galvanisé, Ø 1,6 mm · 3 rangs jusqu'à 1,0 m de haut, 4 au-delà"
             },
             {
               "k": "Tailles des rouleaux",
-              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 m · sur mesure sur demande"
+              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · sur mesure sur demande"
             },
             {
               "k": "Par 40HC",
               "v": "≈ 2 600–2 800 m²"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "≈ 8,9 kg (1,0 × 1,8 m) · ≈ 13,8 kg (1,5 × 1,8 m) · ≈ 15,3 kg (1,8 × 1,8 m) · ≈ 18,1 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Trois hauteurs standard, toutes de 1,8 m de large — les mêmes que le demi-rond naturel.",
+            "lead": "Quatre hauteurs standard, toutes de 1,8 m de large — les mêmes que le demi-rond naturel.",
             "cols": [
               "Hauteur",
               "Largeur",
@@ -3792,6 +3837,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Autres hauteurs et largeurs sur demande ; les rouleaux demi-ronds naturel et noir peuvent partager un conteneur."
@@ -3801,7 +3851,7 @@
             "title": "De grosses cannes, une couleur sombre, un dos plat",
             "body": [
               {
-                "p": "Voici notre clôture demi-ronde réalisée en bambou noir naturel. Des cannes géantes de 40–50 mm sont fendues en deux dans la longueur, puis liées côte à côte, face ronde à l'extérieur. La face avant montre un fort rythme de grosses cannes sombres ; le dos plat permet à l'écran de se plaquer contre une clôture ou un mur. Diviser les cannes en deux rend aussi le rouleau plus mince, plus léger à manipuler et plus compact à expédier que des cannes entières de même taille."
+                "p": "Voici notre clôture demi-ronde réalisée en bambou noir naturel. Des cannes géantes de 40–60 mm sont fendues en deux dans la longueur, puis liées côte à côte, face ronde à l'extérieur. La face avant montre un fort rythme de grosses cannes sombres ; le dos plat permet à l'écran de se plaquer contre une clôture ou un mur. Diviser les cannes en deux rend aussi le rouleau plus mince, plus léger à manipuler et plus compact à expédier que des cannes entières de même taille."
               },
               {
                 "p": "La couleur est celle du bambou. Le bambou noir naturel fonce en poussant : il n'y a donc aucun revêtement susceptible de s'écailler, et chaque canne présente une légère variation, du noir profond au noir-brun. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
@@ -3832,7 +3882,7 @@
             },
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Les rouleaux standard font 1,8 m de large, en hauteurs de 1,0, 1,5 et 1,8 m ; la hauteur de 1,8 m est la plus proche d'un écran de 6 ft. D'autres tailles sont disponibles sur demande."
+              "a": "Les rouleaux standard font 1,8 m de large, en hauteurs de 1,0, 1,5, 1,8 et 2,0 m ; la hauteur de 1,8 m est la plus proche d'un écran de 6 ft. D'autres tailles sont disponibles sur demande."
             },
             {
               "q": "Combien tient-il dans un conteneur ?",
@@ -3840,7 +3890,7 @@
             },
             {
               "q": "Puis-je commander ensemble du demi-rond naturel et noir ?",
-              "a": "Oui. Les deux ont les mêmes tailles et le même rendement par conteneur : vous pouvez les mélanger dans un même chargement. L'emballage en marque distributeur est bienvenu et le MOQ est négociable."
+              "a": "Oui. Les deux ont les mêmes tailles et le même rendement par conteneur : vous pouvez les mélanger dans un même chargement. L'emballage en marque distributeur est bienvenu et le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
@@ -3897,12 +3947,16 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -3988,7 +4042,7 @@
             },
             {
               "q": "Pouvez-vous l'emballer pour la vente au détail ?",
-              "a": "Oui. Nous emballons selon votre cahier des charges, avec vos propres étiquettes, codes-barres et encarts. Le treillis se repliant, il s'emballe de façon compacte pour l'expédition et la présentation. Le MOQ est négociable."
+              "a": "Oui. Nous emballons selon votre cahier des charges, avec vos propres étiquettes, codes-barres et encarts. Le treillis se repliant, il s'emballe de façon compacte pour l'expédition et la présentation. Le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
@@ -4045,12 +4099,16 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4136,7 +4194,7 @@
             },
             {
               "q": "Puis-je commander ensemble du treillis naturel et noir ?",
-              "a": "Oui. Ils ont les mêmes tailles : une commande mixte ou une présentation bicolore en magasin est facile à préparer. L'emballage en marque distributeur est bienvenu et le MOQ est négociable."
+              "a": "Oui. Ils ont les mêmes tailles : une commande mixte ou une présentation bicolore en magasin est facile à préparer. L'emballage en marque distributeur est bienvenu et le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
@@ -4145,13 +4203,13 @@
           "metaTitle": "Bordure bambou naturel en rouleau – grossiste",
           "cardDesc": "Bordure de bambou en rouleau, 20–45 cm de haut, qui épouse toutes les formes.",
           "eyebrow": "Bordure de jardin · Jaune naturel",
-          "pill": "Bambou naturel · cannes 35/40 mm",
-          "lead": "Bordure de bambou en rouleau en cannes naturelles de 35/40 mm sur fil galvanisé caché — épouse toutes les courbes pour massifs, pelouses et allées. 20–45 cm de haut.",
+          "pill": "Bambou naturel · cannes 35–40 mm",
+          "lead": "Bordure de bambou en rouleau en cannes naturelles de 35–40 mm sur fil galvanisé caché — épouse toutes les courbes pour massifs, pelouses et allées. 20–45 cm de haut.",
           "desc": "Une bordure de bambou naturel qui délimite massifs, pelouses et allées. Les cannes sont coupées et fermées aux nœuds, percées et enfilées sur du fil galvanisé caché : le rouleau se plie en lignes droites ou en courbes. Cinq hauteurs et cinq largeurs couvrent la plupart des travaux de jardin.",
           "facts": [
             {
               "k": "Canne",
-              "v": "Bambou jaune naturel, 35/40 mm"
+              "v": "Bambou jaune naturel, 35–40 mm"
             },
             {
               "k": "Extrémités",
@@ -4174,7 +4232,7 @@
             },
             {
               "k": "Diamètre des cannes",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construction",
@@ -4193,12 +4251,20 @@
               "v": "Carbonisé, mêmes tailles"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "≈ 6,75 kg par rouleau (H 45 cm × L 2 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4237,7 +4303,7 @@
             "title": "Une bordure de bambou qui suit toutes les lignes",
             "body": [
               {
-                "p": "Notre bordure bambou naturel est réalisée avec des cannes jaunes naturelles de 35/40 mm. Chaque canne est coupée au niveau d'un nœud, de sorte que l'extrémité est naturellement fermée, puis percée et enfilée sur du fil galvanisé qui court caché à l'intérieur des cannes. Rien d'autre que du bambou n'apparaît en face avant."
+                "p": "Notre bordure bambou naturel est réalisée avec des cannes jaunes naturelles de 35–40 mm. Chaque canne est coupée au niveau d'un nœud, de sorte que l'extrémité est naturellement fermée, puis percée et enfilée sur du fil galvanisé qui court caché à l'intérieur des cannes. Rien d'autre que du bambou n'apparaît en face avant."
               },
               {
                 "p": "Les cannes étant enfilées et non fixées sur un rail, le rouleau se plie librement. Il suit un bord d'allée droit aussi facilement qu'un massif courbe ou le pourtour d'un arbre, et les largeurs de 100 à 200 cm permettent de poser de longs linéaires raccordés. Les hauteurs les plus basses forment une bordure de pelouse nette le long de laquelle la tondeuse peut passer ; les hauteurs de 40 et 45 cm retiennent la terre dans les carrés surélevés et les plates-bandes."
@@ -4286,13 +4352,13 @@
           "metaTitle": "Bordure bambou noir en rouleau – grossiste",
           "cardDesc": "Bordure de bambou noir naturel sur fil caché — une ligne sombre et nette.",
           "eyebrow": "Bordure de jardin · Noir naturel",
-          "pill": "Bambou noir naturel · 35/40 mm",
+          "pill": "Bambou noir naturel · 35–40 mm",
           "lead": "Bordure de bambou en cannes noires naturelles, fermées aux nœuds et enfilées sur fil galvanisé caché. Épouse la forme voulue ; 20–45 cm de haut.",
           "desc": "Une bordure sombre et nette pour massifs, pelouses et allées. Les cannes noires naturelles sont coupées aux nœuds, percées et enfilées sur du fil galvanisé caché, de sorte que le rouleau se plie à toutes les lignes. Une version carbonisée est aussi fabriquée dans les mêmes tailles.",
           "facts": [
             {
               "k": "Canne",
-              "v": "Bambou noir naturel, 35/40 mm"
+              "v": "Bambou noir naturel, 35–40 mm"
             },
             {
               "k": "Couleur",
@@ -4315,7 +4381,7 @@
             },
             {
               "k": "Diamètre des cannes",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Couleur",
@@ -4334,12 +4400,20 @@
               "v": "Carbonisé, mêmes tailles"
             },
             {
+              "k": "Poids du rouleau",
+              "v": "≈ 7,25 kg par rouleau (H 45 cm × L 2 m)"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4378,7 +4452,7 @@
             "title": "Une bordure de bambou sombre et nette",
             "body": [
               {
-                "p": "Cette bordure de bambou utilise des cannes noires naturelles de 35/40 mm. Chacune est coupée au niveau d'un nœud pour que l'extrémité soit fermée, puis percée et enfilée sur du fil galvanisé qui court caché à l'intérieur des cannes. La couleur sombre est celle du bambou : il n'y a donc pas de peinture à érafler lorsque vous posez la bordure dans la terre ou le gravier."
+                "p": "Cette bordure de bambou utilise des cannes noires naturelles de 35–40 mm. Chacune est coupée au niveau d'un nœud pour que l'extrémité soit fermée, puis percée et enfilée sur du fil galvanisé qui court caché à l'intérieur des cannes. La couleur sombre est celle du bambou : il n'y a donc pas de peinture à érafler lorsque vous posez la bordure dans la terre ou le gravier."
               },
               {
                 "p": "La construction enfilée permet au rouleau de se plier librement : il suit les massifs courbes, les ronds d'arbres et les allées sinueuses aussi facilement que les bords droits. Les largeurs de 100 à 200 cm peuvent être raccordées bout à bout pour de longs linéaires, et les cinq hauteurs couvrent tout, de la bordure de pelouse basse à la bordure de carré surélevé."
@@ -4387,7 +4461,7 @@
                 "h3": "Noir naturel ou carbonisé"
               },
               {
-                "p": "À côté du noir naturel, nous fabriquons une bordure carbonisée dans les mêmes tailles. Les cannes carbonisées sont traitées à la chaleur, ce qui donne un ton brun chaud qui traverse la canne — une alternative plus douce au noir. Les deux sont réalisées avec les mêmes cannes de 35/40 mm, des extrémités fermées et du fil galvanisé caché."
+                "p": "À côté du noir naturel, nous fabriquons une bordure carbonisée dans les mêmes tailles. Les cannes carbonisées sont traitées à la chaleur, ce qui donne un ton brun chaud qui traverse la canne — une alternative plus douce au noir. Les deux sont réalisées avec les mêmes cannes de 35–40 mm, des extrémités fermées et du fil galvanisé caché."
               },
               {
                 "h3": "Applications"
@@ -4427,13 +4501,13 @@
           "metaTitle": "Bordure bambou avec pieds à planter – grossiste",
           "cardDesc": "Bordure de bambou à sommet en escalier sur piquets — à planter dans la terre, sans fixation.",
           "eyebrow": "Bordure de jardin · Autoportante",
-          "pill": "Bambou naturel · 35/40 mm",
+          "pill": "Bambou naturel · 35–40 mm",
           "lead": "Bordure de bambou naturel à ligne supérieure en escalier, posée sur des piquets de bambou à planter directement dans la terre — ni tranchée ni fixation nécessaires.",
           "desc": "Chaque section repose sur des pieds en bambou : plantez les piquets dans le sol et la bordure tient d'elle-même. La ligne supérieure en escalier donne une bordure décorative et rythmée, en cinq paliers de hauteur de 15/20 cm à 55/60 cm.",
           "facts": [
             {
               "k": "Canne",
-              "v": "Bambou jaune naturel, 35/40 mm"
+              "v": "Bambou jaune naturel, 35–40 mm"
             },
             {
               "k": "Ligne supérieure",
@@ -4456,7 +4530,7 @@
             },
             {
               "k": "Diamètre des cannes",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Construction",
@@ -4468,19 +4542,23 @@
             },
             {
               "k": "Fixation",
-              "v": "Piquets de bambou (pieds) — aucune fixation nécessaire"
+              "v": "Piquets de bambou (pieds), enfoncés de 10–15 cm dans le sol — aucune fixation nécessaire"
             },
             {
               "k": "Tailles",
               "v": "L 100–200 cm × H 15/20–55/60 cm"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4519,7 +4597,7 @@
             "title": "Une bordure qui tient sur ses propres pieds",
             "body": [
               {
-                "p": "Cette bordure de bambou est réalisée avec des cannes jaunes naturelles de 35/40 mm, fermées aux nœuds et enfilées sur du fil galvanisé caché comme notre bordure en rouleau. La différence se trouve en dessous : certaines cannes se prolongent sous la bordure en piquets de bambou, ou pieds. Plantez-les dans la terre et la section tient solidement d'elle-même."
+                "p": "Cette bordure de bambou est réalisée avec des cannes jaunes naturelles de 35–40 mm, fermées aux nœuds et enfilées sur du fil galvanisé caché comme notre bordure en rouleau. La différence se trouve en dessous : certaines cannes se prolongent sous la bordure en piquets de bambou, ou pieds. Plantez-les dans la terre et la section tient solidement d'elle-même."
               },
               {
                 "p": "La ligne supérieure est en escalier, alternant deux hauteurs, ce qui donne à la bordure un rythme vivant plutôt qu'une ligne plate. Les hauteurs vont de 15/20 cm, une bordure de pelouse basse, jusqu'à 55/60 cm, qui fait office de petite clôture décorative autour de massifs ou d'un potager. Comme tout notre bambou, elle est renouvelable et fabriquée sans pesticides, sans formaldéhyde ni colles toxiques."
@@ -4539,14 +4617,14 @@
                 "h3": "Comparaison"
               },
               {
-                "p": "Nos bordures en rouleau naturel et noir naturel ont un sommet droit et se posent dans une tranchée peu profonde, ce qui donne une ligne continue au ras du sol. La bordure sur pieds sacrifie cela au profit de la rapidité et d'un profil décoratif en escalier. Les deux sont réalisées avec les mêmes cannes naturelles de 35/40 mm, extrémités fermées et fil galvanisé caché, et s'harmonisent donc dans un même jardin."
+                "p": "Nos bordures en rouleau naturel et noir naturel ont un sommet droit et se posent dans une tranchée peu profonde, ce qui donne une ligne continue au ras du sol. La bordure sur pieds sacrifie cela au profit de la rapidité et d'un profil décoratif en escalier. Les deux sont réalisées avec les mêmes cannes naturelles de 35–40 mm, extrémités fermées et fil galvanisé caché, et s'harmonisent donc dans un même jardin."
               }
             ]
           },
           "faq": [
             {
               "q": "Comment fonctionnent les pieds ?",
-              "a": "Des piquets de bambou prolongent chaque section vers le bas. Plantez-les dans la terre — sur sol dur, un maillet en caoutchouc aide — et la bordure tient en place sans vis, liens ni tranchée."
+              "a": "Des piquets de bambou dépassent de 10–15 cm sous chaque section (plus longs sur demande). Plantez-les dans la terre — sur sol dur, un maillet en caoutchouc aide — et la bordure tient en place sans vis, liens ni tranchée."
             },
             {
               "q": "Que signifient les hauteurs comme « 25/30 cm » ?",
@@ -4612,15 +4690,19 @@
             },
             {
               "k": "Par 40HC",
-              "v": "Sur demande"
+              "v": "≈ 3 300 m²"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4702,7 +4784,7 @@
             },
             {
               "q": "Puis-je la commander avec ma propre marque ?",
-              "a": "Oui. Nous emballons selon votre cahier des charges avec vos propres étiquettes, codes-barres ou encarts, et nous confirmons les quantités par conteneur pour votre mix de tailles. Le MOQ est négociable."
+              "a": "Oui. Nous emballons selon votre cahier des charges avec vos propres étiquettes, codes-barres ou encarts, et nous confirmons les quantités par conteneur pour votre mix de tailles. Le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         }
@@ -4802,12 +4884,16 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -4862,7 +4948,7 @@
                 "h3": "Comparaison"
               },
               {
-                "p": "Le panneau fixe noir naturel a le même format en cannes sombres. Nos panneaux à cadre bois, comme les panneaux japonais Kumo ou Misugaki, utilisent des cannes plus fines de 13–18 mm dans un cadre décoratif. Une canisse bambou naturel en rouleau est plus légère et souple, conçue pour se dérouler sur une structure déjà en place."
+                "p": "Le panneau fixe noir naturel a le même format en cannes sombres. Nos panneaux à cadre bois, comme les panneaux japonais Kumo ou Misugaki, utilisent des cannes plus fines de 20–30 mm dans un cadre décoratif. Une canisse bambou naturel en rouleau est plus légère et souple, conçue pour se dérouler sur une structure déjà en place."
               }
             ]
           },
@@ -4938,12 +5024,16 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
@@ -5017,18 +5107,18 @@
             },
             {
               "q": "Puis-je mélanger panneaux naturels et noirs dans une même expédition ?",
-              "a": "Oui. Les deux ont les mêmes tailles : une commande mixte est donc facile à préparer. L'emballage en marque distributeur est bienvenu et le MOQ est négociable."
+              "a": "Oui. Les deux ont les mêmes tailles : une commande mixte est donc facile à préparer. L'emballage en marque distributeur est bienvenu et le MOQ correspond à un conteneur 20GP ou 40HQ (produits mixables)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Panneau de clôture japonais en bambou Kumo",
           "metaTitle": "Palissade japonaise en bambou Kumo – grossiste",
-          "cardDesc": "Panneau japonais à cadre : cannes verticales de 13–18 mm et lisses horizontales.",
+          "cardDesc": "Panneau japonais à cadre : cannes verticales de 20–30 mm et lisses horizontales.",
           "eyebrow": "Style japonais · Panneau à cadre",
-          "pill": "Cadre bambou · cannes Ø 13–18 mm",
-          "lead": "Une palissade japonaise en bambou avec cadre rond en bambou, cannes verticales de 13–18 mm et lisses horizontales. Cinq tailles de 45 × 120 à 88 × 190 cm.",
-          "desc": "Le panneau Kumo apporte un look épuré de jardin japonais dans un cadre prêt à poser. De fines cannes verticales remplissent un cadre rond en bambou, traversé de lisses horizontales ; une version à cadre bois est disponible en cinq tailles standard.",
+          "pill": "Cadre bambou · cannes Ø 20–30 mm",
+          "lead": "Une palissade japonaise en bambou avec cadre rond en bambou, cannes verticales de 20–30 mm et lisses horizontales. Six tailles de 90 × 90 à 180 × 180 cm.",
+          "desc": "Le panneau Kumo apporte un look épuré de jardin japonais dans un cadre prêt à poser. De fines cannes verticales remplissent un cadre rond en bambou, traversé de lisses horizontales ; une version à cadre bois est également disponible. Les deux existent en six tailles standard.",
           "facts": [
             {
               "k": "Style",
@@ -5036,7 +5126,7 @@
             },
             {
               "k": "Cannes",
-              "v": "Verticales, 13–18 mm"
+              "v": "Verticales, 20–30 mm"
             },
             {
               "k": "Cadre",
@@ -5044,7 +5134,7 @@
             },
             {
               "k": "Tailles",
-              "v": "45 × 120 à 88 × 190 cm"
+              "v": "90 × 90 à 180 × 180 cm"
             }
           ],
           "why": "C'est le plus simple de nos panneaux japonais : des cannes verticales et des lisses horizontales dans un cadre soigné, sans sommet décoratif ni nœuds ornementaux. À choisir pour une palissade japonaise en bambou calme et ordonnée, qui convient aussi bien aux jardins traditionnels qu'aux jardins modernes.",
@@ -5055,11 +5145,11 @@
             },
             {
               "k": "Cadre",
-              "v": "Cadre rond en bambou · version à cadre bois"
+              "v": "Cadre rond en bambou Moso (Ø 70–80 mm) · ou cadre en épicéa importé"
             },
             {
               "k": "Cannes",
-              "v": "Verticales, Ø 13–18 mm"
+              "v": "Verticales, Ø 20–30 mm"
             },
             {
               "k": "Lisses",
@@ -5067,48 +5157,56 @@
             },
             {
               "k": "Tailles",
-              "v": "L 45–165 cm × H 120–190 cm (5 tailles)"
+              "v": "L 90–180 cm × H 90–180 cm (6 tailles)"
             },
             {
               "k": "Par 40HC",
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Cinq tailles standard pour le panneau à cadre bois, indiquées en largeur × hauteur.",
+            "lead": "Six tailles standard, indiquées en largeur × hauteur.",
             "cols": [
               "Largeur",
               "Hauteur"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tailles sur mesure sur demande."
@@ -5118,10 +5216,10 @@
             "title": "Un panneau japonais calme et ordonné",
             "body": [
               {
-                "p": "Notre panneau de clôture japonais en bambou Kumo est construit autour d'un cadre rond en bambou. À l'intérieur, de fines cannes verticales de 13–18 mm sont serrées les unes contre les autres, traversées de lisses horizontales qui les maintiennent alignées. Il en résulte un motif régulier et discret de verticales — le genre de clôture qui met en valeur les plantations plutôt que de leur faire concurrence. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
+                "p": "Notre panneau de clôture japonais en bambou Kumo est construit autour d'un cadre rond en bambou. À l'intérieur, de fines cannes verticales de 20–30 mm sont serrées les unes contre les autres, traversées de lisses horizontales qui les maintiennent alignées. Il en résulte un motif régulier et discret de verticales — le genre de clôture qui met en valeur les plantations plutôt que de leur faire concurrence. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
               },
               {
-                "p": "Une version à cadre bois est fabriquée en cinq tailles standard, d'un étroit panneau d'accent de 45 × 120 cm à un grand écran de 88 × 190 cm. La taille de 165 × 120 cm fait une limite basse et large le long d'une terrasse ou d'une allée."
+                "p": "Six tailles standard vont d'un panneau d'accent carré de 90 × 90 cm à un écran complet de 180 × 180 cm. La taille de 180 × 120 cm fait une limite basse et large le long d'une terrasse ou d'une allée."
               },
               {
                 "h3": "Applications"
@@ -5145,7 +5243,7 @@
           "faq": [
             {
               "q": "En quelles tailles le panneau Kumo est-il fabriqué ?",
-              "a": "Le panneau à cadre bois existe en cinq tailles (largeur × hauteur) : 45 × 120, 88 × 120, 165 × 120, 88 × 150 et 88 × 190 cm. La taille de 165 × 120 cm convient aux limites basses ; 88 × 190 cm offre une occultation sur toute la hauteur. Des tailles sur mesure sont fabriquées sur demande."
+              "a": "Six tailles (largeur × hauteur) : 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 et 180 × 180 cm. La taille de 180 × 120 cm convient aux limites basses ; 180 × 180 cm offre une occultation sur toute la hauteur. Des tailles sur mesure sont fabriquées sur demande."
             },
             {
               "q": "Quelle est la différence entre les panneaux Kumo et Misugaki ?",
@@ -5157,7 +5255,7 @@
             },
             {
               "q": "Pouvez-vous le fournir sous notre propre marque ?",
-              "a": "Oui. L'emballage en marque distributeur avec vos étiquettes, codes-barres ou encarts est bienvenu, et le MOQ est négociable. Le Kumo peut être expédié avec nos autres panneaux à cadre, qui ont les mêmes tailles."
+              "a": "Oui. L'emballage en marque distributeur avec vos étiquettes, codes-barres ou encarts est bienvenu. La commande minimale est d'un conteneur 20GP ou 40HQ, et les panneaux Kumo peuvent être panachés avec nos autres panneaux et nos rouleaux de clôture en bambou pour le compléter."
             }
           ]
         },
@@ -5166,8 +5264,8 @@
           "metaTitle": "Panneau bambou à sommet ajouré – grossiste",
           "cardDesc": "Cadre bois foncé, sommet à claire-voie, face en bambou naturel ou carbonisé.",
           "eyebrow": "Panneau à cadre · Sommet ajouré",
-          "pill": "Cadre bois · bambou Ø 13–18 mm",
-          "lead": "Un panneau de clôture en bambou à cadre bois foncé, avec un sommet décoratif à claire-voie au-dessus d'une face en bambou de 13–18 mm à lisses nouées. Naturel ou carbonisé.",
+          "pill": "Cadre bois · bambou Ø 20–30 mm",
+          "lead": "Un panneau de clôture en bambou à cadre bois foncé, avec un sommet décoratif à claire-voie au-dessus d'une face en bambou de 20–30 mm à lisses nouées. Naturel ou carbonisé.",
           "desc": "Le panneau à sommet ajouré associe l'intimité en bas à une bande légère et ouverte en haut. Un cadre bois foncé entoure une face en bambou naturel traversée de lisses nouées, surmontée d'un treillis décoratif. Une version carbonisée donne un ton plus chaud et plus foncé.",
           "facts": [
             {
@@ -5176,7 +5274,7 @@
             },
             {
               "k": "Face",
-              "v": "Bambou 13–18 mm, lisses nouées"
+              "v": "Bambou 20–30 mm, lisses nouées"
             },
             {
               "k": "Sommet",
@@ -5195,7 +5293,7 @@
             },
             {
               "k": "Face en bambou",
-              "v": "Ø 13–18 mm, lisses nouées"
+              "v": "Ø 20–30 mm, lisses nouées"
             },
             {
               "k": "Sommet",
@@ -5207,35 +5305,47 @@
             },
             {
               "k": "Tailles",
-              "v": "L 45–165 cm × H 120–190 cm (5 tailles)"
+              "v": "L 90–180 cm × H 90–180 cm (10 tailles)"
             },
             {
               "k": "Par 40HC",
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Cinq tailles standard, indiquées en largeur × hauteur, en naturel ou carbonisé.",
+            "lead": "Dix tailles standard, indiquées en largeur × hauteur, en naturel ou carbonisé.",
             "cols": [
               "Largeur",
               "Hauteur"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5243,12 +5353,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tailles sur mesure sur demande."
@@ -5258,10 +5380,10 @@
             "title": "L'intimité en bas, la lumière en haut",
             "body": [
               {
-                "p": "Notre panneau de clôture en bambou à sommet ajouré est construit dans un cadre bois foncé. La face principale est en bambou naturel de 13–18 mm, traversée de lisses attachées par des nœuds décoratifs. Au-dessus, un treillis ouvert laisse passer la lumière et les échappées de vue : le panneau occulte à hauteur d'yeux sans fermer le ciel. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
+                "p": "Notre panneau de clôture en bambou à sommet ajouré est construit dans un cadre bois foncé. La face principale est en bambou naturel de 20–30 mm, traversée de lisses attachées par des nœuds décoratifs. Au-dessus, un treillis ouvert laisse passer la lumière et les échappées de vue : le panneau occulte à hauteur d'yeux sans fermer le ciel. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
               },
               {
-                "p": "Le contraste entre le cadre foncé et le bambou clair donne au panneau un contour net et abouti. Il convient aux jardins où la clôture fait partie du décor plutôt que d'être un simple arrière-plan. Cinq tailles standard vont d'un étroit panneau de 45 × 120 cm à un grand écran de 88 × 190 cm, avec une option large de 165 × 120 cm pour les limites basses."
+                "p": "Le contraste entre le cadre foncé et le bambou clair donne au panneau un contour net et abouti. Il convient aux jardins où la clôture fait partie du décor plutôt que d'être un simple arrière-plan. Dix tailles standard vont d'un panneau de 90 × 90 cm à un écran complet de 180 × 180 cm, avec des options larges de 165 × 120 et 180 × 120 cm pour les limites basses."
               },
               {
                 "h3": "Naturel ou carbonisé"
@@ -5285,7 +5407,7 @@
           "faq": [
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Cinq tailles (largeur × hauteur) : 45 × 120, 88 × 120, 165 × 120, 88 × 150 et 88 × 190 cm, en naturel ou carbonisé. Des tailles sur mesure sont fabriquées sur demande."
+              "a": "Dix tailles (largeur × hauteur) : 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 et 180 × 180 cm, en naturel ou carbonisé. Des tailles sur mesure sont fabriquées sur demande."
             },
             {
               "q": "Quelle est la différence entre naturel et carbonisé ?",
@@ -5306,9 +5428,9 @@
           "metaTitle": "Palissade japonaise bambou Misugaki – grossiste",
           "cardDesc": "Cannes horizontales, lattes verticales, nœuds de corde noirs, sur de courts pieds.",
           "eyebrow": "Style japonais · Traditionnel",
-          "pill": "Cadre bois · cannes Ø 13–18 mm",
+          "pill": "Cadre bois · cannes Ø 20–30 mm",
           "lead": "Une clôture japonaise traditionnelle en bambou Misugaki : de fines cannes horizontales tenues par des lattes verticales liées par des nœuds de corde noirs, dans un cadre bois foncé sur de courts pieds.",
-          "desc": "Le Misugaki est l'un des styles classiques de clôture japonaise en bambou. Nous le fabriquons dans un cadre bois foncé avec des cannes horizontales de 13–18 mm, des lattes verticales et des nœuds de corde noirs, et nous posons le panneau sur de courts pieds, en cinq tailles standard.",
+          "desc": "Le Misugaki est l'un des styles classiques de clôture japonaise en bambou. Nous le fabriquons dans un cadre bois foncé avec des cannes horizontales de 20–30 mm, des lattes verticales et des nœuds de corde noirs, et nous posons le panneau sur de courts pieds, en cinq tailles standard.",
           "facts": [
             {
               "k": "Style",
@@ -5316,7 +5438,7 @@
             },
             {
               "k": "Cannes",
-              "v": "Horizontales, 13–18 mm"
+              "v": "Horizontales, 20–30 mm"
             },
             {
               "k": "Détail",
@@ -5335,7 +5457,7 @@
             },
             {
               "k": "Cannes",
-              "v": "Horizontales, Ø 13–18 mm"
+              "v": "Horizontales, Ø 20–30 mm"
             },
             {
               "k": "Lattes",
@@ -5347,48 +5469,64 @@
             },
             {
               "k": "Tailles",
-              "v": "L 45–165 cm × H 120–190 cm (5 tailles)"
+              "v": "L 90–180 cm × H 60–150 cm pieds compris (5 tailles)"
             },
             {
               "k": "Par 40HC",
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Cinq tailles standard, indiquées en largeur × hauteur.",
+            "lead": "Cinq tailles standard, indiquées en largeur × hauteur, pieds compris.",
             "cols": [
               "Largeur",
-              "Hauteur"
+              "Hauteur pieds compris",
+              "Hauteur hors pieds",
+              "Pieds"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Tailles sur mesure sur demande."
@@ -5398,10 +5536,10 @@
             "title": "Une clôture japonaise classique, prête à poser",
             "body": [
               {
-                "p": "Le Misugaki est un style traditionnel de clôture japonaise en bambou, composé de fines cannes posées à l'horizontale et tenues par des lattes verticales. Notre panneau de clôture en bambou Misugaki suit ce modèle : cannes horizontales de 13–18 mm, lattes verticales fixées par des nœuds de corde noirs, et cadre bois foncé qui met en valeur le bambou clair."
+                "p": "Le Misugaki est un style traditionnel de clôture japonaise en bambou, composé de fines cannes posées à l'horizontale et tenues par des lattes verticales. Notre panneau de clôture en bambou Misugaki suit ce modèle : cannes horizontales de 20–30 mm, lattes verticales fixées par des nœuds de corde noirs, et cadre bois foncé qui met en valeur le bambou clair."
               },
               {
-                "p": "Le panneau repose sur de courts pieds, qui soulèvent légèrement le bambou du sol. Cinq tailles standard vont d'un panneau d'accent de 45 × 120 cm à un écran de 88 × 190 cm, avec une option large de 165 × 120 cm pour les linéaires bas. Les lignes horizontales donnent à un espace plus de largeur et de calme, ce qui explique que ce style soit si souvent utilisé pour encadrer les jardins japonais, les entrées et les allées de jardins de thé."
+                "p": "Le panneau repose sur de courts pieds de 15–20 cm, qui soulèvent le bambou du sol. Cinq tailles standard vont d'un panneau de bordure bas de 90 × 60 cm à un écran de 120 × 150 cm, avec une option large de 180 × 120 cm pour les linéaires plus longs. Les lignes horizontales donnent à un espace plus de largeur et de calme, ce qui explique que ce style soit si souvent utilisé pour encadrer les jardins japonais, les entrées et les allées de jardins de thé."
               },
               {
                 "h3": "Applications"
@@ -5429,7 +5567,7 @@
             },
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Cinq tailles (largeur × hauteur) : 45 × 120, 88 × 120, 165 × 120, 88 × 150 et 88 × 190 cm. Tailles sur mesure sur demande."
+              "a": "Cinq tailles (largeur × hauteur, pieds compris) : 90 × 60, 90 × 90, 120 × 120, 180 × 120 et 120 × 150 cm. Les pieds mesurent 15–20 cm. Tailles sur mesure sur demande."
             },
             {
               "q": "Comment le poser ?",
@@ -5448,7 +5586,7 @@
           "eyebrow": "Panneau à cadre · Texture rustique",
           "pill": "Branches de bambou · cadre bois",
           "lead": "Un panneau à cadre bois rempli de branches de bambou denses et traversé de lisses de bambou nouées de noir — une texture rustique dans un cadre soigné. Naturel ou noir naturel.",
-          "desc": "Le panneau en branchages met la texture douce de brande des branches de bambou dans un cadre bois rigide. Des lisses horizontales en bambou à nœuds noirs maintiennent les branches, en branches naturelles ou noires naturelles et en cinq tailles standard.",
+          "desc": "Le panneau en branchages met la texture douce de brande des branches de bambou dans un cadre bois rigide. Des lisses horizontales en bambou à nœuds noirs maintiennent les branches, en branches naturelles ou noires naturelles et en 13 tailles standard.",
           "facts": [
             {
               "k": "Remplissage",
@@ -5487,35 +5625,43 @@
             },
             {
               "k": "Tailles",
-              "v": "L 45–165 cm × H 120–190 cm (5 tailles)"
+              "v": "L 45–180 cm × H 90–180 cm (13 tailles)"
             },
             {
               "k": "Par 40HC",
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Cinq tailles standard, indiquées en largeur × hauteur, dans les deux versions.",
+            "lead": "Treize tailles standard, indiquées en largeur × hauteur, dans les deux versions.",
             "cols": [
               "Largeur",
               "Hauteur"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5523,12 +5669,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Tailles sur mesure sur demande."
@@ -5541,7 +5715,7 @@
                 "p": "Notre panneau de clôture en branches de bambou est un cadre bois garni de branches de bambou denses. Des lisses horizontales en bambou traversent la face et sont attachées par des nœuds noirs, qui maintiennent les branches et ajoutent un détail artisanal. Le remplissage occulte bien les vues, tandis que les fines branches gardent une texture douce et naturelle. Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
               },
               {
-                "p": "Deux versions sont fabriquées : des branches naturelles d'un ton paille chaleureux, et des branches noires naturelles pour un panneau plus sombre et plus dramatique. Dans les deux cas, la couleur est celle du bambou. Les deux versions partagent le même cadre bois, les mêmes lisses et les mêmes cinq tailles standard, et peuvent donc être combinées dans une même commande."
+                "p": "Deux versions sont fabriquées : des branches naturelles d'un ton paille chaleureux, et des branches noires naturelles pour un panneau plus sombre et plus dramatique. Dans les deux cas, la couleur est celle du bambou. Les deux versions partagent le même cadre en sapin de Chine à finition carbonisée, les mêmes lisses et les mêmes 13 tailles standard, et peuvent donc être combinées dans une même commande."
               },
               {
                 "h3": "Applications"
@@ -5565,7 +5739,7 @@
           "faq": [
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Cinq tailles (largeur × hauteur) : 45 × 120, 88 × 120, 165 × 120, 88 × 150 et 88 × 190 cm, en branches naturelles ou noires naturelles. La taille de 165 × 120 cm convient aux limites basses. Tailles sur mesure sur demande."
+              "a": "Treize tailles (largeur × hauteur) : 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 et 180 × 180 cm, en branches naturelles ou noires naturelles. La taille de 165 × 120 cm convient aux limites basses. Tailles sur mesure sur demande."
             },
             {
               "q": "La version noire est-elle peinte ?",
@@ -5587,7 +5761,7 @@
           "cardDesc": "Étroite clôture manche japonaise avec haut poteau et sommet en treillis courbe.",
           "eyebrow": "Style japonais · Écran d'accent",
           "pill": "Bambou jaune naturel · 90 mm d'épaisseur",
-          "lead": "Une clôture manche japonaise : un panneau de bambou étroit avec un haut poteau, un sommet en treillis courbe et des cannes verticales en dessous. Quatre tailles de 45 × 120 à 90 × 170 cm.",
+          "lead": "Une clôture manche japonaise : un panneau de bambou étroit avec un haut poteau, un sommet en treillis courbe et des cannes verticales en dessous. Cinq tailles de 45 × 120 à 90 × 170 cm.",
           "desc": "Sode-gaki signifie « clôture manche » — un petit écran décoratif qui prolonge un mur, un portail ou l'angle d'un bâtiment. La nôtre est en bambou jaune naturel, avec un haut poteau de bambou, un sommet en treillis courbe et des cannes verticales, de 90 mm d'épaisseur.",
           "facts": [
             {
@@ -5619,7 +5793,7 @@
             },
             {
               "k": "Tailles",
-              "v": "4 tailles, L 45–90 cm × H 120–170 cm"
+              "v": "5 tailles, L 45–90 cm × H 120–170 cm"
             },
             {
               "k": "Épaisseur",
@@ -5634,17 +5808,21 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Quatre tailles standard, indiquées en largeur × hauteur, avec les dimensions emballées.",
+            "lead": "Cinq tailles standard, indiquées en largeur × hauteur, avec les dimensions emballées.",
             "cols": [
               "Largeur × hauteur (in)",
               "Largeur × hauteur (cm)",
@@ -5671,6 +5849,12 @@
                 "72 × 172 cm · ép. 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · ép. 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5687,7 +5871,7 @@
                 "p": "Dans les jardins japonais, un sode-gaki ou clôture manche est un petit écran qui se projette depuis un bâtiment, un mur ou un portail, comme une manche de kimono. Il ne ferme pas un espace ; il encadre une vue, cache un élément fonctionnel ou offre un fond à un groupe de plantes."
               },
               {
-                "p": "Notre clôture manche Sode-gaki en bambou est fabriquée en bambou jaune naturel. Un haut poteau de bambou forme un côté, un sommet en treillis courbe s'en éloigne en balayant, et des cannes verticales remplissent le panneau en dessous. Le panneau fait 90 mm d'épaisseur et existe en quatre tailles, d'un compact 45 × 120 cm (18 × 48 in) à 90 × 170 cm (36 × 68 in). Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
+                "p": "Notre clôture manche Sode-gaki en bambou est fabriquée en bambou jaune naturel. Un haut poteau de bambou forme un côté, un sommet en treillis courbe s'en éloigne en balayant, et des cannes verticales remplissent le panneau en dessous. Le panneau fait 90 mm d'épaisseur et existe en cinq tailles, d'un compact 45 × 120 cm (18 × 48 in) à 90 × 170 cm (36 × 68 in). Comme tout notre bambou, il est renouvelable et fabriqué sans pesticides, sans formaldéhyde ni colles toxiques."
               },
               {
                 "h3": "Applications"
@@ -5715,11 +5899,11 @@
             },
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Quatre tailles (largeur × hauteur) : 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) et 36 × 68 in (90 × 170 cm), toutes de 90 mm d'épaisseur."
+              "a": "Cinq tailles (largeur × hauteur) : 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) et 36 × 68 in (90 × 170 cm), toutes de 90 mm d'épaisseur."
             },
             {
               "q": "Quelles sont les dimensions emballé ?",
-              "a": "47 × 122, 62 × 172, 72 × 172 et 92 × 172 cm respectivement, chacune de 95 mm d'épaisseur, ce qui facilite la planification des cartons et du conteneur."
+              "a": "47 × 122, 62 × 172, 72 × 172, 77 × 172 et 92 × 172 cm respectivement, chacune de 95 mm d'épaisseur, ce qui facilite la planification des cartons et du conteneur."
             },
             {
               "q": "Comment la poser ?",
@@ -5733,8 +5917,8 @@
           "cardDesc": "Clôture aile japonaise : lisse haute courbe sur losanges ouverts en bambou fendu.",
           "eyebrow": "Style japonais · Treillis ouvert",
           "pill": "Bambou jaune naturel · 90 mm d'épaisseur",
-          "lead": "Une clôture aile japonaise avec poteau de bambou, lisse haute courbe et treillis ouvert en losanges de bambou fendu. Six tailles de 60 × 60 à 200 × 90 cm.",
-          "desc": "Le Koetsu-gaki est un style de clôture japonaise en bambou connu pour son sommet courbe et son treillis ouvert en losanges. La nôtre est en bambou jaune naturel avec un poteau de bambou à une extrémité, de 90 mm d'épaisseur, en six tailles d'un bas accent de 60 × 60 cm à une aile de 180 × 120 cm.",
+          "lead": "Une clôture aile japonaise avec poteau de bambou, lisse haute courbe et treillis ouvert en losanges de bambou fendu. Cinq tailles de 60 × 60 à 180 × 118 cm.",
+          "desc": "Le Koetsu-gaki est un style de clôture japonaise en bambou connu pour son sommet courbe et son treillis ouvert en losanges. La nôtre est en bambou jaune naturel avec un poteau de bambou à une extrémité, de 90 mm d'épaisseur, en cinq tailles d'un bas accent de 60 × 60 cm à une aile de 180 × 118 cm.",
           "facts": [
             {
               "k": "Style",
@@ -5750,7 +5934,7 @@
             },
             {
               "k": "Tailles",
-              "v": "24 × 24 in à 79 × 36 in"
+              "v": "24 × 24 in à 72 × 46 in"
             }
           ],
           "why": "C'est la pièce la plus ouverte et la plus sculpturale de la gamme : elle encadre et divise sans cacher, de sorte que les plantations restent visibles à travers le treillis. À choisir pour des accents bas et des éléments de jardin plutôt que pour l'intimité.",
@@ -5765,7 +5949,7 @@
             },
             {
               "k": "Tailles",
-              "v": "6 tailles, L 60–200 cm × H 60–120 cm"
+              "v": "5 tailles, L 60–180 cm × H 60–118 cm"
             },
             {
               "k": "Épaisseur",
@@ -5780,17 +5964,21 @@
               "v": "Sur demande"
             },
             {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shanghai, Chine"
             }
           ],
           "sizes": {
             "title": "Tailles standard",
-            "lead": "Six tailles standard, indiquées en largeur × hauteur.",
+            "lead": "Cinq tailles standard, indiquées en largeur × hauteur.",
             "cols": [
               "Largeur × hauteur (in)",
               "Largeur × hauteur (cm)",
@@ -5803,8 +5991,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5818,13 +6006,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5838,7 +6021,7 @@
                 "p": "Le Koetsu-gaki est un style traditionnel de clôture japonaise en bambou, nommé d'après le temple Koetsu-ji à Kyoto. Sa signature est une longue lisse haute qui descend en courbe depuis un poteau, au-dessus d'un treillis ouvert de bambous croisés. C'est une clôture que l'on regarde et à travers laquelle on voit, non un écran derrière lequel se cacher."
               },
               {
-                "p": "Notre clôture aile Koetsu-gaki en bambou est fabriquée en bambou jaune naturel. Un poteau de bambou ancre une extrémité, la lisse haute courbe s'en éloigne en balayant, et du bambou fendu forme en dessous un treillis ouvert en losanges. Le panneau fait 90 mm d'épaisseur et existe en six tailles, d'un accent de 60 × 60 cm (24 × 24 in) à un linéaire bas de 200 × 90 cm (79 × 36 in)."
+                "p": "Notre clôture aile Koetsu-gaki en bambou est fabriquée en bambou jaune naturel. Un poteau de bambou ancre une extrémité, la lisse haute courbe s'en éloigne en balayant, et du bambou fendu forme en dessous un treillis ouvert en losanges. Le panneau fait 90 mm d'épaisseur et existe en cinq tailles, d'un accent de 60 × 60 cm (24 × 24 in) à une aile de 180 × 118 cm (72 × 46 in)."
               },
               {
                 "h3": "Applications"
@@ -5866,7 +6049,7 @@
             },
             {
               "q": "Quelles tailles sont disponibles ?",
-              "a": "Six tailles (largeur × hauteur) : 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) et 79 × 36 in (200 × 90 cm), toutes de 90 mm d'épaisseur."
+              "a": "Cinq tailles (largeur × hauteur) : 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) et 72 × 46 in (180 × 118 cm), toutes de 90 mm d'épaisseur."
             },
             {
               "q": "Comment est-elle emballée ?",
@@ -5931,12 +6114,20 @@
               "v": "Mousse plastique + palette"
             },
             {
+              "k": "Aussi en rouleau",
+              "v": "H 1,0 · 1,5 · 1,8 · 2,0 m × L 1,8 ou 3,0 m"
+            },
+            {
+              "k": "Délai de livraison",
+              "v": "Échantillons 5–10 jours · 15–30 jours par 40HC"
+            },
+            {
               "k": "MOQ & OEM",
-              "v": "Négociable · marque distributeur bienvenue"
+              "v": "1 × 20GP ou 40HQ · produits mixables · marque distributeur bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, Chine"
+              "v": "Shenzhen, Chine"
             }
           ],
           "sizes": {

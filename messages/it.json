@@ -466,11 +466,11 @@
             },
             {
               "k": "MOQ e OEM",
-              "v": "Negoziabile · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, China"
+              "v": "Shanghai, Cina"
             }
           ],
           "about": {
@@ -540,7 +540,7 @@
                 "h3": "Fornitura all'ingrosso, private label e spedizione"
               },
               {
-                "p": "Le nostre recinzioni in bambù vengono spedite da Xiamen, in Cina, a container completo per importatori e catene della distribuzione. I quantitativi minimi d'ordine sono negoziabili e accettiamo ordini in private label: etichette, codici a barre, imballaggi e formati dei rotoli personalizzati con il Suo marchio. Ci indichi prodotti, misure e quantità di cui ha bisogno e Le invieremo un preventivo con i dettagli di imballo."
+                "p": "Le nostre recinzioni in bambù vengono spedite da Shanghai, in Cina, a container completo per importatori e catene della distribuzione. L'ordine minimo è un container 20GP o 40HQ, in cui si possono combinare prodotti diversi. Accettiamo ordini in private label: etichette, codici a barre, imballaggi e formati dei rotoli personalizzati con il Suo marchio. Ci indichi prodotti, misure e quantità di cui ha bisogno e Le invieremo un preventivo con i dettagli di imballo."
               },
               {
                 "h3": "Un materiale naturale e sostenibile"
@@ -671,11 +671,11 @@
             },
             {
               "k": "MOQ e OEM",
-              "v": "Negoziabile · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, China"
+              "v": "Shanghai, Cina"
             }
           ],
           "about": {
@@ -740,7 +740,7 @@
                 "h3": "Fornitura all'ingrosso e private label"
               },
               {
-                "p": "Forniamo pannelli in bambù a importatori, garden center e grossisti del verde, con carico da Xiamen, in Cina. I quantitativi minimi d'ordine sono negoziabili e i pannelli possono essere imballati ed etichettati con il Suo marchio. Ci indichi stili, misure e quantità che sta cercando e Le risponderemo con un preventivo e i dettagli di imballo."
+                "p": "Forniamo pannelli in bambù a importatori, garden center e grossisti del verde, con carico da Shanghai, in Cina. L'ordine minimo è un container 20GP o 40HQ e, per completarlo, i pannelli possono essere combinati con i rotoli di recinzione in bambù. I pannelli possono essere imballati ed etichettati con il Suo marchio. Ci indichi stili, misure e quantità che sta cercando e Le risponderemo con un preventivo e i dettagli di imballo."
               }
             ]
           },
@@ -2930,20 +2930,20 @@
           "lead": "Imballaggio standard per l'export e per il retail di rotoli di recinzione in bambù, tralicci e bordure — oppure indicateci le vostre specifiche e confezioniamo su misura.",
           "options": [
             {
-              "t": "Sacchetto di plastica o film termoretraibile",
-              "d": "Ogni rotolo avvolto singolarmente per mantenerlo pulito e in ordine sullo scaffale."
+              "t": "Sacco in rafia stampato",
+              "d": "Ogni rotolo in un sacco bianco in rafia, stampato con il vostro testo o logo."
             },
             {
-              "t": "Fasci",
-              "d": "Rotoli legati insieme in fasci per un carico efficiente del container."
+              "t": "Busta con finestra e foglio a colori",
+              "d": "Una busta con manico e finestra e un inserto a colori, pronta per lo scaffale."
             },
             {
-              "t": "Etichetta, inserto o codice a barre",
-              "d": "La vostra etichetta stampata, l'inserto a colori o il codice a barre — pronto per il retail."
+              "t": "Senza busta, estremità avvolte in film",
+              "d": "Rotoli senza busta, con entrambe le estremità avvolte in film, con stampa, foglio a colori o cartellino."
             },
             {
-              "t": "Cartoni o pallet",
-              "d": "Cartoni da export o carichi pallettizzati su richiesta."
+              "t": "Le vostre etichette e codici a barre",
+              "d": "Le vostre etichette, codici a barre o cartellini. Miglior prezzo unitario da 500 pezzi per misura."
             }
           ]
         },
@@ -2993,7 +2993,7 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo di ferro zincato (canne giganti: filo, palo di bambù o filo di nylon)"
+              "v": "Filo di ferro zincato, Ø 1,6 mm, 3–4 fili (canne giganti: filo, palo di bambù o filo di nylon)"
             },
             {
               "k": "Finitura",
@@ -3008,12 +3008,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "Ø 25–28 mm: ≈ 10,5 kg (1,0 × 1,8 m) · ≈ 15,5 kg (1,5 × 1,8 m) · ≈ 23,5 kg (1,8 × 1,8 m) · ≈ 27 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -3145,7 +3153,7 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo zincato"
+              "v": "Filo zincato, Ø 1,6 mm · 3 fili fino a 1,0 m di altezza, 4 oltre"
             },
             {
               "k": "Misure dei rotoli",
@@ -3156,12 +3164,20 @@
               "v": "≈ 2.400 m² (14–20 mm) · ≈ 2.300 m² (20–30 mm) · ≈ 2.100 m² (30–35 mm)"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "Ø 25–28 mm: ≈ 10,7 kg (1,0 × 1,8 m) · ≈ 15,4 kg (1,5 × 1,8 m) · ≈ 21,4 kg (1,8 × 1,8 m) · ≈ 25,3 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -3293,7 +3309,7 @@
             },
             {
               "k": "Qualità",
-              "v": "Marrone cammello, Ø 20–30 mm · economica scura, Ø 10–20 mm"
+              "v": "Marrone cammello (carbonizzazione leggera), Ø 20–30 mm · economica scura (anch'essa carbonizzata), Ø 10–20 mm · Ø 30–35, 40–60 e 50–70 mm su richiesta"
             },
             {
               "k": "Finitura",
@@ -3301,7 +3317,7 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo zincato"
+              "v": "Filo zincato, Ø 1,6 mm · 3 fili fino a 1,0 m di altezza, 4 oltre"
             },
             {
               "k": "Misure dei rotoli",
@@ -3312,12 +3328,16 @@
               "v": "≈ 2.300 m² (marrone cammello 20–30 mm) · ≈ 2.600 m² (economica scura 10–20 mm)"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -3409,7 +3429,7 @@
             },
             {
               "q": "Potete realizzare misure personalizzate o imballaggi private label?",
-              "a": "Sì. Oltre alle sette misure standard realizziamo altezze e larghezze personalizzate e imballiamo con le vostre etichette, inserti o codici a barre. Il MOQ è negoziabile."
+              "a": "Sì. Oltre alle sette misure standard realizziamo altezze e larghezze personalizzate e imballiamo con le vostre etichette, inserti o codici a barre. Il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
@@ -3455,7 +3475,7 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo zincato"
+              "v": "Filo zincato, Ø 1,6 mm · 3 fili fino a 1,0 m di altezza, 4 oltre"
             },
             {
               "k": "Misure dei rotoli",
@@ -3466,12 +3486,16 @@
               "v": "≈ 2.300 m²"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -3565,18 +3589,18 @@
             },
             {
               "q": "Posso mescolare il mogano con altri colori nello stesso ordine?",
-              "a": "Sì. Il mogano ha le stesse misure di rotolo dei nostri rotoli naturali, neri e carbonizzati, quindi un container misto è semplice da pianificare. L'imballaggio private label è benvenuto e il MOQ è negoziabile."
+              "a": "Sì. Il mogano ha le stesse misure di rotolo dei nostri rotoli naturali, neri e carbonizzati, quindi un container misto è semplice da pianificare. L'imballaggio private label è benvenuto e il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
         "half-round-natural-bamboo-fence": {
           "name": "Recinzione in bambù naturale semitondo",
           "metaTitle": "Arella di bambù semitondo — canne giganti, ingrosso",
-          "cardDesc": "Canne giganti da 40–50 mm divise a metà — più piatta, più leggera, più metri per container.",
+          "cardDesc": "Canne giganti da 40–60 mm divise a metà — più piatta, più leggera, più metri per container.",
           "eyebrow": "Canne giganti · Semitondo",
-          "pill": "Bambù gigante diviso · Ø 40–50 mm",
-          "lead": "Canne giganti di bambù naturale da 40–50 mm divise nel senso della lunghezza, con il lato tondo in vista — l'aspetto del bambù gigante in un rotolo più piatto e leggero.",
-          "desc": "Dividere a metà il bambù gigante mantiene dal lato frontale l'aspetto deciso e imponente delle canne da 40–50 mm, dimezzando però lo spessore del rotolo. Il risultato aderisce meglio alla recinzione e si carica in modo molto più efficiente: circa 2.600–2.800 m² per 40HC.",
+          "pill": "Bambù gigante diviso · Ø 40–60 mm",
+          "lead": "Canne giganti di bambù naturale da 40–60 mm divise nel senso della lunghezza, con il lato tondo in vista — l'aspetto del bambù gigante in un rotolo più piatto e leggero.",
+          "desc": "Dividere a metà il bambù gigante mantiene dal lato frontale l'aspetto deciso e imponente delle canne da 40–60 mm, dimezzando però lo spessore del rotolo. Il risultato aderisce meglio alla recinzione e si carica in modo molto più efficiente: circa 2.600–2.800 m² per 40HC.",
           "facts": [
             {
               "k": "Canna",
@@ -3584,7 +3608,7 @@
             },
             {
               "k": "Diametro",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Formato",
@@ -3603,7 +3627,7 @@
             },
             {
               "k": "Diametro delle canne",
-              "v": "40–50 mm (semitondo)"
+              "v": "40–60 mm (semitondo)"
             },
             {
               "k": "Faccia",
@@ -3611,28 +3635,36 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo zincato"
+              "v": "Filo zincato, Ø 1,6 mm · 3 fili fino a 1,0 m di altezza, 4 oltre"
             },
             {
               "k": "Misure dei rotoli",
-              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 m · personalizzate su richiesta"
+              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · personalizzate su richiesta"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "≈ 9,2 kg (1,0 × 1,8 m) · ≈ 14,2 kg (1,5 × 1,8 m) · ≈ 18,8 kg (1,8 × 1,8 m) · ≈ 23,7 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Tre altezze standard, tutte con larghezza 1,8 m.",
+            "lead": "Quattro altezze standard, tutte con larghezza 1,8 m.",
             "cols": [
               "Altezza",
               "Larghezza",
@@ -3653,6 +3685,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Altre altezze e larghezze su richiesta."
@@ -3662,7 +3699,7 @@
             "title": "Bambù gigante, diviso per un rotolo più piatto",
             "body": [
               {
-                "p": "La nostra recinzione in bambù naturale semitondo parte da canne di bambù gigante da 40–50 mm. Ogni canna viene divisa a metà nel senso della lunghezza e le metà vengono allineate con il lato tondo rivolto verso l'esterno. Dal davanti la recinzione appare come una parete di grandi canne tonde; sul retro è piatta, quindi aderisce bene a una recinzione o a un muro esistente. È bambù giallo naturale, con le variazioni di colore e di venatura che ne derivano."
+                "p": "La nostra recinzione in bambù naturale semitondo parte da canne di bambù gigante da 40–60 mm. Ogni canna viene divisa a metà nel senso della lunghezza e le metà vengono allineate con il lato tondo rivolto verso l'esterno. Dal davanti la recinzione appare come una parete di grandi canne tonde; sul retro è piatta, quindi aderisce bene a una recinzione o a un muro esistente. È bambù giallo naturale, con le variazioni di colore e di venatura che ne derivano."
               },
               {
                 "p": "Dimezzare le canne dimezza anche lo spessore del rotolo. Questo rende la schermatura più leggera da maneggiare e molto più compatta da spedire — circa 2.600–2.800 m² per container 40HC, contro circa 2.100–2.400 m² delle nostre arelle di bambù tonde in rotolo."
@@ -3684,7 +3721,7 @@
           "faq": [
             {
               "q": "Che cosa significa «semitondo»?",
-              "a": "Ogni canna di bambù gigante da 40–50 mm viene divisa a metà nel senso della lunghezza. Le metà sono legate una accanto all'altra con il lato tondo in vista, così il fronte sembra fatto di canne intere mentre il retro è piatto."
+              "a": "Ogni canna di bambù gigante da 40–60 mm viene divisa a metà nel senso della lunghezza. Le metà sono legate una accanto all'altra con il lato tondo in vista, così il fronte sembra fatto di canne intere mentre il retro è piatto."
             },
             {
               "q": "Perché la quantità per container è più alta rispetto ai rotoli tondi?",
@@ -3692,7 +3729,7 @@
             },
             {
               "q": "Quali misure sono disponibili?",
-              "a": "I rotoli standard hanno larghezza 1,8 m e altezze di 1,0, 1,5 e 1,8 m. Altre misure si possono realizzare su richiesta."
+              "a": "I rotoli standard hanno larghezza 1,8 m e altezze di 1,0, 1,5, 1,8 e 2,0 m. Altre misure si possono realizzare su richiesta."
             },
             {
               "q": "Come si installa?",
@@ -3705,9 +3742,9 @@
           "metaTitle": "Recinzione bambù nero semitondo — canne giganti",
           "cardDesc": "Canne giganti nero naturale divise a metà per una schermatura scura e decisa.",
           "eyebrow": "Canne giganti · Nero naturale",
-          "pill": "Bambù nero naturale diviso · Ø 40–50 mm",
+          "pill": "Bambù nero naturale diviso · Ø 40–60 mm",
           "lead": "Bambù gigante nero naturale diviso a metà, con il lato tondo in vista — una recinzione di bambù nero decisa e scura, che aderisce bene e si spedisce con circa 2.600–2.800 m² per 40HC.",
-          "desc": "La recinzione più scura e decisa della serie in bambù. Canne giganti nero naturale da 40–50 mm vengono divise nel senso della lunghezza e legate con il lato tondo in vista, unendo la scala delle canne giganti al colore scuro del bambù stesso — senza vernice né tinture.",
+          "desc": "La recinzione più scura e decisa della serie in bambù. Canne giganti nero naturale da 40–60 mm vengono divise nel senso della lunghezza e legate con il lato tondo in vista, unendo la scala delle canne giganti al colore scuro del bambù stesso — senza vernice né tinture.",
           "facts": [
             {
               "k": "Canna",
@@ -3719,7 +3756,7 @@
             },
             {
               "k": "Diametro",
-              "v": "40–50 mm"
+              "v": "40–60 mm"
             },
             {
               "k": "Per 40HC",
@@ -3734,7 +3771,7 @@
             },
             {
               "k": "Diametro delle canne",
-              "v": "40–50 mm (semitondo)"
+              "v": "40–60 mm (semitondo)"
             },
             {
               "k": "Colore",
@@ -3742,28 +3779,36 @@
             },
             {
               "k": "Legatura",
-              "v": "Filo zincato"
+              "v": "Filo zincato, Ø 1,6 mm · 3 fili fino a 1,0 m di altezza, 4 oltre"
             },
             {
               "k": "Misure dei rotoli",
-              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 m · personalizzate su richiesta"
+              "v": "L 1,8 m × H 1,0 · 1,5 · 1,8 · 2,0 m · personalizzate su richiesta"
             },
             {
               "k": "Per 40HC",
               "v": "≈ 2.600–2.800 m²"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "≈ 8,9 kg (1,0 × 1,8 m) · ≈ 13,8 kg (1,5 × 1,8 m) · ≈ 15,3 kg (1,8 × 1,8 m) · ≈ 18,1 kg (2,0 × 1,8 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Tre altezze standard, tutte con larghezza 1,8 m — le stesse del semitondo naturale.",
+            "lead": "Quattro altezze standard, tutte con larghezza 1,8 m — le stesse del semitondo naturale.",
             "cols": [
               "Altezza",
               "Larghezza",
@@ -3784,6 +3829,11 @@
                 "1,8 m",
                 "1,8 m",
                 "≈ 6 × 6 ft"
+              ],
+              [
+                "2,0 m",
+                "1,8 m",
+                "≈ 6½ × 6 ft"
               ]
             ],
             "note": "Altre altezze e larghezze su richiesta; i rotoli semitondi naturali e neri possono condividere un container."
@@ -3793,7 +3843,7 @@
             "title": "Canne grandi, colore scuro, retro piatto",
             "body": [
               {
-                "p": "È la nostra recinzione semitonda realizzata in bambù nero naturale. Canne giganti da 40–50 mm vengono divise a metà nel senso della lunghezza e poi legate una accanto all'altra con il lato tondo in vista. Il fronte mostra un forte ritmo di grandi canne scure; il retro piatto permette alla schermatura di aderire a una recinzione o a un muro. Dimezzare le canne rende inoltre il rotolo più sottile, più leggero da maneggiare e più compatto da spedire rispetto alle canne intere della stessa misura."
+                "p": "È la nostra recinzione semitonda realizzata in bambù nero naturale. Canne giganti da 40–60 mm vengono divise a metà nel senso della lunghezza e poi legate una accanto all'altra con il lato tondo in vista. Il fronte mostra un forte ritmo di grandi canne scure; il retro piatto permette alla schermatura di aderire a una recinzione o a un muro. Dimezzare le canne rende inoltre il rotolo più sottile, più leggero da maneggiare e più compatto da spedire rispetto alle canne intere della stessa misura."
               },
               {
                 "p": "Il colore è quello del bambù stesso. Il bambù nero naturale si scurisce durante la crescita, quindi non c'è alcun rivestimento che possa scheggiarsi, e ogni canna presenta una lieve variazione dal nero profondo al nero-marrone. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
@@ -3824,7 +3874,7 @@
             },
             {
               "q": "Quali misure sono disponibili?",
-              "a": "I rotoli standard hanno larghezza 1,8 m e altezze di 1,0, 1,5 e 1,8 m; l'altezza di 1,8 m è la più vicina a una schermatura da 6 ft. Altre misure sono disponibili su richiesta."
+              "a": "I rotoli standard hanno larghezza 1,8 m e altezze di 1,0, 1,5, 1,8 e 2,0 m; l'altezza di 1,8 m è la più vicina a una schermatura da 6 ft. Altre misure sono disponibili su richiesta."
             },
             {
               "q": "Quanto entra in un container?",
@@ -3832,7 +3882,7 @@
             },
             {
               "q": "Posso ordinare insieme semitondo naturale e nero?",
-              "a": "Sì. Entrambi hanno le stesse misure e la stessa resa per container, quindi potete mescolarli in un unico carico. L'imballaggio private label è benvenuto e il MOQ è negoziabile."
+              "a": "Sì. Entrambi hanno le stesse misure e la stessa resa per container, quindi potete mescolarli in un unico carico. L'imballaggio private label è benvenuto e il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
@@ -3889,12 +3939,16 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -3980,7 +4034,7 @@
             },
             {
               "q": "Potete imballarlo per il retail?",
-              "a": "Sì. Imballiamo secondo le vostre specifiche, comprese etichette, codici a barre e inserti personalizzati. Poiché il traliccio si chiude, si impacchetta in modo compatto per la spedizione e l'esposizione. Il MOQ è negoziabile."
+              "a": "Sì. Imballiamo secondo le vostre specifiche, comprese etichette, codici a barre e inserti personalizzati. Poiché il traliccio si chiude, si impacchetta in modo compatto per la spedizione e l'esposizione. Il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
@@ -4037,12 +4091,16 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4128,7 +4186,7 @@
             },
             {
               "q": "Posso ordinare insieme traliccio naturale e nero?",
-              "a": "Sì. Hanno le stesse misure, quindi un ordine misto o un'esposizione retail bicolore sono facili da pianificare. L'imballaggio private label è benvenuto e il MOQ è negoziabile."
+              "a": "Sì. Hanno le stesse misure, quindi un ordine misto o un'esposizione retail bicolore sono facili da pianificare. L'imballaggio private label è benvenuto e il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
@@ -4137,13 +4195,13 @@
           "metaTitle": "Bordura in bambù naturale in rotolo — ingrosso",
           "cardDesc": "Bordura di bambù in rotolo, altezza 20–45 cm, si piega a qualsiasi forma.",
           "eyebrow": "Bordura da giardino · Giallo naturale",
-          "pill": "Bambù naturale · canne 35/40 mm",
-          "lead": "Bordura di bambù in rotolo con canne naturali da 35/40 mm su filo zincato nascosto — si piega a qualsiasi curva per aiuole, prati e vialetti. Altezza 20–45 cm.",
+          "pill": "Bambù naturale · canne 35–40 mm",
+          "lead": "Bordura di bambù in rotolo con canne naturali da 35–40 mm su filo zincato nascosto — si piega a qualsiasi curva per aiuole, prati e vialetti. Altezza 20–45 cm.",
           "desc": "Una bordura di bambù naturale che definisce aiuole, prati e camminamenti. Le canne sono tagliate e chiuse in corrispondenza dei nodi, forate e infilate su filo zincato nascosto, così il rotolo si piega seguendo linee rette o curve. Cinque altezze e cinque larghezze coprono la maggior parte dei lavori in giardino.",
           "facts": [
             {
               "k": "Canna",
-              "v": "Bambù giallo naturale, 35/40 mm"
+              "v": "Bambù giallo naturale, 35–40 mm"
             },
             {
               "k": "Sommità",
@@ -4166,7 +4224,7 @@
             },
             {
               "k": "Diametro delle canne",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Struttura",
@@ -4185,12 +4243,20 @@
               "v": "Carbonizzata, stesse misure"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "≈ 6,75 kg per rotolo (H 45 cm × L 2 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4229,7 +4295,7 @@
             "title": "Bordura di bambù che segue qualsiasi linea",
             "body": [
               {
-                "p": "La nostra bordura in bambù naturale è realizzata con canne gialle naturali da 35/40 mm. Ogni canna viene tagliata in corrispondenza di un nodo, così la sommità è naturalmente chiusa, poi forata e infilata su filo zincato che corre nascosto all'interno delle canne. Sul fronte si vede solo il bambù."
+                "p": "La nostra bordura in bambù naturale è realizzata con canne gialle naturali da 35–40 mm. Ogni canna viene tagliata in corrispondenza di un nodo, così la sommità è naturalmente chiusa, poi forata e infilata su filo zincato che corre nascosto all'interno delle canne. Sul fronte si vede solo il bambù."
               },
               {
                 "p": "Poiché le canne sono infilate e non fissate a un listello, il rotolo si piega liberamente. Segue un tracciato rettilineo con la stessa facilità di un'aiuola curva o del contorno di un albero, e le larghezze da 100 a 200 cm permettono di posarlo in tratte lunghe e giuntate. Le altezze minori formano un ordinato bordo per il prato lungo il quale può passare il tagliaerba; le altezze da 40 e 45 cm trattengono il terreno in aiuole rialzate e bordure."
@@ -4278,13 +4344,13 @@
           "metaTitle": "Bordura in bambù nero in rotolo — ingrosso",
           "cardDesc": "Bordura di bambù nero naturale su filo nascosto — una linea scura e nitida.",
           "eyebrow": "Bordura da giardino · Nero naturale",
-          "pill": "Bambù nero naturale · 35/40 mm",
+          "pill": "Bambù nero naturale · 35–40 mm",
           "lead": "Bordura di bambù in canne nero naturale, chiuse in corrispondenza dei nodi e infilate su filo zincato nascosto. Si piega a piacere; altezza 20–45 cm.",
           "desc": "Un bordo scuro e nitido per aiuole, prati e vialetti. Le canne nero naturale sono tagliate in corrispondenza dei nodi, forate e infilate su filo zincato nascosto, così il rotolo si piega seguendo qualsiasi linea. È prodotta anche una versione carbonizzata nelle stesse misure.",
           "facts": [
             {
               "k": "Canna",
-              "v": "Bambù nero naturale, 35/40 mm"
+              "v": "Bambù nero naturale, 35–40 mm"
             },
             {
               "k": "Colore",
@@ -4307,7 +4373,7 @@
             },
             {
               "k": "Diametro delle canne",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Colore",
@@ -4326,12 +4392,20 @@
               "v": "Carbonizzata, stesse misure"
             },
             {
+              "k": "Peso del rotolo",
+              "v": "≈ 7,25 kg per rotolo (H 45 cm × L 2 m)"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4370,7 +4444,7 @@
             "title": "Un bordo di bambù scuro e nitido",
             "body": [
               {
-                "p": "Questa bordura di bambù utilizza canne nero naturale da 35/40 mm. Ognuna viene tagliata in corrispondenza di un nodo in modo che la sommità sia chiusa, poi forata e infilata su filo zincato che corre nascosto all'interno delle canne. Il colore scuro è quello del bambù stesso, quindi non c'è vernice che possa scalfirsi quando si posa la bordura nel terreno o nella ghiaia."
+                "p": "Questa bordura di bambù utilizza canne nero naturale da 35–40 mm. Ognuna viene tagliata in corrispondenza di un nodo in modo che la sommità sia chiusa, poi forata e infilata su filo zincato che corre nascosto all'interno delle canne. Il colore scuro è quello del bambù stesso, quindi non c'è vernice che possa scalfirsi quando si posa la bordura nel terreno o nella ghiaia."
               },
               {
                 "p": "La struttura infilata permette al rotolo di piegarsi liberamente, così segue aiuole curve, cerchi attorno agli alberi e vialetti sinuosi con la stessa facilità dei bordi rettilinei. Le larghezze da 100 a 200 cm possono essere giuntate testa a testa per tratte lunghe, e le cinque altezze coprono tutto, da un basso bordo per il prato alla bordura di un'aiuola rialzata."
@@ -4379,7 +4453,7 @@
                 "h3": "Nero naturale o carbonizzato"
               },
               {
-                "p": "Accanto al nero naturale produciamo una bordura carbonizzata nelle stesse misure. Le canne carbonizzate sono trattate a caldo e danno un tono marrone caldo che attraversa la canna — un'alternativa più morbida al nero. Entrambe sono realizzate con le stesse canne da 35/40 mm, sommità chiuse e filo zincato nascosto."
+                "p": "Accanto al nero naturale produciamo una bordura carbonizzata nelle stesse misure. Le canne carbonizzate sono trattate a caldo e danno un tono marrone caldo che attraversa la canna — un'alternativa più morbida al nero. Entrambe sono realizzate con le stesse canne da 35–40 mm, sommità chiuse e filo zincato nascosto."
               },
               {
                 "h3": "Applicazioni"
@@ -4419,13 +4493,13 @@
           "metaTitle": "Bordura in bambù con piedini — a gradini, ingrosso",
           "cardDesc": "Bordura di bambù a gradini su paletti — si infila nel terreno, senza fissaggi.",
           "eyebrow": "Bordura da giardino · Autoportante",
-          "pill": "Bambù naturale · 35/40 mm",
+          "pill": "Bambù naturale · 35–40 mm",
           "lead": "Bordura in bambù naturale con linea superiore a gradini, poggiante su paletti di bambù che si infilano direttamente nel terreno — senza trincea e senza fissaggi.",
           "desc": "Ogni sezione poggia su piedini di bambù: si infilano i paletti nel terreno e la bordura si regge da sola. La linea superiore a gradini dà un bordo decorativo e ritmato, in cinque gradini di altezza da 15/20 cm a 55/60 cm.",
           "facts": [
             {
               "k": "Canna",
-              "v": "Bambù giallo naturale, 35/40 mm"
+              "v": "Bambù giallo naturale, 35–40 mm"
             },
             {
               "k": "Linea superiore",
@@ -4448,7 +4522,7 @@
             },
             {
               "k": "Diametro delle canne",
-              "v": "35/40 mm"
+              "v": "35–40 mm"
             },
             {
               "k": "Struttura",
@@ -4460,19 +4534,23 @@
             },
             {
               "k": "Fissaggio",
-              "v": "Paletti di bambù (piedini) — nessun fissaggio necessario"
+              "v": "Paletti di bambù (piedini), 10–15 cm nel terreno — nessun fissaggio necessario"
             },
             {
               "k": "Misure",
               "v": "L 100–200 cm × H 15/20–55/60 cm"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4511,7 +4589,7 @@
             "title": "Una bordura che sta in piedi da sola",
             "body": [
               {
-                "p": "Questa bordura di bambù è realizzata con canne gialle naturali da 35/40 mm, chiuse in corrispondenza dei nodi e infilate su filo zincato nascosto, come la nostra bordura in rotolo. La differenza sta sotto: alcune canne si prolungano sotto la bordura come paletti di bambù, o piedini. Infilateli nel terreno e la sezione sta saldamente in piedi da sola."
+                "p": "Questa bordura di bambù è realizzata con canne gialle naturali da 35–40 mm, chiuse in corrispondenza dei nodi e infilate su filo zincato nascosto, come la nostra bordura in rotolo. La differenza sta sotto: alcune canne si prolungano sotto la bordura come paletti di bambù, o piedini. Infilateli nel terreno e la sezione sta saldamente in piedi da sola."
               },
               {
                 "p": "La linea superiore è a gradini, alternando due altezze, il che dà al bordo un ritmo vivace anziché una linea piatta. Le altezze procedono in cinque gradini da 15/20 cm, un basso bordo per il prato, fino a 55/60 cm, che funziona come una piccola recinzione decorativa attorno ad aiuole o a un orto. Come tutto il nostro bambù, è rinnovabile e prodotta senza pesticidi, formaldeide o colle tossiche."
@@ -4531,14 +4609,14 @@
                 "h3": "Il confronto"
               },
               {
-                "p": "Le nostre bordure in rotolo naturali e nero naturale hanno la sommità piana e si interrano in una trincea poco profonda, ottenendo una linea continua a livello del terreno. La bordura con piedini rinuncia a questo in cambio di rapidità e di un profilo decorativo a gradini. Entrambe sono realizzate con le stesse canne naturali da 35/40 mm con sommità chiuse e filo zincato nascosto, quindi stanno bene nello stesso giardino."
+                "p": "Le nostre bordure in rotolo naturali e nero naturale hanno la sommità piana e si interrano in una trincea poco profonda, ottenendo una linea continua a livello del terreno. La bordura con piedini rinuncia a questo in cambio di rapidità e di un profilo decorativo a gradini. Entrambe sono realizzate con le stesse canne naturali da 35–40 mm con sommità chiuse e filo zincato nascosto, quindi stanno bene nello stesso giardino."
               }
             ]
           },
           "faq": [
             {
               "q": "Come funzionano i piedini?",
-              "a": "Dei paletti di bambù si prolungano sotto ogni sezione. Si infilano nel terreno — su terreno compatto aiuta un martello di gomma — e la bordura sta in posizione senza viti, fascette né trincea."
+              "a": "Dei paletti di bambù si prolungano per 10–15 cm sotto ogni sezione (più lunghi su richiesta). Si infilano nel terreno — su terreno compatto aiuta un martello di gomma — e la bordura sta in posizione senza viti, fascette né trincea."
             },
             {
               "q": "Che cosa significano altezze come «25/30 cm»?",
@@ -4604,15 +4682,19 @@
             },
             {
               "k": "Per 40HC",
-              "v": "Su richiesta"
+              "v": "≈ 3.300 m²"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
             },
             {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4694,7 +4776,7 @@
             },
             {
               "q": "Posso ordinarla con il mio marchio?",
-              "a": "Sì. Imballiamo secondo le vostre specifiche con etichette, codici a barre o inserti personalizzati, e confermiamo le quantità per container in base al vostro mix di misure. Il MOQ è negoziabile."
+              "a": "Sì. Imballiamo secondo le vostre specifiche con etichette, codici a barre o inserti personalizzati, e confermiamo le quantità per container in base al vostro mix di misure. Il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         }
@@ -4794,12 +4876,16 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -4854,7 +4940,7 @@
                 "h3": "Il confronto"
               },
               {
-                "p": "Il pannello fisso nero naturale ha lo stesso formato con canne scure. I nostri pannelli con telaio in legno, come i giapponesi Kumo o Misugaki, usano canne più sottili da 13–18 mm in un telaio decorativo. Un'arella di bambù naturale in rotolo è più leggera e flessibile, pensata per stendersi su qualcosa che già esiste."
+                "p": "Il pannello fisso nero naturale ha lo stesso formato con canne scure. I nostri pannelli con telaio in legno, come i giapponesi Kumo o Misugaki, usano canne più sottili da 20–30 mm in un telaio decorativo. Un'arella di bambù naturale in rotolo è più leggera e flessibile, pensata per stendersi su qualcosa che già esiste."
               }
             ]
           },
@@ -4930,12 +5016,16 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
@@ -5009,18 +5099,18 @@
             },
             {
               "q": "Posso mescolare pannelli naturali e neri in una stessa spedizione?",
-              "a": "Sì. Entrambi hanno le stesse misure, quindi un ordine misto è facile da pianificare. L'imballaggio private label è benvenuto e il MOQ è negoziabile."
+              "a": "Sì. Entrambi hanno le stesse misure, quindi un ordine misto è facile da pianificare. L'imballaggio private label è benvenuto e il MOQ è un container 20GP o 40HQ (prodotti combinabili)."
             }
           ]
         },
         "japanese-kumo-bamboo-panel": {
           "name": "Pannello giapponese in bambù Kumo",
           "metaTitle": "Pannello giapponese in bambù Kumo — all'ingrosso",
-          "cardDesc": "Pannello giapponese con telaio: canne verticali da 13–18 mm e traversi orizzontali.",
+          "cardDesc": "Pannello giapponese con telaio: canne verticali da 20–30 mm e traversi orizzontali.",
           "eyebrow": "Stile giapponese · Pannello con telaio",
-          "pill": "Telaio in bambù · canne Ø 13–18 mm",
-          "lead": "Un pannello giapponese in bambù con telaio tondo in bambù, canne verticali da 13–18 mm e traversi orizzontali. Cinque misure da 45 × 120 a 88 × 190 cm.",
-          "desc": "Il pannello Kumo porta un aspetto pulito da giardino giapponese in un telaio già pronto. Sottili canne verticali riempiono un telaio tondo in bambù, incrociate da traversi orizzontali, ed è disponibile una versione con telaio in legno in cinque misure standard.",
+          "pill": "Telaio in bambù · canne Ø 20–30 mm",
+          "lead": "Un pannello giapponese in bambù con telaio tondo in bambù, canne verticali da 20–30 mm e traversi orizzontali. Sei misure da 90 × 90 a 180 × 180 cm.",
+          "desc": "Il pannello Kumo porta un aspetto pulito da giardino giapponese in un telaio già pronto. Sottili canne verticali riempiono un telaio tondo in bambù, incrociate da traversi orizzontali, ed esiste anche una versione con telaio in legno. Entrambe sono disponibili in sei misure standard.",
           "facts": [
             {
               "k": "Stile",
@@ -5028,7 +5118,7 @@
             },
             {
               "k": "Canne",
-              "v": "Verticali, 13–18 mm"
+              "v": "Verticali, 20–30 mm"
             },
             {
               "k": "Telaio",
@@ -5036,7 +5126,7 @@
             },
             {
               "k": "Misure",
-              "v": "da 45 × 120 a 88 × 190 cm"
+              "v": "da 90 × 90 a 180 × 180 cm"
             }
           ],
           "why": "È il più semplice dei nostri pannelli giapponesi: canne verticali e traversi orizzontali in un telaio ordinato, senza sommità decorativa né nodi ornamentali. Sceglietelo per una recinzione giapponese in bambù calma e ordinata, adatta sia ai giardini tradizionali sia a quelli moderni.",
@@ -5047,11 +5137,11 @@
             },
             {
               "k": "Telaio",
-              "v": "Telaio tondo in bambù · versione con telaio in legno"
+              "v": "Telaio tondo in bambù Moso (Ø 70–80 mm) · oppure telaio in abete d'importazione"
             },
             {
               "k": "Canne",
-              "v": "Verticali, Ø 13–18 mm"
+              "v": "Verticali, Ø 20–30 mm"
             },
             {
               "k": "Traversi",
@@ -5059,48 +5149,56 @@
             },
             {
               "k": "Misure",
-              "v": "L 45–165 cm × H 120–190 cm (5 misure)"
+              "v": "L 90–180 cm × H 90–180 cm (6 misure)"
             },
             {
               "k": "Per 40HC",
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Cinque misure standard per il pannello con telaio in legno, indicate come larghezza × altezza.",
+            "lead": "Sei misure standard, indicate come larghezza × altezza.",
             "cols": [
               "Larghezza",
               "Altezza"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
-              ],
-              [
-                "165 cm",
-                "120 cm"
-              ],
-              [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Misure personalizzate su richiesta."
@@ -5110,10 +5208,10 @@
             "title": "Un pannello giapponese calmo e ordinato",
             "body": [
               {
-                "p": "Il nostro pannello giapponese in bambù Kumo è costruito attorno a un telaio tondo in bambù. All'interno, sottili canne verticali da 13–18 mm stanno vicine tra loro, incrociate da traversi orizzontali che le tengono allineate. Il risultato è un motivo di verticali silenzioso e regolare — il tipo di recinzione che incornicia le piantumazioni anziché competere con esse. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
+                "p": "Il nostro pannello giapponese in bambù Kumo è costruito attorno a un telaio tondo in bambù. All'interno, sottili canne verticali da 20–30 mm stanno vicine tra loro, incrociate da traversi orizzontali che le tengono allineate. Il risultato è un motivo di verticali silenzioso e regolare — il tipo di recinzione che incornicia le piantumazioni anziché competere con esse. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
               },
               {
-                "p": "Una versione con telaio in legno è prodotta in cinque misure standard, dallo stretto pannello d'accento da 45 × 120 cm all'alto schermo da 88 × 190 cm. La misura da 165 × 120 cm funziona come confine basso e ampio lungo una terrazza o un vialetto."
+                "p": "Sei misure standard vanno da un pannello d'accento quadrato da 90 × 90 cm a uno schermo completo da 180 × 180 cm. La misura da 180 × 120 cm funziona come confine basso e ampio lungo una terrazza o un vialetto."
               },
               {
                 "h3": "Applicazioni"
@@ -5137,7 +5235,7 @@
           "faq": [
             {
               "q": "In quali misure è realizzato il pannello Kumo?",
-              "a": "Il pannello con telaio in legno è disponibile in cinque misure (larghezza × altezza): 45 × 120, 88 × 120, 165 × 120, 88 × 150 e 88 × 190 cm. La misura da 165 × 120 cm è adatta a confini bassi; 88 × 190 cm offre una schermatura a tutta altezza. Misure personalizzate su richiesta."
+              "a": "Sei misure (larghezza × altezza): 90 × 90, 120 × 120, 120 × 150, 120 × 180, 180 × 120 e 180 × 180 cm. La misura da 180 × 120 cm è adatta a confini bassi; 180 × 180 cm offre una schermatura a tutta altezza. Misure personalizzate su richiesta."
             },
             {
               "q": "Qual è la differenza tra i pannelli Kumo e Misugaki?",
@@ -5149,7 +5247,7 @@
             },
             {
               "q": "Potete fornirlo con il nostro marchio?",
-              "a": "Sì. L'imballaggio private label con le vostre etichette, codici a barre o inserti è benvenuto, e il MOQ è negoziabile. Il Kumo può essere spedito insieme agli altri nostri pannelli con telaio, che hanno le stesse misure."
+              "a": "Sì. L'imballaggio private label con le vostre etichette, codici a barre o inserti è benvenuto. L'ordine minimo è un container 20GP o 40HQ e, per completarlo, i pannelli Kumo possono essere combinati con gli altri nostri pannelli e con i rotoli di recinzione in bambù."
             }
           ]
         },
@@ -5158,8 +5256,8 @@
           "metaTitle": "Pannello in bambù con graticcio — telaio in legno",
           "cardDesc": "Telaio in legno scuro, sommità aperta a graticcio, fronte in bambù naturale o carbonizzato.",
           "eyebrow": "Pannello con telaio · Sommità a graticcio",
-          "pill": "Telaio in legno · bambù Ø 13–18 mm",
-          "lead": "Un pannello recinzione in bambù con telaio in legno scuro e una decorativa sommità aperta a graticcio sopra un fronte di bambù da 13–18 mm con traversi annodati. Naturale o carbonizzato.",
+          "pill": "Telaio in legno · bambù Ø 20–30 mm",
+          "lead": "Un pannello recinzione in bambù con telaio in legno scuro e una decorativa sommità aperta a graticcio sopra un fronte di bambù da 20–30 mm con traversi annodati. Naturale o carbonizzato.",
           "desc": "Il pannello con sommità a graticcio unisce la privacy nella parte bassa a una fascia leggera e aperta in alto. Un telaio in legno scuro regge un fronte di bambù naturale attraversato da traversi annodati, sormontato da un graticcio decorativo. Una versione carbonizzata dà un tono più caldo e scuro.",
           "facts": [
             {
@@ -5168,7 +5266,7 @@
             },
             {
               "k": "Fronte",
-              "v": "Bambù 13–18 mm, traversi annodati"
+              "v": "Bambù 20–30 mm, traversi annodati"
             },
             {
               "k": "Sommità",
@@ -5187,7 +5285,7 @@
             },
             {
               "k": "Fronte in bambù",
-              "v": "Ø 13–18 mm, traversi annodati"
+              "v": "Ø 20–30 mm, traversi annodati"
             },
             {
               "k": "Sommità",
@@ -5199,35 +5297,47 @@
             },
             {
               "k": "Misure",
-              "v": "L 45–165 cm × H 120–190 cm (5 misure)"
+              "v": "L 90–180 cm × H 90–180 cm (10 misure)"
             },
             {
               "k": "Per 40HC",
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Cinque misure standard, indicate come larghezza × altezza, in versione naturale o carbonizzata.",
+            "lead": "Dieci misure standard, indicate come larghezza × altezza, in versione naturale o carbonizzata.",
             "cols": [
               "Larghezza",
               "Altezza"
             ],
             "rows": [
               [
-                "45 cm",
+                "90 cm",
+                "90 cm"
+              ],
+              [
+                "120 cm",
+                "90 cm"
+              ],
+              [
+                "90 cm",
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5235,12 +5345,24 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "180 cm",
+                "120 cm"
+              ],
+              [
+                "90 cm",
                 "150 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Misure personalizzate su richiesta."
@@ -5250,10 +5372,10 @@
             "title": "Privacy in basso, luce in alto",
             "body": [
               {
-                "p": "Il nostro pannello recinzione in bambù con sommità a graticcio è costruito in un telaio in legno scuro. Il fronte principale è in bambù naturale da 13–18 mm, attraversato da traversi legati con nodi decorativi. Sopra vi è un graticcio aperto che lascia passare luce e scorci, così il pannello scherma all'altezza degli occhi senza chiudere il cielo. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
+                "p": "Il nostro pannello recinzione in bambù con sommità a graticcio è costruito in un telaio in legno scuro. Il fronte principale è in bambù naturale da 20–30 mm, attraversato da traversi legati con nodi decorativi. Sopra vi è un graticcio aperto che lascia passare luce e scorci, così il pannello scherma all'altezza degli occhi senza chiudere il cielo. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
               },
               {
-                "p": "Il contrasto tra il telaio scuro e il bambù chiaro dà al pannello un contorno nitido e rifinito. È adatto ai giardini in cui la recinzione fa parte del progetto e non è solo uno sfondo. Cinque misure standard vanno dallo stretto pannello da 45 × 120 cm all'alto schermo da 88 × 190 cm, con un'ampia opzione da 165 × 120 cm per confini bassi."
+                "p": "Il contrasto tra il telaio scuro e il bambù chiaro dà al pannello un contorno nitido e rifinito. È adatto ai giardini in cui la recinzione fa parte del progetto e non è solo uno sfondo. Dieci misure standard vanno da un pannello da 90 × 90 cm a uno schermo completo da 180 × 180 cm, con ampie opzioni da 165 × 120 e 180 × 120 cm per confini bassi."
               },
               {
                 "h3": "Naturale o carbonizzato"
@@ -5277,7 +5399,7 @@
           "faq": [
             {
               "q": "Quali misure sono disponibili?",
-              "a": "Cinque misure (larghezza × altezza): 45 × 120, 88 × 120, 165 × 120, 88 × 150 e 88 × 190 cm, in versione naturale o carbonizzata. Misure personalizzate su richiesta."
+              "a": "Dieci misure (larghezza × altezza): 90 × 90, 120 × 90, 90 × 120, 120 × 120, 165 × 120, 180 × 120, 90 × 150, 120 × 150, 180 × 150 e 180 × 180 cm, in versione naturale o carbonizzata. Misure personalizzate su richiesta."
             },
             {
               "q": "Qual è la differenza tra naturale e carbonizzato?",
@@ -5298,9 +5420,9 @@
           "metaTitle": "Pannello giapponese in bambù Misugaki — ingrosso",
           "cardDesc": "Canne orizzontali, listelli verticali, nodi di corda nera, su corte gambe.",
           "eyebrow": "Stile giapponese · Tradizionale",
-          "pill": "Telaio in legno · canne Ø 13–18 mm",
+          "pill": "Telaio in legno · canne Ø 20–30 mm",
           "lead": "Una tradizionale recinzione giapponese in bambù Misugaki: sottili canne orizzontali trattenute da listelli verticali legati con nodi di corda nera, in un telaio in legno scuro su corte gambe.",
-          "desc": "Il Misugaki è uno degli stili classici di recinzione giapponese in bambù. Lo realizziamo in un telaio in legno scuro con canne orizzontali da 13–18 mm, listelli verticali e nodi di corda nera, e posiamo il pannello su corte gambe, in cinque misure standard.",
+          "desc": "Il Misugaki è uno degli stili classici di recinzione giapponese in bambù. Lo realizziamo in un telaio in legno scuro con canne orizzontali da 20–30 mm, listelli verticali e nodi di corda nera, e posiamo il pannello su corte gambe, in cinque misure standard.",
           "facts": [
             {
               "k": "Stile",
@@ -5308,7 +5430,7 @@
             },
             {
               "k": "Canne",
-              "v": "Orizzontali, 13–18 mm"
+              "v": "Orizzontali, 20–30 mm"
             },
             {
               "k": "Dettaglio",
@@ -5327,7 +5449,7 @@
             },
             {
               "k": "Canne",
-              "v": "Orizzontali, Ø 13–18 mm"
+              "v": "Orizzontali, Ø 20–30 mm"
             },
             {
               "k": "Listelli",
@@ -5339,48 +5461,64 @@
             },
             {
               "k": "Misure",
-              "v": "L 45–165 cm × H 120–190 cm (5 misure)"
+              "v": "L 90–180 cm × H 60–150 cm gambe incluse (5 misure)"
             },
             {
               "k": "Per 40HC",
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Cinque misure standard, indicate come larghezza × altezza.",
+            "lead": "Cinque misure standard, indicate come larghezza × altezza gambe incluse.",
             "cols": [
               "Larghezza",
-              "Altezza"
+              "Altezza gambe incluse",
+              "Altezza gambe escluse",
+              "Gambe"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "60 cm",
+                "42 cm",
+                "2–3 × 15 cm"
               ],
               [
-                "88 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm",
+                "72 cm",
+                "3 × 18 cm"
               ],
               [
-                "165 cm",
-                "120 cm"
+                "120 cm",
+                "120 cm",
+                "100 cm",
+                "3 × 20 cm"
               ],
               [
-                "88 cm",
-                "150 cm"
+                "180 cm",
+                "120 cm",
+                "100 cm",
+                "4 × 20 cm"
               ],
               [
-                "88 cm",
-                "190 cm"
+                "120 cm",
+                "150 cm",
+                "130 cm",
+                "3 × 20 cm"
               ]
             ],
             "note": "Misure personalizzate su richiesta."
@@ -5390,10 +5528,10 @@
             "title": "Una classica recinzione giapponese, pronta da montare",
             "body": [
               {
-                "p": "Il Misugaki è uno stile tradizionale di recinzione giapponese in bambù, costruita con sottili canne poste in orizzontale e trattenute da listelli verticali. Il nostro pannello recinzione in bambù Misugaki segue questo schema: canne orizzontali da 13–18 mm, listelli verticali fissati con nodi di corda nera e un telaio in legno scuro che mette in risalto il chiaro bambù."
+                "p": "Il Misugaki è uno stile tradizionale di recinzione giapponese in bambù, costruita con sottili canne poste in orizzontale e trattenute da listelli verticali. Il nostro pannello recinzione in bambù Misugaki segue questo schema: canne orizzontali da 20–30 mm, listelli verticali fissati con nodi di corda nera e un telaio in legno scuro che mette in risalto il chiaro bambù."
               },
               {
-                "p": "Il pannello poggia su corte gambe, sollevando leggermente il bambù da terra. Cinque misure standard vanno da un pannello d'accento da 45 × 120 cm a uno schermo da 88 × 190 cm, con un'ampia opzione da 165 × 120 cm per tratte basse. Le linee orizzontali fanno apparire uno spazio più ampio e più calmo, ed è per questo che questo stile è così spesso usato per incorniciare giardini giapponesi, ingressi e sentieri dei giardini del tè."
+                "p": "Il pannello poggia su corte gambe da 15–20 cm, che sollevano il bambù da terra. Cinque misure standard vanno da un basso pannello di bordura da 90 × 60 cm a uno schermo da 120 × 150 cm, con un'ampia opzione da 180 × 120 cm per tratte più lunghe. Le linee orizzontali fanno apparire uno spazio più ampio e più calmo, ed è per questo che questo stile è così spesso usato per incorniciare giardini giapponesi, ingressi e sentieri dei giardini del tè."
               },
               {
                 "h3": "Applicazioni"
@@ -5421,7 +5559,7 @@
             },
             {
               "q": "Quali misure sono disponibili?",
-              "a": "Cinque misure (larghezza × altezza): 45 × 120, 88 × 120, 165 × 120, 88 × 150 e 88 × 190 cm. Misure personalizzate su richiesta."
+              "a": "Cinque misure (larghezza × altezza gambe incluse): 90 × 60, 90 × 90, 120 × 120, 180 × 120 e 120 × 150 cm. Le gambe sono lunghe 15–20 cm. Misure personalizzate su richiesta."
             },
             {
               "q": "Come si installa?",
@@ -5440,7 +5578,7 @@
           "eyebrow": "Pannello con telaio · Texture rustica",
           "pill": "Rami di bambù · telaio in legno",
           "lead": "Un pannello con telaio in legno riempito di fitti rami di bambù e attraversato da traversi di bambù legati con nodi neri — texture rustica in un telaio ordinato. Naturale o nero naturale.",
-          "desc": "Il pannello in rami porta la morbida texture da sterpaglia dei rami di bambù in un rigido telaio in legno. Traversi orizzontali di bambù con nodi neri tengono i rami in posizione, in rami naturali o nero naturale e in cinque misure standard.",
+          "desc": "Il pannello in rami porta la morbida texture da sterpaglia dei rami di bambù in un rigido telaio in legno. Traversi orizzontali di bambù con nodi neri tengono i rami in posizione, in rami naturali o nero naturale e in 13 misure standard.",
           "facts": [
             {
               "k": "Riempimento",
@@ -5479,35 +5617,43 @@
             },
             {
               "k": "Misure",
-              "v": "L 45–165 cm × H 120–190 cm (5 misure)"
+              "v": "L 45–180 cm × H 90–180 cm (13 misure)"
             },
             {
               "k": "Per 40HC",
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Cinque misure standard, indicate come larghezza × altezza, in entrambe le versioni.",
+            "lead": "Tredici misure standard, indicate come larghezza × altezza, in entrambe le versioni.",
             "cols": [
               "Larghezza",
               "Altezza"
             ],
             "rows": [
               [
-                "45 cm",
-                "120 cm"
+                "90 cm",
+                "90 cm"
               ],
               [
                 "88 cm",
+                "120 cm"
+              ],
+              [
+                "120 cm",
                 "120 cm"
               ],
               [
@@ -5515,12 +5661,40 @@
                 "120 cm"
               ],
               [
-                "88 cm",
+                "120 cm",
                 "150 cm"
               ],
               [
+                "180 cm",
+                "150 cm"
+              ],
+              [
+                "45 cm",
+                "160 cm"
+              ],
+              [
+                "60 cm",
+                "160 cm"
+              ],
+              [
+                "75 cm",
+                "160 cm"
+              ],
+              [
                 "88 cm",
-                "190 cm"
+                "180 cm"
+              ],
+              [
+                "120 cm",
+                "180 cm"
+              ],
+              [
+                "150 cm",
+                "180 cm"
+              ],
+              [
+                "180 cm",
+                "180 cm"
               ]
             ],
             "note": "Misure personalizzate su richiesta."
@@ -5533,7 +5707,7 @@
                 "p": "Il nostro pannello recinzione in rami di bambù è un telaio in legno riempito di fitti rami di bambù. Traversi orizzontali di bambù attraversano il fronte e sono legati con nodi neri, tenendo i rami in posizione e aggiungendo un dettaglio artigianale. Il riempimento scherma bene la vista, mentre i rami sottili mantengono una texture morbida e naturale. Come tutto il nostro bambù, è rinnovabile e prodotto senza pesticidi, formaldeide o colle tossiche."
               },
               {
-                "p": "Sono prodotte due versioni: rami naturali in un caldo tono paglierino e rami nero naturale per un pannello più scuro e scenografico. In entrambe il colore è quello del bambù stesso. Le due versioni condividono lo stesso telaio in legno, gli stessi traversi e le stesse cinque misure standard, quindi possono essere combinate in un unico ordine."
+                "p": "Sono prodotte due versioni: rami naturali in un caldo tono paglierino e rami nero naturale per un pannello più scuro e scenografico. In entrambe il colore è quello del bambù stesso. Le due versioni condividono lo stesso telaio in abete cinese con finitura carbonizzata, gli stessi traversi e le stesse 13 misure standard, quindi possono essere combinate in un unico ordine."
               },
               {
                 "h3": "Applicazioni"
@@ -5557,7 +5731,7 @@
           "faq": [
             {
               "q": "Quali misure sono disponibili?",
-              "a": "Cinque misure (larghezza × altezza): 45 × 120, 88 × 120, 165 × 120, 88 × 150 e 88 × 190 cm, in rami naturali o nero naturale. La misura da 165 × 120 cm è adatta a confini bassi. Misure personalizzate su richiesta."
+              "a": "Tredici misure (larghezza × altezza): 90 × 90, 88 × 120, 120 × 120, 165 × 120, 120 × 150, 180 × 150, 45 × 160, 60 × 160, 75 × 160, 88 × 180, 120 × 180, 150 × 180 e 180 × 180 cm, in rami naturali o nero naturale. La misura da 165 × 120 cm è adatta a confini bassi. Misure personalizzate su richiesta."
             },
             {
               "q": "La versione nera è verniciata?",
@@ -5579,7 +5753,7 @@
           "cardDesc": "Stretta recinzione giapponese a manica con alto montante e sommità curva a graticcio.",
           "eyebrow": "Stile giapponese · Schermo d'accento",
           "pill": "Bambù giallo naturale · spessore 90 mm",
-          "lead": "Una recinzione giapponese a manica: uno stretto pannello di bambù con alto montante, sommità curva a graticcio e canne verticali nella parte bassa. Quattro misure da 45 × 120 a 90 × 170 cm.",
+          "lead": "Una recinzione giapponese a manica: uno stretto pannello di bambù con alto montante, sommità curva a graticcio e canne verticali nella parte bassa. Cinque misure da 45 × 120 a 90 × 170 cm.",
           "desc": "Sode-gaki significa «recinzione a manica» — un breve schermo decorativo che si estende da un muro, un cancello o l'angolo di un edificio. La nostra è in bambù giallo naturale con alto montante di bambù, sommità curva a graticcio e canne verticali, spessore 90 mm.",
           "facts": [
             {
@@ -5611,7 +5785,7 @@
             },
             {
               "k": "Misure",
-              "v": "4 misure, L 45–90 cm × H 120–170 cm"
+              "v": "5 misure, L 45–90 cm × H 120–170 cm"
             },
             {
               "k": "Spessore",
@@ -5626,17 +5800,21 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Quattro misure standard, indicate come larghezza × altezza, con le dimensioni imballate.",
+            "lead": "Cinque misure standard, indicate come larghezza × altezza, con le dimensioni imballate.",
             "cols": [
               "Larghezza × altezza (in)",
               "Larghezza × altezza (cm)",
@@ -5663,6 +5841,12 @@
                 "72 × 172 cm · T 95 mm"
               ],
               [
+                "30 × 68 in",
+                "75 × 170 cm",
+                "90 mm",
+                "77 × 172 cm · T 95 mm"
+              ],
+              [
                 "36 × 68 in",
                 "90 × 170 cm",
                 "90 mm",
@@ -5679,7 +5863,7 @@
                 "p": "Nei giardini giapponesi, un sode-gaki o recinzione a manica è un breve schermo che sporge da un edificio, da un muro o da un cancello, come la manica di un kimono. Non racchiude uno spazio; incornicia una vista, nasconde qualcosa di funzionale o dà a un gruppo di piante uno sfondo."
               },
               {
-                "p": "La nostra recinzione a manica in bambù Sode-gaki è realizzata in bambù giallo naturale. Un alto montante di bambù forma un lato, una sommità curva a graticcio si allontana da esso e canne verticali riempiono il pannello sottostante. Il pannello ha 90 mm di spessore ed è disponibile in quattro misure, dal compatto 45 × 120 cm (18 × 48 in) a 90 × 170 cm (36 × 68 in). Come tutto il nostro bambù, è rinnovabile e prodotta senza pesticidi, formaldeide o colle tossiche."
+                "p": "La nostra recinzione a manica in bambù Sode-gaki è realizzata in bambù giallo naturale. Un alto montante di bambù forma un lato, una sommità curva a graticcio si allontana da esso e canne verticali riempiono il pannello sottostante. Il pannello ha 90 mm di spessore ed è disponibile in cinque misure, dal compatto 45 × 120 cm (18 × 48 in) a 90 × 170 cm (36 × 68 in). Come tutto il nostro bambù, è rinnovabile e prodotta senza pesticidi, formaldeide o colle tossiche."
               },
               {
                 "h3": "Applicazioni"
@@ -5707,11 +5891,11 @@
             },
             {
               "q": "Quali misure sono disponibili?",
-              "a": "Quattro misure (larghezza × altezza): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm) e 36 × 68 in (90 × 170 cm), tutte con spessore 90 mm."
+              "a": "Cinque misure (larghezza × altezza): 18 × 48 in (45 × 120 cm), 24 × 68 in (60 × 170 cm), 28 × 68 in (70 × 170 cm), 30 × 68 in (75 × 170 cm) e 36 × 68 in (90 × 170 cm), tutte con spessore 90 mm."
             },
             {
               "q": "Quali sono le dimensioni imballate?",
-              "a": "Rispettivamente 47 × 122, 62 × 172, 72 × 172 e 92 × 172 cm, ciascuna con spessore 95 mm, utili per la pianificazione di cartoni e container."
+              "a": "Rispettivamente 47 × 122, 62 × 172, 72 × 172, 77 × 172 e 92 × 172 cm, ciascuna con spessore 95 mm, utili per la pianificazione di cartoni e container."
             },
             {
               "q": "Come si installa?",
@@ -5725,8 +5909,8 @@
           "cardDesc": "Recinzione giapponese ad ala: corrente superiore curvo su losanghe aperte di bambù spaccato.",
           "eyebrow": "Stile giapponese · Graticcio aperto",
           "pill": "Bambù giallo naturale · spessore 90 mm",
-          "lead": "Una recinzione giapponese ad ala con montante di bambù, ampio corrente superiore curvo e graticcio aperto a losanghe di bambù spaccato. Sei misure da 60 × 60 a 200 × 90 cm.",
-          "desc": "Il Koetsu-gaki è uno stile giapponese di recinzione in bambù noto per la sommità curva e il graticcio aperto a losanghe. La nostra è in bambù giallo naturale con un montante di bambù a un'estremità, spessore 90 mm, in sei misure da un basso accento da 60 × 60 cm a un'ala da 180 × 120 cm.",
+          "lead": "Una recinzione giapponese ad ala con montante di bambù, ampio corrente superiore curvo e graticcio aperto a losanghe di bambù spaccato. Cinque misure da 60 × 60 a 180 × 118 cm.",
+          "desc": "Il Koetsu-gaki è uno stile giapponese di recinzione in bambù noto per la sommità curva e il graticcio aperto a losanghe. La nostra è in bambù giallo naturale con un montante di bambù a un'estremità, spessore 90 mm, in cinque misure da un basso accento da 60 × 60 cm a un'ala da 180 × 118 cm.",
           "facts": [
             {
               "k": "Stile",
@@ -5742,7 +5926,7 @@
             },
             {
               "k": "Misure",
-              "v": "da 24 × 24 in a 79 × 36 in"
+              "v": "da 24 × 24 in a 72 × 46 in"
             }
           ],
           "why": "È l'elemento più aperto e scultoreo della gamma: incornicia e divide senza nascondere, così le piantumazioni restano visibili attraverso il graticcio. Sceglietela per accenti bassi ed elementi decorativi del giardino più che per la privacy.",
@@ -5757,7 +5941,7 @@
             },
             {
               "k": "Misure",
-              "v": "6 misure, L 60–200 cm × H 60–120 cm"
+              "v": "5 misure, L 60–180 cm × H 60–118 cm"
             },
             {
               "k": "Spessore",
@@ -5772,17 +5956,21 @@
               "v": "Su richiesta"
             },
             {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shanghai, Cina"
             }
           ],
           "sizes": {
             "title": "Misure standard",
-            "lead": "Sei misure standard, indicate come larghezza × altezza.",
+            "lead": "Cinque misure standard, indicate come larghezza × altezza.",
             "cols": [
               "Larghezza × altezza (in)",
               "Larghezza × altezza (cm)",
@@ -5795,8 +5983,8 @@
                 "90 mm"
               ],
               [
-                "38 × 36 in",
-                "90 × 90 cm",
+                "36 × 36 in",
+                "90 × 91 cm",
                 "90 mm"
               ],
               [
@@ -5810,13 +5998,8 @@
                 "90 mm"
               ],
               [
-                "72 × 48 in",
-                "180 × 120 cm",
-                "90 mm"
-              ],
-              [
-                "79 × 36 in",
-                "200 × 90 cm",
+                "72 × 46 in",
+                "180 × 118 cm",
                 "90 mm"
               ]
             ],
@@ -5830,7 +6013,7 @@
                 "p": "Il Koetsu-gaki è uno stile tradizionale di recinzione giapponese in bambù che prende il nome dal tempio Koetsu-ji di Kyoto. La sua caratteristica è un lungo corrente superiore che scende curvando da un montante, sopra un graticcio aperto di bambù incrociato. È una recinzione da guardare e da guardare attraverso, non uno schermo dietro cui nascondersi."
               },
               {
-                "p": "La nostra recinzione ad ala in bambù Koetsu-gaki è realizzata in bambù giallo naturale. Un montante di bambù ancora un'estremità, il corrente superiore curvo si allontana da esso e il bambù spaccato forma sotto un graticcio aperto a losanghe. Il pannello ha 90 mm di spessore ed è disponibile in sei misure, da un accento da 60 × 60 cm (24 × 24 in) a una tratta bassa da 200 × 90 cm (79 × 36 in)."
+                "p": "La nostra recinzione ad ala in bambù Koetsu-gaki è realizzata in bambù giallo naturale. Un montante di bambù ancora un'estremità, il corrente superiore curvo si allontana da esso e il bambù spaccato forma sotto un graticcio aperto a losanghe. Il pannello ha 90 mm di spessore ed è disponibile in cinque misure, da un accento da 60 × 60 cm (24 × 24 in) a un'ala da 180 × 118 cm (72 × 46 in)."
               },
               {
                 "h3": "Applicazioni"
@@ -5858,7 +6041,7 @@
             },
             {
               "q": "Quali misure sono disponibili?",
-              "a": "Sei misure (larghezza × altezza): 24 × 24 in (60 × 60 cm), 38 × 36 in (90 × 90 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm), 72 × 48 in (180 × 120 cm) e 79 × 36 in (200 × 90 cm), tutte con spessore 90 mm."
+              "a": "Cinque misure (larghezza × altezza): 24 × 24 in (60 × 60 cm), 36 × 36 in (90 × 91 cm), 48 × 40 in (120 × 100 cm), 60 × 43 in (150 × 108 cm) e 72 × 46 in (180 × 118 cm), tutte con spessore 90 mm."
             },
             {
               "q": "Come viene imballata?",
@@ -5923,12 +6106,20 @@
               "v": "Schiuma plastica + pallet"
             },
             {
+              "k": "Disponibile anche in rotolo",
+              "v": "H 1,0 · 1,5 · 1,8 · 2,0 m × L 1,8 o 3,0 m"
+            },
+            {
+              "k": "Tempi di consegna",
+              "v": "Campioni 5–10 giorni · 15–30 giorni per 40HC"
+            },
+            {
               "k": "MOQ e OEM",
-              "v": "Negoziabili · private label benvenuto"
+              "v": "1 × 20GP o 40HQ · prodotti combinabili · private label benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, Cina"
+              "v": "Shenzhen, Cina"
             }
           ],
           "sizes": {

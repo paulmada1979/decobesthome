@@ -9,6 +9,7 @@
   "nav": {
     "home": "Home",
     "about": "Chi siamo",
+    "factory": "Fabbrica",
     "products": "Prodotti",
     "journal": "Blog",
     "inspiration": "Ispirazione",
@@ -1900,7 +1901,8 @@
         "lead": "Sfogli la gamma in giardini e interni reali — tocchi una foto per aprire la pagina del prodotto.",
         "prev": "Precedente",
         "next": "Successivo"
-      }
+      },
+      "factoryLink": "Scopri come viene prodotto nella nostra fabbrica"
     },
     "reed": {
       "shared": {
@@ -6386,7 +6388,8 @@
           "t": "Consegna globale",
           "d": "Esportazione e logistica affidabili mantengono il Suo ordine in movimento e nei tempi previsti."
         }
-      }
+      },
+      "factoryCta": "Scopri la nostra fabbrica"
     },
     "cta": {
       "eyebrow": "Lavori con noi",
@@ -8669,5 +8672,304 @@
     "coverCaption": "Catalogo all'ingrosso 2026",
     "coverMeta": "PDF · 21 pagine",
     "navBrochure": "Brochure"
+  },
+  "factory": {
+    "meta": {
+      "title": "La nostra fabbrica di arelle in bambù in Cina",
+      "description": "Dentro la fabbrica BestHome di arelle in bambù nell'Anhui: lavorazione a mano dal 2017, circa 300 × 40HC l'anno, umidità sotto il 15% e ogni lotto controllato."
+    },
+    "hero": {
+      "crumb": "La nostra fabbrica",
+      "eyebrow": "Fabbrica di recinzioni in bambù · Anhui, Cina",
+      "title": "Dove nascono le Sue recinzioni in bambù.",
+      "lead": "Foto reali della nostra produzione nell'Anhui: dal bambù grezzo nel piazzale al container 40HC caricato. Nessuna immagine di repertorio: è così che viene realizzato il Suo ordine.",
+      "imageAlt": "Cataste di arelle in bambù nero a mezza canna nel magazzino della fabbrica"
+    },
+    "intro": {
+      "eyebrow": "Chi realizza la Sua recinzione",
+      "title": "Un ufficio export a Xiamen e una fabbrica di arelle in bambù nell'Anhui.",
+      "p1": "La nostra produzione di recinzioni in bambù è nata nel 2017 a Yuting Town, vicino a Huangshan, nell'Anhui: nel cuore delle foreste di bambù, a due passi dai villaggi dove le canne vengono coltivate e tagliate. Nel 2020 abbiamo aperto il nostro ufficio export, Xiamen BestHome, che segue vendite, documentazione e spedizioni per i clienti esteri.",
+      "p2": "Oggi ai laboratori di Huangshan si affiancano alcuni laboratori partner in altre zone dell'Anhui e nel Guangdong, dove crescono il bambù Tonkin e il bambù spaccato. Pianifichiamo ogni ordine, definiamo le specifiche e controlliamo la merce di persona prima che venga caricata in container.",
+      "p3": "Gran parte del lavoro si fa ancora a mano. Gli operai del posto selezionano, forano e legano con il filo le canne una per una: è questo che mantiene un'arella in bambù naturale dritta, compatta e uniforme."
+    },
+    "stats": {
+      "since": "Produciamo recinzioni in bambù per l'export",
+      "area": "m² di laboratori e magazzino, più un piazzale del bambù di 2.500 m²",
+      "team": "Persone tra produzione, controllo qualità e ufficio export",
+      "containers": "Container 40HC spediti ogni anno"
+    },
+    "story": {
+      "eyebrow": "Come è cominciato",
+      "title": "Dalla pietra naturale al bambù naturale.",
+      "p1": "Prima del bambù, la nostra fondatrice Mindy Dong ha esportato per anni pietra naturale. Nei viaggi in Europa e negli Stati Uniti vedeva clienti sempre più attenti all'origine dei prodotti e al loro impatto sull'ambiente, e vedeva con i propri occhi cosa fa una cava a una montagna.",
+      "p2": "Durante un viaggio ad Anji, nello Zhejiang, la regione del bambù più nota della Cina, ha conosciuto un produttore di recinzioni in bambù. Insieme, nel 2017, hanno avviato il laboratorio di Huangshan: lui guida la produzione, Mindy segue l'export da Xiamen. Il bambù ricresce in pochi anni, non va ripiantato e si taglia a mano: un materiale migliore su cui costruire un'azienda.",
+      "imageAlt": "Arelle in bambù naturale stoccate nel magazzino della fabbrica"
+    },
+    "process": {
+      "eyebrow": "Passo dopo passo",
+      "title": "Come nasce un'arella in bambù.",
+      "lead": "Dieci fasi, fotografate nei nostri laboratori. La maggior parte viene svolta a mano.",
+      "steps": [
+        {
+          "t": "Bambù grezzo, tagliato d'inverno",
+          "d": "Le canne vengono raccolte a 4–6 anni di età, soprattutto da dicembre a febbraio. In inverno la canna contiene meno zuccheri e acqua, quindi il legno è più denso e molto meno appetibile per gli insetti. Il bambù bianco proviene da Anhui, Zhejiang e Jiangxi; il bambù nero naturale dalla regione dello Yangtze; il bambù Tonkin e quello spaccato dal Guangdong.",
+          "alt": "Pali di bambù Moso appena tagliati accatastati nel piazzale della fabbrica"
+        },
+        {
+          "t": "Selezione per diametro",
+          "d": "Ogni canna viene selezionata a mano per classe di diametro e tagliata a misura. È questo che dà al rotolo un aspetto uniforme: un rotolo, una classe, per esempio 10–15, 15–20 o 20–25 mm.",
+          "alt": "Operai che selezionano le canne di bambù per diametro nel laboratorio"
+        },
+        {
+          "t": "Bollitura contro insetti e muffa",
+          "d": "Le canne vengono bollite per 15–30 minuti in una vasca d'acqua di 7 metri con un po' di perossido di idrogeno e alcali. Così si eliminano uova e spore di muffa e si rimuovono gli zuccheri che le attirano. Non si usano pesticidi.",
+          "alt": "Pali di bambù dopo la bollitura e lo sgrassaggio, con il vapore che sale dalla vasca"
+        },
+        {
+          "t": "Essiccazione al sole e all'aria",
+          "d": "Dopo la bollitura le canne asciugano all'aria aperta. Il sole trasforma il bambù verde nel suo caldo giallo naturale; un'essiccazione lenta mantiene le canne flessibili ed evita le crepe.",
+          "alt": "Canne di bambù bollite che asciugano al sole fuori dal laboratorio"
+        },
+        {
+          "t": "Camera di essiccazione",
+          "d": "Le canne passano poi in una camera di essiccazione riscaldata a bassa temperatura, 30–40 °C, che le asciuga in modo uniforme dentro e fuori. Prima della spedizione le nostre arelle in bambù hanno un'umidità inferiore al 15%: il valore più importante contro la muffa nel container.",
+          "alt": "Arelle in bambù accatastate davanti alla camera di essiccazione"
+        },
+        {
+          "t": "Carbonizzazione (per le arelle carbonizzate)",
+          "d": "Per il bambù carbonizzato, le canne vengono riscaldate in un forno chiuso, senza ossigeno, a circa 380–400 °C per 3–4 ore. Il colore diventa da cammello a marrone scuro in tutto lo spessore, senza vernici né mordenti, e la canna diventa più dura e meno appetibile per gli insetti.",
+          "alt": "Canne di bambù caricate nel forno di carbonizzazione"
+        },
+        {
+          "t": "Foratura",
+          "d": "Ogni canna viene forata in punti fissi, così i fili restano allineati su tutto il rotolo. Le arelle a mezza canna vengono spaccate e forate allo stesso modo.",
+          "alt": "Un operaio che fora canne di bambù a mezza canna"
+        },
+        {
+          "t": "Legatura a mano",
+          "d": "Su lunghi banchi, gli operai infilano le canne su filo zincato (Ø 1.6 mm), con 3 fili fino a 1.0 m di altezza e 4 oltre, e serrano bene ogni canna contro la successiva.",
+          "alt": "Operai che legano con il filo arelle in bambù naturale su lunghi banchi"
+        },
+        {
+          "t": "Imballaggio",
+          "d": "Ogni rotolo viene controllato, arrotolato ben stretto e imballato come serve a Lei: sacco in rafia stampato, sacco con finestra e la Sua scheda a colori, oppure senza sacco con estremità avvolte nel film e la Sua etichetta.",
+          "alt": "Arelle in bambù imballate in sacchi bianchi di rafia stampati"
+        },
+        {
+          "t": "Carico del container",
+          "d": "Carichiamo in fabbrica e il container raggiunge Shanghai su camion (frangivista Tonkin: Shenzhen). In un unico container si possono combinare prodotti diversi.",
+          "alt": "Operai che caricano arelle in bambù imballate in un container"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Controllo qualità",
+      "title": "Cosa controlliamo prima di caricare ogni container.",
+      "lead": "Il nostro team di controllo qualità verifica ogni lotto rispetto al Suo ordine prima del carico.",
+      "items": [
+        {
+          "t": "Misure",
+          "d": "Lunghezza e altezza di ogni rotolo o pannello rispetto al Suo ordine."
+        },
+        {
+          "t": "Diametro delle canne",
+          "d": "Misurato con calibro o metro su rotoli campione, perché la classe corrisponda a quella ordinata."
+        },
+        {
+          "t": "Umidità",
+          "d": "Controllo con igrometro: sotto il 15% prima del carico, così nulla ammuffisce nel container."
+        },
+        {
+          "t": "Peso",
+          "d": "I rotoli campione vengono pesati e confrontati con il peso standard per quella misura."
+        },
+        {
+          "t": "Filo",
+          "d": "Niente ruggine, fili dritti e ben tesi, il numero di fili corretto per l'altezza."
+        },
+        {
+          "t": "Aspetto",
+          "d": "Nessun annerimento, muffa o fori di insetti; colore uniforme su tutto il rotolo."
+        }
+      ],
+      "photos": [
+        "Misurazione del diametro della canna: 24.5 mm",
+        "Misurazione di canne nere a mezza canna",
+        "Igrometro: 8%",
+        "Controllo di un'arella naturale srotolata"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Capacità produttiva",
+      "title": "Produzione e tempi di consegna.",
+      "lead": "Dati indicativi della fabbrica. L'alta stagione va da inizio settembre a fine giugno.",
+      "cols": [
+        "Prodotto",
+        "Al mese",
+        "All'anno"
+      ],
+      "rows": [
+        [
+          "Arelle in bambù",
+          "≈ 10–15 × 40HC (≈ 21.000–33.000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Pali di bambù Moso",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Pannelli in bambù",
+          "≈ 1 × 40HC (≈ 3.500 pz)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bordure in bambù",
+          "≈ 1 × 40HC (≈ 2.700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Grigliato in bambù estensibile",
+          "su ordinazione",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Campioni",
+          "v": "5–10 giorni"
+        },
+        {
+          "k": "Produzione",
+          "v": "15–30 giorni per 40HC"
+        },
+        {
+          "k": "MOQ",
+          "v": "1 × 20GP o 40HQ · prodotti combinabili, nessun minimo per articolo"
+        },
+        {
+          "k": "Porto di carico",
+          "v": "Shanghai (frangivista Tonkin: Shenzhen)"
+        },
+        {
+          "k": "Altezze delle arelle",
+          "v": "Da 0.9 m fino a 2.5 m"
+        },
+        {
+          "k": "Colori",
+          "v": "Naturale, nero naturale, carbonizzato; altri colori tinti su richiesta"
+        },
+        {
+          "k": "Private label",
+          "v": "Le Sue etichette, i Suoi codici a barre e le Sue schede a colori: prezzo migliore da 500 pz per misura"
+        },
+        {
+          "k": "Documenti di esportazione",
+          "v": "Certificato di origine, certificati di fumigazione e fitosanitari, certificato di origine RCEP ove applicabile"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "Dove spediamo",
+      "title": "Importatori e commercio di giardinaggio in Europa, USA, Medio Oriente e Giappone.",
+      "lead": "I nostri clienti sono importatori, distributori, grossisti, garden center e rivenditori online.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europa"
+        },
+        {
+          "n": "30",
+          "l": "USA"
+        },
+        {
+          "n": "10",
+          "l": "Medio Oriente"
+        },
+        {
+          "n": "10",
+          "l": "Giappone"
+        }
+      ],
+      "note": "Quota delle spedizioni annuali, arrotondata. Gli ordini più piccoli in Europa possono passare attraverso il nostro partner europeo."
+    },
+    "green": {
+      "eyebrow": "Sostenibilità",
+      "title": "Un prodotto naturale, realizzato in modo naturale.",
+      "items": [
+        {
+          "t": "Crescita rapida, ricresce da sé",
+          "d": "Il bambù si taglia a 4–6 anni e ricresce dalle stesse radici. La raccolta invernale mantiene sana la foresta e dà i germogli migliori in primavera."
+        },
+        {
+          "t": "Nessun prodotto chimico sulla canna",
+          "d": "Niente pesticidi, niente vernici. Il colore carbonizzato nasce dal calore; il nero naturale è il colore proprio della canna."
+        },
+        {
+          "t": "Acqua depurata e riutilizzata",
+          "d": "L'acqua delle vasche di bollitura viene filtrata e depurata, poi usata per irrigare i campi della zona."
+        },
+        {
+          "t": "Gli scarti diventano combustibile",
+          "d": "Gli scarti di bambù vengono pressati in pellet di biomassa e bruciati come combustibile, anche nel forno di carbonizzazione."
+        },
+        {
+          "t": "Lavoro nei villaggi locali",
+          "d": "Le recinzioni nascono direttamente nei villaggi del bambù, per mano di operai del posto che conoscono il materiale."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Altro dalla fabbrica",
+      "title": "Tra laboratori e magazzino.",
+      "labels": [
+        "Pali di bambù bianco nel piazzale",
+        "Legatura delle arelle",
+        "Arelle in bambù nero naturale a magazzino",
+        "Rotoli di bordura in bambù",
+        "Pali di bambù Moso",
+        "Arelle naturali e nere srotolate",
+        "Rotoli imballati senza sacco, estremità avvolte nel film",
+        "Frangivista in bambù Tonkin caricati in un container"
+      ]
+    },
+    "links": {
+      "eyebrow": "Prodotti qui",
+      "title": "I prodotti di questa fabbrica."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Le domande dei buyer sulla nostra fabbrica.",
+      "items": [
+        {
+          "q": "Siete una fabbrica o una società commerciale?",
+          "a": "A dirla tutta, entrambe le cose. Xiamen BestHome è la società di esportazione; i laboratori di recinzioni in bambù di Huangshan, nell'Anhui, sono stati avviati nel 2017 dalla nostra fondatrice insieme a un produttore di recinzioni in bambù, che guida la produzione. Per alcuni prodotti lavoriamo anche con alcuni laboratori partner nell'Anhui e nel Guangdong. Definiamo noi le specifiche e controlliamo personalmente ogni lotto."
+        },
+        {
+          "q": "Quanto tempo richiede un ordine?",
+          "a": "I campioni richiedono 5–10 giorni. La produzione richiede circa 15–30 giorni per container 40HC, a seconda del prodotto e della stagione. L'alta stagione va da settembre a giugno, quindi conviene pianificare per tempo gli ordini per la primavera."
+        },
+        {
+          "q": "Qual è l'ordine minimo?",
+          "a": "Un container 20GP o 40HQ. In un unico container può combinare prodotti e misure diversi, senza minimo per articolo."
+        },
+        {
+          "q": "Potete imballare con il mio marchio?",
+          "a": "Sì: sacchi stampati, schede a colori, cartellini, etichette e codici a barre. È possibile con qualsiasi quantitativo, ma il prezzo unitario è migliore da circa 500 pezzi per misura."
+        },
+        {
+          "q": "Come evitate la muffa nel container?",
+          "a": "Bollitura, essiccazione al sole e camera di essiccazione portano il bambù sotto il 15% di umidità, che verifichiamo con un igrometro prima del carico. I rotoli vengono imballati solo quando sono completamente asciutti."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Ordini diretti dalla fabbrica",
+      "title": "Pianifichi con noi il Suo prossimo container.",
+      "lead": "Ci indichi prodotti, misure e imballaggio di cui ha bisogno: Le risponderemo con un prezzo e una data di produzione.",
+      "ctaQuote": "Richieda un preventivo",
+      "ctaContact": "Contattaci"
+    }
   }
 }

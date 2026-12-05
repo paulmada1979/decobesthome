@@ -9,6 +9,7 @@
   "nav": {
     "home": "Home",
     "about": "Over ons",
+    "factory": "Fabriek",
     "products": "Producten",
     "journal": "Blog",
     "inspiration": "Inspiratie",
@@ -1908,7 +1909,8 @@
         "lead": "Blader door het assortiment in echte tuinen en interieurs — klik op een foto om die productpagina te openen.",
         "prev": "Vorige",
         "next": "Volgende"
-      }
+      },
+      "factoryLink": "Bekijk hoe het in onze fabriek gemaakt wordt"
     },
     "reed": {
       "shared": {
@@ -6394,7 +6396,8 @@
           "t": "Wereldwijde levering",
           "d": "Betrouwbare export en logistiek houden uw bestelling in beweging en op schema."
         }
-      }
+      },
+      "factoryCta": "Kijk in onze fabriek"
     },
     "cta": {
       "eyebrow": "Werk met ons samen",
@@ -8677,5 +8680,304 @@
     "coverCaption": "Groothandelscatalogus 2026",
     "coverMeta": "PDF · 21 pagina's",
     "navBrochure": "Brochure"
+  },
+  "factory": {
+    "meta": {
+      "title": "Onze bamboe schutting fabriek in China — productie en QC",
+      "description": "BestHome-fabriek in Anhui, China: handgemaakte bamboe schuttingrollen sinds 2017, ca. 300 × 40HC per jaar, vocht onder 15%, elke partij gekeurd voor het laden."
+    },
+    "hero": {
+      "crumb": "Onze fabriek",
+      "eyebrow": "Bamboe schutting fabriek · Anhui, China",
+      "title": "Hier wordt uw bamboe schutting gemaakt.",
+      "lead": "Echte foto's uit onze productie in Anhui: van ruw bamboe op het terrein tot een geladen 40HC-container. Geen stockfoto's — zo wordt uw order gemaakt.",
+      "imageAlt": "Stapels halfronde zwarte bamboe schuttingrollen in het fabrieksmagazijn"
+    },
+    "intro": {
+      "eyebrow": "Wie uw schutting maakt",
+      "title": "Een exportkantoor in Xiamen en een bamboe schutting fabriek in Anhui.",
+      "p1": "Onze productie van bamboe schuttingen begon in 2017 in Yuting Town bij Huangshan, Anhui — midden in de bamboebossen, dicht bij de dorpen waar de stokken groeien en worden gekapt. In 2020 openden wij ons exportkantoor, Xiamen BestHome, voor verkoop, documenten en verscheping voor buitenlandse afnemers.",
+      "p2": "Inmiddels werken de werkplaatsen in Huangshan samen met enkele partnerwerkplaatsen elders in Anhui en in Guangdong, waar Tonkin- en gespleten bamboe groeit. Wij plannen elke order, leggen de specificatie vast en controleren de goederen zelf voordat er iets in een container gaat.",
+      "p3": "Het meeste werk gebeurt nog steeds met de hand. Lokale medewerkers sorteren, boren en binden de stokken een voor een — zo blijft een naturel bamboe schutting recht, strak en egaal."
+    },
+    "stats": {
+      "since": "Bamboe schuttingen voor de export",
+      "area": "m² aan werkplaatsen en magazijn, plus een bamboeterrein van 2.500 m²",
+      "team": "Medewerkers in productie, QC en op het exportkantoor",
+      "containers": "40HC-containers per jaar verscheept"
+    },
+    "story": {
+      "eyebrow": "Hoe het begon",
+      "title": "Van natuursteen naar natuurlijk bamboe.",
+      "p1": "Voordat zij met bamboe begon, exporteerde onze oprichter Mindy Dong jarenlang natuursteen. Op reizen naar Europa en de VS merkte zij dat afnemers steeds vaker vroegen waar producten vandaan komen en wat ze met het milieu doen — en zij zag wat een steengroeve met een berg doet.",
+      "p2": "Tijdens een reis naar Anji in Zhejiang, de bekendste bamboeregio van China, ontmoette zij een maker van bamboe schuttingen. Samen zetten zij in 2017 de werkplaats in Huangshan op: hij leidt de productie, Mindy leidt de export vanuit Xiamen. Bamboe groeit in een paar jaar terug, hoeft niet opnieuw te worden aangeplant en wordt met de hand gekapt — een beter materiaal om een bedrijf op te bouwen.",
+      "imageAlt": "Naturel bamboe schuttingrollen opgeslagen in het fabrieksmagazijn"
+    },
+    "process": {
+      "eyebrow": "Stap voor stap",
+      "title": "Zo wordt een bamboe schuttingrol gemaakt.",
+      "lead": "Tien stappen, gefotografeerd in onze eigen werkplaatsen. De meeste gebeuren met de hand.",
+      "steps": [
+        {
+          "t": "Ruw bamboe, gekapt in de winter",
+          "d": "De stokken worden geoogst op een leeftijd van 4–6 jaar, vooral van december tot februari. In de winter bevat de stok minder suiker en water, waardoor het hout dichter is en veel minder aantrekkelijk voor insecten. Wit bamboe komt uit Anhui, Zhejiang en Jiangxi; van nature zwart bamboe uit het Yangtze-gebied; Tonkin- en gespleten bamboe uit Guangdong.",
+          "alt": "Vers gekapte moso-bamboepalen gestapeld op het fabrieksterrein"
+        },
+        {
+          "t": "Sorteren op diameter",
+          "d": "Elke stok wordt met de hand op diameter gesorteerd en op lengte gezaagd. Dat geeft een rol zijn egale uitstraling: één rol, één sortering — bijvoorbeeld 10–15, 15–20 of 20–25 mm.",
+          "alt": "Medewerkers sorteren bamboestokken op diameter in de werkplaats"
+        },
+        {
+          "t": "Koken tegen insecten en schimmel",
+          "d": "De stokken worden 15–30 minuten gekookt in een waterbak van 7 meter met een beetje waterstofperoxide en loog. Dat doodt eitjes en schimmelsporen en verwijdert de suikers die ze aantrekken. Er worden geen pesticiden gebruikt.",
+          "alt": "Bamboepalen na het koken en ontvetten, met stoom boven de bak"
+        },
+        {
+          "t": "Drogen in zon en wind",
+          "d": "Na het koken drogen de stokken in de buitenlucht. De zon kleurt het groene bamboe warm naturel geel; langzaam drogen houdt de stokken soepel en voorkomt scheuren.",
+          "alt": "Gekookte bamboestokken drogen in de zon buiten de werkplaats"
+        },
+        {
+          "t": "Droogkamer",
+          "d": "Daarna gaan de stokken een verwarmde droogkamer in, op een lage 30–40 °C, zodat ze van binnen en buiten gelijkmatig drogen. Voor verscheping zit onze bamboe schutting onder 15% vocht — het belangrijkste getal tegen schimmel in de container.",
+          "alt": "Bamboe schuttingrollen gestapeld voor de droogkamer"
+        },
+        {
+          "t": "Carboniseren (voor gecarboniseerde schutting)",
+          "d": "Voor gecarboniseerd bamboe worden de stokken 3–4 uur zonder zuurstof verhit in een gesloten oven, op ca. 380–400 °C. Daardoor kleurt het bamboe door en door camel tot donkerbruin — zonder verf of beits — en wordt de stok harder en minder aantrekkelijk voor insecten.",
+          "alt": "Bamboestokken worden in de carbonisatieoven geladen"
+        },
+        {
+          "t": "Boren",
+          "d": "Elke stok wordt op vaste posities geboord, zodat de draden over de hele rol op één lijn liggen. Halfronde schutting wordt op dezelfde manier gespleten en geboord.",
+          "alt": "Een medewerker boort halfronde bamboestokken"
+        },
+        {
+          "t": "Met de hand binden",
+          "d": "Medewerkers rijgen de stokken op lange tafels op gegalvaniseerd draad (Ø 1,6 mm) — 3 draden tot 1,0 m hoogte, 4 daarboven — en trekken elke stok strak tegen de volgende.",
+          "alt": "Medewerkers binden naturel bamboe schuttingrollen op lange tafels"
+        },
+        {
+          "t": "Verpakken",
+          "d": "Elke rol wordt gecontroleerd, strak opgerold en verpakt zoals u wilt: bedrukte geweven zak, zak met venster en uw kleurenkaart, of zonder zak met in folie gewikkelde uiteinden en uw etiket.",
+          "alt": "Bamboe schuttingrollen verpakt in witte bedrukte geweven zakken"
+        },
+        {
+          "t": "Container laden",
+          "d": "Wij laden bij de fabriek en de container gaat per vrachtwagen naar Shanghai (Tonkin-schermen: Shenzhen). Producten kunnen in één container worden gecombineerd.",
+          "alt": "Medewerkers laden verpakte bamboe schuttingrollen in een container"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Kwaliteitscontrole",
+      "title": "Wat wij controleren voordat een container wordt geladen.",
+      "lead": "Ons eigen QC-team controleert elke partij aan de hand van uw order voordat er iets wordt geladen.",
+      "items": [
+        {
+          "t": "Maat",
+          "d": "Lengte en hoogte van elke rol of elk paneel, vergeleken met uw order."
+        },
+        {
+          "t": "Stokdiameter",
+          "d": "Gemeten met een schuifmaat of meetlint op steekproefrollen, zodat de sortering klopt met wat u hebt besteld."
+        },
+        {
+          "t": "Vocht",
+          "d": "Controle met een vochtmeter — onder 15% voor het laden, zodat er niets gaat schimmelen in de container."
+        },
+        {
+          "t": "Gewicht",
+          "d": "Steekproefrollen worden gewogen en vergeleken met het standaardgewicht voor die maat."
+        },
+        {
+          "t": "Draad",
+          "d": "Geen roest, draden recht en strak, het juiste aantal draden voor de hoogte."
+        },
+        {
+          "t": "Uiterlijk",
+          "d": "Geen verkleuring, schimmel of insectengaatjes; egale kleur over de hele rol."
+        }
+      ],
+      "photos": [
+        "Stokdiameter meten: 24,5 mm",
+        "Halfronde zwarte stokken meten",
+        "Vochtmeter: 8%",
+        "Controle van een uitgerolde naturel schutting"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Capaciteit",
+      "title": "Productie en levertijden.",
+      "lead": "Indicatieve cijfers van de fabriek. Het hoogseizoen loopt van begin september tot eind juni.",
+      "cols": [
+        "Product",
+        "Per maand",
+        "Per jaar"
+      ],
+      "rows": [
+        [
+          "Bamboe schuttingrollen",
+          "≈ 10–15 × 40HC (≈ 21.000–33.000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Moso-bamboepalen",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Bamboe schuttingpanelen",
+          "≈ 1 × 40HC (≈ 3.500 st.)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bamboe borderrand",
+          "≈ 1 × 40HC (≈ 2.700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Uittrekbaar bamboe trellis",
+          "op bestelling",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Monsters",
+          "v": "5–10 dagen"
+        },
+        {
+          "k": "Productie",
+          "v": "15–30 dagen per 40HC"
+        },
+        {
+          "k": "MOQ",
+          "v": "1 × 20GP of 40HQ · producten combineerbaar, geen minimum per artikel"
+        },
+        {
+          "k": "Laadhaven",
+          "v": "Shanghai (Tonkin-schermen: Shenzhen)"
+        },
+        {
+          "k": "Hoogtes schuttingrollen",
+          "v": "Van 0,9 m tot 2,5 m"
+        },
+        {
+          "k": "Kleuren",
+          "v": "Naturel, van nature zwart, gecarboniseerd; andere kleuren op aanvraag geverfd"
+        },
+        {
+          "k": "Private label",
+          "v": "Uw etiketten, barcodes en kleurenkaarten — beste prijs vanaf 500 st. per maat"
+        },
+        {
+          "k": "Exportdocumenten",
+          "v": "Certificaat van oorsprong, begassings- en fytosanitair certificaat, RCEP-certificaat van oorsprong waar van toepassing"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "Waar wij naartoe leveren",
+      "title": "Importeurs en tuinhandel in Europa, de VS, het Midden-Oosten en Japan.",
+      "lead": "Onze klanten zijn importeurs, distributeurs, groothandels, tuincentra en webwinkels.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europa"
+        },
+        {
+          "n": "30",
+          "l": "VS"
+        },
+        {
+          "n": "10",
+          "l": "Midden-Oosten"
+        },
+        {
+          "n": "10",
+          "l": "Japan"
+        }
+      ],
+      "note": "Aandeel in de jaarlijkse verschepingen, afgerond. Kleinere orders in Europa kunnen via onze Europese partner lopen."
+    },
+    "green": {
+      "eyebrow": "Duurzaamheid",
+      "title": "Een natuurproduct, op een natuurlijke manier gemaakt.",
+      "items": [
+        {
+          "t": "Snelgroeiend, groeit vanzelf terug",
+          "d": "Bamboe wordt gekapt na 4–6 jaar en groeit terug uit dezelfde wortels. Oogsten in de winter houdt het bos gezond en geeft in het voorjaar de beste nieuwe scheuten."
+        },
+        {
+          "t": "Geen chemicaliën op de stok",
+          "d": "Geen pesticiden, geen verf. De gecarboniseerde kleur komt van hitte; van nature zwart is de eigen kleur van de stok."
+        },
+        {
+          "t": "Water gezuiverd en hergebruikt",
+          "d": "Water uit de kookbakken wordt gefilterd en gezuiverd en daarna gebruikt om lokale landbouwgrond te bevloeien."
+        },
+        {
+          "t": "Restafval wordt brandstof",
+          "d": "Bamboeafval wordt tot biomassapellets geperst en als brandstof gebruikt — ook in de carbonisatieoven."
+        },
+        {
+          "t": "Werk in de dorpen",
+          "d": "De schuttingen worden in de bamboedorpen zelf gemaakt, door lokale medewerkers die het materiaal kennen."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Meer uit de fabriek",
+      "title": "Rond de werkplaatsen en het magazijn.",
+      "labels": [
+        "Witte bamboepalen op het terrein",
+        "Schuttingrollen binden",
+        "Van nature zwarte bamboerollen op voorraad",
+        "Bamboe borderrand op rol",
+        "Moso-bamboepalen",
+        "Naturel en zwarte rollen uitgerold",
+        "Rollen zonder zak, uiteinden in folie gewikkeld",
+        "Tonkin-bamboeschermen geladen in een container"
+      ]
+    },
+    "links": {
+      "eyebrow": "Hier gemaakt",
+      "title": "Producten uit deze fabriek."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Vragen die inkopers over onze fabriek stellen.",
+      "items": [
+        {
+          "q": "Zijn jullie een fabriek of een handelsbedrijf?",
+          "a": "Eerlijk gezegd allebei. Xiamen BestHome is het exportbedrijf; de werkplaatsen voor bamboe schuttingen in Huangshan, Anhui zijn in 2017 opgezet door onze oprichter samen met een maker van bamboe schuttingen, die de productie leidt. Voor sommige producten werken wij ook met enkele partnerwerkplaatsen in Anhui en Guangdong. Wij leggen de specificatie vast en controleren elke partij zelf."
+        },
+        {
+          "q": "Hoe lang duurt een order?",
+          "a": "Monsters duren 5–10 dagen. Productie duurt ongeveer 15–30 dagen per 40HC-container, afhankelijk van het product en het seizoen. Het hoogseizoen loopt van september tot juni, dus plan voorjaarsorders op tijd."
+        },
+        {
+          "q": "Wat is de minimale afname?",
+          "a": "Eén 20GP- of 40HQ-container. U kunt producten en maten in één container combineren, zonder minimum per artikel."
+        },
+        {
+          "q": "Kunnen jullie onder mijn eigen merk verpakken?",
+          "a": "Ja: bedrukte zakken, kleurenkaarten, hangtags, etiketten en barcodes. Dat kan bij elke hoeveelheid, maar de stuksprijs is het gunstigst vanaf ongeveer 500 stuks per maat."
+        },
+        {
+          "q": "Hoe voorkomen jullie schimmel in de container?",
+          "a": "Door koken, drogen in de zon en een droogkamer komt het bamboe onder 15% vocht; dat controleren wij met een vochtmeter voor het laden. Rollen worden pas verpakt als ze volledig droog zijn."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Fabrieksdirect bestellen",
+      "title": "Plan uw volgende container met ons.",
+      "lead": "Laat ons weten welke producten, maten en verpakking u nodig heeft — wij reageren met een prijs en een productiedatum.",
+      "ctaQuote": "Offerte aanvragen",
+      "ctaContact": "Contact opnemen"
+    }
   }
 }

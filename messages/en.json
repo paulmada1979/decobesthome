@@ -9,6 +9,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "factory": "Factory",
     "products": "Products",
     "journal": "Journal",
     "inspiration": "Inspiration",
@@ -1915,7 +1916,8 @@
         "lead": "Browse the range in real gardens and interiors — tap a photo to open that product page.",
         "prev": "Previous",
         "next": "Next"
-      }
+      },
+      "factoryLink": "See how it's made in our factory"
     },
     "reed": {
       "shared": {
@@ -6401,7 +6403,8 @@
           "t": "Global delivery",
           "d": "Reliable export and logistics keep your order moving and on schedule."
         }
-      }
+      },
+      "factoryCta": "Inside our factory"
     },
     "cta": {
       "eyebrow": "Work with us",
@@ -8696,5 +8699,304 @@
     "coverCaption": "Wholesale catalogue 2026",
     "coverMeta": "PDF · 21 pages",
     "navBrochure": "Brochure"
+  },
+  "factory": {
+    "meta": {
+      "title": "Bamboo Fence Factory in China: Process & Capacity",
+      "description": "Inside the BestHome bamboo fence factory in Anhui, China: making bamboo fence rolls by hand since 2017, about 300 × 40HC a year, moisture under 15% and every batch checked before loading."
+    },
+    "hero": {
+      "crumb": "Our factory",
+      "eyebrow": "Bamboo fence factory · Anhui, China",
+      "title": "Where your bamboo fencing is made.",
+      "lead": "Real photos from our production in Anhui: from raw bamboo in the yard to a loaded 40HC container. No stock images — this is how your order is made.",
+      "imageAlt": "Stacks of half-round black bamboo fence rolls in the factory warehouse"
+    },
+    "intro": {
+      "eyebrow": "Who makes your fence",
+      "title": "A Xiamen export office and a bamboo fence factory in Anhui.",
+      "p1": "Our bamboo fence production started in 2017 in Yuting Town near Huangshan, Anhui — in the middle of the bamboo forests, close to the villages where the canes are grown and cut. In 2020 we opened our export office, Xiamen BestHome, to handle sales, paperwork and shipping for buyers abroad.",
+      "p2": "Today the Huangshan workshops are joined by a few partner workshops elsewhere in Anhui and in Guangdong, where Tonkin and split bamboo grow. We plan every order, set the specification and check the goods ourselves before anything goes into a container.",
+      "p3": "Most of the work is still done by hand. Local workers sort, drill and wire the canes one by one — that is what keeps a natural bamboo fence straight, tight and even."
+    },
+    "stats": {
+      "since": "Making bamboo fencing for export",
+      "area": "m² of workshops and warehouse, plus a 2,500 m² bamboo yard",
+      "team": "People in production, QC and the export office",
+      "containers": "40HC containers shipped every year"
+    },
+    "story": {
+      "eyebrow": "How it started",
+      "title": "From natural stone to natural bamboo.",
+      "p1": "Before bamboo, our founder Mindy Dong spent years exporting natural stone. On trips to Europe and the US she saw buyers asking more and more about where products come from and what they do to the environment — and she saw what quarrying does to a mountain.",
+      "p2": "On a trip to Anji in Zhejiang, China's best-known bamboo region, she met a bamboo fence maker. Together they set up the workshop in Huangshan in 2017: he runs production, Mindy runs export from Xiamen. Bamboo grows back in a few years, needs no replanting and is cut by hand — a better material to build a business on.",
+      "imageAlt": "Natural bamboo fence rolls stored in the factory warehouse"
+    },
+    "process": {
+      "eyebrow": "Step by step",
+      "title": "How a bamboo fence roll is made.",
+      "lead": "Ten steps, photographed in our own workshops. Most of them are done by hand.",
+      "steps": [
+        {
+          "t": "Raw bamboo, cut in winter",
+          "d": "Canes are harvested at 4–6 years old, mainly from December to February. In winter the cane holds less sugar and water, so the wood is denser and far less attractive to insects. White bamboo comes from Anhui, Zhejiang and Jiangxi; natural black bamboo from the Yangtze region; Tonkin and split bamboo from Guangdong.",
+          "alt": "Freshly cut moso bamboo poles stacked in the factory yard"
+        },
+        {
+          "t": "Sorting by diameter",
+          "d": "Every cane is sorted by hand into diameter grades and cut to length. This is what gives a roll its even look: one roll, one grade — for example 10–15, 15–20 or 20–25 mm.",
+          "alt": "Workers sorting bamboo canes by diameter in the workshop"
+        },
+        {
+          "t": "Boiling against insects and mould",
+          "d": "The canes are boiled for 15–30 minutes in a 7-metre water tank with a little hydrogen peroxide and alkali. This kills eggs and mould spores and removes the sugars that attract them. No pesticides are used.",
+          "alt": "Bamboo poles after boiling and degreasing, steam rising from the tank"
+        },
+        {
+          "t": "Sun and air drying",
+          "d": "After boiling, the canes dry in the open air. The sun turns the green bamboo its warm natural yellow; slow drying keeps the canes flexible and prevents cracks.",
+          "alt": "Boiled bamboo canes drying in the sun outside the workshop"
+        },
+        {
+          "t": "Drying room",
+          "d": "Next the canes go into a heated drying room at a low 30–40 °C, which dries them evenly inside and out. Before shipping, our bamboo fence is below 15% moisture — the most important figure against mould in the container.",
+          "alt": "Bamboo fence rolls stacked in front of the drying room"
+        },
+        {
+          "t": "Carbonizing (for carbonized fence)",
+          "d": "For carbonized bamboo, the canes are heated in a closed kiln without oxygen at about 380–400 °C for 3–4 hours. This turns the colour camel to dark brown all the way through — no paint or stain — and makes the cane harder and less attractive to insects.",
+          "alt": "Bamboo canes loaded into the carbonizing kiln"
+        },
+        {
+          "t": "Drilling",
+          "d": "Each cane is drilled at fixed positions so the wires line up across the whole roll. Half-round fence is split and drilled the same way.",
+          "alt": "A worker drilling half-round bamboo canes"
+        },
+        {
+          "t": "Wiring by hand",
+          "d": "Workers thread the canes onto galvanised wire (Ø 1.6 mm) on long tables — 3 wires up to 1.0 m high, 4 above — and pull each cane tight against the next.",
+          "alt": "Workers wiring natural bamboo fence rolls on long tables"
+        },
+        {
+          "t": "Packing",
+          "d": "Each roll is checked, rolled tight and packed the way you need it: printed woven bag, window bag with your colour page, or no bag with film-wrapped ends and your label.",
+          "alt": "Bamboo fence rolls packed in white printed woven bags"
+        },
+        {
+          "t": "Loading the container",
+          "d": "We load at the factory and the container goes by truck to Shanghai (Tonkin screens: Shenzhen). Products can be mixed in one container.",
+          "alt": "Workers loading packed bamboo fence rolls into a container"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Quality control",
+      "title": "What we check before every container is loaded.",
+      "lead": "Our own QC team checks every batch against your order before anything is loaded.",
+      "items": [
+        {
+          "t": "Size",
+          "d": "Length and height of every roll or panel against your order."
+        },
+        {
+          "t": "Cane diameter",
+          "d": "Measured with a calliper or tape on sample rolls, so the grade matches what you ordered."
+        },
+        {
+          "t": "Moisture",
+          "d": "Moisture meter check — below 15% before loading, so nothing goes mouldy in the container."
+        },
+        {
+          "t": "Weight",
+          "d": "Sample rolls are weighed against the standard weight for that size."
+        },
+        {
+          "t": "Wire",
+          "d": "No rust, wires straight and tight, the right number of wires for the height."
+        },
+        {
+          "t": "Appearance",
+          "d": "No blackening, mould or insect holes; colour even across the roll."
+        }
+      ],
+      "photos": [
+        "Measuring cane diameter: 24.5 mm",
+        "Measuring half-round black canes",
+        "Moisture meter: 8%",
+        "Checking an unrolled natural fence"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Capacity",
+      "title": "Output and lead times.",
+      "lead": "Approximate figures from the factory. Peak season runs from early September to the end of June.",
+      "cols": [
+        "Product",
+        "Per month",
+        "Per year"
+      ],
+      "rows": [
+        [
+          "Bamboo fence rolls",
+          "≈ 10–15 × 40HC (≈ 21,000–33,000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Moso bamboo poles",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Bamboo fence panels",
+          "≈ 1 × 40HC (≈ 3,500 pcs)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bamboo edging",
+          "≈ 1 × 40HC (≈ 2,700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Expandable bamboo trellis",
+          "on order",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Samples",
+          "v": "5–10 days"
+        },
+        {
+          "k": "Production",
+          "v": "15–30 days per 40HC"
+        },
+        {
+          "k": "MOQ",
+          "v": "1 × 20GP or 40HQ · products can be mixed, no minimum per item"
+        },
+        {
+          "k": "Loading port",
+          "v": "Shanghai (Tonkin screens: Shenzhen)"
+        },
+        {
+          "k": "Fence roll heights",
+          "v": "From 0.9 m up to 2.5 m"
+        },
+        {
+          "k": "Colours",
+          "v": "Natural, natural black, carbonized; other colours dyed on request"
+        },
+        {
+          "k": "Private label",
+          "v": "Your labels, barcodes and colour pages — best price from 500 pcs per size"
+        },
+        {
+          "k": "Export documents",
+          "v": "Certificate of origin, fumigation and phytosanitary certificates, RCEP certificate of origin where it applies"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "Who we ship to",
+      "title": "Importers and garden trade in Europe, the US, the Middle East and Japan.",
+      "lead": "Our customers are importers, distributors, wholesalers, garden centres and online sellers.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europe"
+        },
+        {
+          "n": "30",
+          "l": "USA"
+        },
+        {
+          "n": "10",
+          "l": "Middle East"
+        },
+        {
+          "n": "10",
+          "l": "Japan"
+        }
+      ],
+      "note": "Share of yearly shipments, rounded. Smaller orders in Europe can go through our European partner."
+    },
+    "green": {
+      "eyebrow": "Sustainability",
+      "title": "A natural product, made the natural way.",
+      "items": [
+        {
+          "t": "Fast-growing, regrows itself",
+          "d": "Bamboo is cut at 4–6 years and regrows from the same roots. Winter harvesting keeps the forest healthy and gives the best new shoots in spring."
+        },
+        {
+          "t": "No chemicals on the cane",
+          "d": "No pesticides, no paint. Carbonized colour comes from heat; natural black is the cane's own colour."
+        },
+        {
+          "t": "Water cleaned and reused",
+          "d": "Water from the boiling tanks is filtered and cleaned, then used to irrigate local farmland."
+        },
+        {
+          "t": "Offcuts become fuel",
+          "d": "Bamboo waste is pressed into biomass pellets and burned as fuel — including in the carbonizing kiln."
+        },
+        {
+          "t": "Local village work",
+          "d": "Fences are made in the bamboo villages themselves, by local workers who know the material."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "More from the factory",
+      "title": "Around the workshops and warehouse.",
+      "labels": [
+        "White bamboo poles in the yard",
+        "Wiring fence rolls",
+        "Natural black bamboo rolls in stock",
+        "Bamboo edging rolls",
+        "Moso bamboo poles",
+        "Natural and black rolls unrolled",
+        "Rolls packed without bags, film-wrapped ends",
+        "Tonkin bamboo screens loaded in a container"
+      ]
+    },
+    "links": {
+      "eyebrow": "Made here",
+      "title": "Products from this factory."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions buyers ask about our factory.",
+      "items": [
+        {
+          "q": "Are you a factory or a trading company?",
+          "a": "Both, honestly put. Xiamen BestHome is the export company; the bamboo fence workshops in Huangshan, Anhui were set up in 2017 by our founder together with a bamboo fence maker, who runs production. For some products we also work with a few partner workshops in Anhui and Guangdong. We set the specification and check every batch ourselves."
+        },
+        {
+          "q": "How long does an order take?",
+          "a": "Samples take 5–10 days. Production takes about 15–30 days per 40HC container, depending on the product and the season. Peak season runs from September to June, so plan spring orders early."
+        },
+        {
+          "q": "What is the minimum order?",
+          "a": "One 20GP or 40HQ container. You can mix products and sizes in one container, with no minimum per item."
+        },
+        {
+          "q": "Can you pack with my own brand?",
+          "a": "Yes: printed bags, colour pages, hang tags, labels and barcodes. It works from any quantity, but the unit price is best from about 500 pieces per size."
+        },
+        {
+          "q": "How do you stop mould in the container?",
+          "a": "Boiling, sun drying and a drying room bring the bamboo below 15% moisture, which we check with a moisture meter before loading. Rolls are only packed once fully dry."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Order factory-direct",
+      "title": "Plan your next container with us.",
+      "lead": "Tell us the products, sizes and packing you need — we reply with a price and a production date.",
+      "ctaQuote": "Request a quote",
+      "ctaContact": "Contact us"
+    }
   }
 }

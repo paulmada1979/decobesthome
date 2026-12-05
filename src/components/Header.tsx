@@ -69,6 +69,9 @@ export default function Header() {
               <li>
                 <Link href="/about">{t("about")}</Link>
               </li>
+              <li>
+                <Link href="/factory">{t("factory")}</Link>
+              </li>
               <li className="has-mega">
                 <button className="nav-trigger" type="button">
                   {t("products")}{" "}
@@ -168,6 +171,9 @@ export default function Header() {
           </Link>
           <Link href="/about" onClick={closeDrawer}>
             {t("about")}
+          </Link>
+          <Link href="/factory" onClick={closeDrawer}>
+            {t("factory")}
           </Link>
           <Link href="/products" onClick={closeDrawer}>
             {t("products")}

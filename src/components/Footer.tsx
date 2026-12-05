@@ -73,6 +73,9 @@ export default function Footer() {
                 <Link href="/about">{t("aboutUs")}</Link>
               </li>
               <li>
+                <Link href="/factory">{tn("factory")}</Link>
+              </li>
+              <li>
                 <Link href="/blog">{tn("journal")}</Link>
               </li>
               <li>

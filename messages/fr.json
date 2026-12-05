@@ -9,6 +9,7 @@
   "nav": {
     "home": "Accueil",
     "about": "À propos",
+    "factory": "Usine",
     "products": "Produits",
     "journal": "Blog",
     "inspiration": "Inspiration",
@@ -1908,7 +1909,8 @@
         "lead": "Découvrez la gamme dans de vrais jardins et intérieurs — cliquez sur une photo pour ouvrir la page du produit.",
         "prev": "Précédent",
         "next": "Suivant"
-      }
+      },
+      "factoryLink": "Découvrez comment il est fabriqué dans notre usine"
     },
     "reed": {
       "shared": {
@@ -6394,7 +6396,8 @@
           "t": "Livraison internationale",
           "d": "Une exportation et une logistique fiables maintiennent votre commande en mouvement et dans les délais."
         }
-      }
+      },
+      "factoryCta": "Découvrir notre usine"
     },
     "cta": {
       "eyebrow": "Travaillez avec nous",
@@ -8677,5 +8680,304 @@
     "coverCaption": "Catalogue grossiste 2026",
     "coverMeta": "PDF · 21 pages",
     "navBrochure": "Brochure"
+  },
+  "factory": {
+    "meta": {
+      "title": "Notre usine de canisse bambou en Chine : process et QC",
+      "description": "Notre usine de canisse bambou dans l'Anhui (Chine) : fabrication à la main depuis 2017, env. 300 × 40HC par an, humidité < 15 %, chaque lot contrôlé."
+    },
+    "hero": {
+      "crumb": "Notre usine",
+      "eyebrow": "Usine de canisse bambou · Anhui, Chine",
+      "title": "Là où votre brise-vue en bambou est fabriqué.",
+      "lead": "De vraies photos de notre production dans l'Anhui : du bambou brut stocké dans la cour jusqu'au conteneur 40HC chargé. Aucune photo de banque d'images — voici comment votre commande est fabriquée.",
+      "imageAlt": "Piles de rouleaux de canisse en bambou noir demi-rond dans l'entrepôt de l'usine"
+    },
+    "intro": {
+      "eyebrow": "Qui fabrique votre canisse",
+      "title": "Un bureau export à Xiamen et une usine de canisse bambou dans l'Anhui.",
+      "p1": "Notre production de canisse bambou a démarré en 2017 à Yuting, près de Huangshan, dans l'Anhui — au cœur des forêts de bambou, à proximité des villages où les cannes sont cultivées et coupées. En 2020, nous avons ouvert notre bureau export, Xiamen BestHome, qui gère la vente, les documents et l'expédition pour les acheteurs à l'étranger.",
+      "p2": "Aujourd'hui, les ateliers de Huangshan travaillent aux côtés de quelques ateliers partenaires ailleurs dans l'Anhui et dans le Guangdong, où poussent le bambou Tonkin et le bambou fendu. Nous planifions chaque commande, fixons les spécifications et contrôlons nous-mêmes la marchandise avant tout chargement en conteneur.",
+      "p3": "L'essentiel du travail se fait encore à la main. Des ouvriers locaux trient, percent et ligaturent les cannes une à une — c'est ce qui permet d'obtenir une canisse en bambou naturel droite, serrée et régulière."
+    },
+    "stats": {
+      "since": "De fabrication de canisse bambou pour l'export",
+      "area": "m² d'ateliers et d'entrepôt, plus une cour de stockage du bambou de 2 500 m²",
+      "team": "Personnes en production, au contrôle qualité et au bureau export",
+      "containers": "Conteneurs 40HC expédiés chaque année"
+    },
+    "story": {
+      "eyebrow": "Nos débuts",
+      "title": "De la pierre naturelle au bambou naturel.",
+      "p1": "Avant le bambou, notre fondatrice Mindy Dong a exporté de la pierre naturelle pendant des années. Lors de ses voyages en Europe et aux États-Unis, elle a vu les acheteurs s'intéresser de plus en plus à l'origine des produits et à leur impact sur l'environnement — et elle a vu ce que l'exploitation d'une carrière fait à une montagne.",
+      "p2": "Lors d'un voyage à Anji, dans le Zhejiang, la région bambou la plus connue de Chine, elle a rencontré un fabricant de canisses en bambou. Ensemble, ils ont créé l'atelier de Huangshan en 2017 : il dirige la production, Mindy gère l'export depuis Xiamen. Le bambou repousse en quelques années, sans replantation, et se coupe à la main — un matériau plus sain sur lequel bâtir une entreprise.",
+      "imageAlt": "Rouleaux de canisse en bambou naturel stockés dans l'entrepôt de l'usine"
+    },
+    "process": {
+      "eyebrow": "Étape par étape",
+      "title": "Comment est fabriqué un rouleau de canisse bambou.",
+      "lead": "Dix étapes, photographiées dans nos propres ateliers. La plupart sont réalisées à la main.",
+      "steps": [
+        {
+          "t": "Bambou brut, coupé en hiver",
+          "d": "Les cannes sont récoltées à 4–6 ans, principalement de décembre à février. En hiver, la canne contient moins de sucre et d'eau : le bois est plus dense et bien moins attractif pour les insectes. Le bambou blanc provient de l'Anhui, du Zhejiang et du Jiangxi ; le bambou noir naturel de la région du Yangtsé ; le bambou Tonkin et le bambou fendu du Guangdong.",
+          "alt": "Perches de bambou Moso fraîchement coupées, empilées dans la cour de l'usine"
+        },
+        {
+          "t": "Tri par diamètre",
+          "d": "Chaque canne est triée à la main par calibre de diamètre et coupée à longueur. C'est ce qui donne au rouleau son aspect régulier : un rouleau, un calibre — par exemple 10–15, 15–20 ou 20–25 mm.",
+          "alt": "Ouvriers triant les cannes de bambou par diamètre dans l'atelier"
+        },
+        {
+          "t": "Ébouillantage contre les insectes et la moisissure",
+          "d": "Les cannes sont bouillies 15 à 30 minutes dans une cuve d'eau de 7 mètres, avec un peu de peroxyde d'hydrogène et d'alcali. Cela détruit les œufs et les spores de moisissure et élimine les sucres qui les attirent. Aucun pesticide n'est utilisé.",
+          "alt": "Perches de bambou après ébouillantage et dégraissage, vapeur s'élevant de la cuve"
+        },
+        {
+          "t": "Séchage au soleil et à l'air libre",
+          "d": "Après l'ébouillantage, les cannes sèchent à l'air libre. Le soleil donne au bambou vert sa chaude teinte jaune naturelle ; un séchage lent garde les cannes souples et évite les fissures.",
+          "alt": "Cannes de bambou ébouillantées séchant au soleil devant l'atelier"
+        },
+        {
+          "t": "Chambre de séchage",
+          "d": "Les cannes passent ensuite dans une chambre de séchage chauffée à basse température, 30–40 °C, qui les sèche uniformément à cœur comme en surface. Avant expédition, notre canisse bambou affiche moins de 15 % d'humidité — le chiffre le plus important contre la moisissure dans le conteneur.",
+          "alt": "Rouleaux de canisse bambou empilés devant la chambre de séchage"
+        },
+        {
+          "t": "Carbonisation (pour la canisse carbonisée)",
+          "d": "Pour le bambou carbonisé, les cannes sont chauffées dans un four fermé, sans oxygène, à environ 380–400 °C pendant 3 à 4 heures. La couleur vire du caramel au brun foncé dans toute l'épaisseur — sans peinture ni lasure — et la canne devient plus dure et moins attractive pour les insectes.",
+          "alt": "Cannes de bambou chargées dans le four de carbonisation"
+        },
+        {
+          "t": "Perçage",
+          "d": "Chaque canne est percée à des emplacements fixes pour que les fils soient alignés sur tout le rouleau. Les cannes de la canisse demi-ronde sont fendues et percées de la même façon.",
+          "alt": "Un ouvrier perçant des cannes de bambou demi-rondes"
+        },
+        {
+          "t": "Ligature à la main",
+          "d": "Sur de longues tables, les ouvriers enfilent les cannes sur du fil galvanisé (Ø 1,6 mm) — 3 fils jusqu'à 1,0 m de hauteur, 4 au-delà — et serrent chaque canne contre la suivante.",
+          "alt": "Ouvriers ligaturant des rouleaux de canisse en bambou naturel sur de longues tables"
+        },
+        {
+          "t": "Emballage",
+          "d": "Chaque rouleau est contrôlé, roulé serré et emballé selon vos besoins : sac tissé imprimé, sac à fenêtre avec votre fiche couleur, ou sans sac avec extrémités filmées et votre étiquette.",
+          "alt": "Rouleaux de canisse bambou emballés dans des sacs tissés blancs imprimés"
+        },
+        {
+          "t": "Chargement du conteneur",
+          "d": "Nous chargeons à l'usine, puis le conteneur part par camion vers Shanghai (écrans en Tonkin : Shenzhen). Plusieurs produits peuvent être panachés dans un même conteneur.",
+          "alt": "Ouvriers chargeant des rouleaux de canisse bambou emballés dans un conteneur"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Contrôle qualité",
+      "title": "Ce que nous contrôlons avant chaque chargement.",
+      "lead": "Notre propre équipe qualité contrôle chaque lot par rapport à votre commande avant tout chargement.",
+      "items": [
+        {
+          "t": "Dimensions",
+          "d": "Longueur et hauteur de chaque rouleau ou panneau, comparées à votre commande."
+        },
+        {
+          "t": "Diamètre des cannes",
+          "d": "Mesuré au pied à coulisse ou au mètre sur des rouleaux échantillons, pour que le calibre corresponde à votre commande."
+        },
+        {
+          "t": "Humidité",
+          "d": "Contrôle à l'humidimètre — moins de 15 % avant chargement, pour que rien ne moisisse dans le conteneur."
+        },
+        {
+          "t": "Poids",
+          "d": "Des rouleaux échantillons sont pesés et comparés au poids standard de la dimension."
+        },
+        {
+          "t": "Fil",
+          "d": "Aucune rouille, fils droits et tendus, nombre de fils adapté à la hauteur."
+        },
+        {
+          "t": "Aspect",
+          "d": "Ni noircissement, ni moisissure, ni trous d'insectes ; couleur homogène sur tout le rouleau."
+        }
+      ],
+      "photos": [
+        "Mesure du diamètre d'une canne : 24,5 mm",
+        "Mesure de cannes noires demi-rondes",
+        "Humidimètre : 8 %",
+        "Contrôle d'une canisse naturelle déroulée"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Capacité",
+      "title": "Production et délais.",
+      "lead": "Chiffres approximatifs de l'usine. La haute saison s'étend de début septembre à fin juin.",
+      "cols": [
+        "Produit",
+        "Par mois",
+        "Par an"
+      ],
+      "rows": [
+        [
+          "Canisses bambou en rouleau",
+          "≈ 10–15 × 40HC (≈ 21 000–33 000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Perches de bambou Moso",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Panneaux brise-vue en bambou",
+          "≈ 1 × 40HC (≈ 3 500 pièces)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bordures en bambou",
+          "≈ 1 × 40HC (≈ 2 700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Treillis extensible en bambou",
+          "sur commande",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Échantillons",
+          "v": "5–10 jours"
+        },
+        {
+          "k": "Production",
+          "v": "15–30 jours par 40HC"
+        },
+        {
+          "k": "MOQ",
+          "v": "1 × 20GP ou 40HQ · produits panachables, sans minimum par article"
+        },
+        {
+          "k": "Port de chargement",
+          "v": "Shanghai (écrans en Tonkin : Shenzhen)"
+        },
+        {
+          "k": "Hauteurs des canisses",
+          "v": "De 0,9 m à 2,5 m"
+        },
+        {
+          "k": "Coloris",
+          "v": "Naturel, noir naturel, carbonisé ; autres coloris teintés sur demande"
+        },
+        {
+          "k": "Marque blanche",
+          "v": "Vos étiquettes, codes-barres et fiches couleur — meilleur prix à partir de 500 pièces par dimension"
+        },
+        {
+          "k": "Documents export",
+          "v": "Certificat d'origine, certificats de fumigation et phytosanitaire, certificat d'origine RCEP le cas échéant"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "Nos marchés",
+      "title": "Importateurs et jardineries en Europe, aux États-Unis, au Moyen-Orient et au Japon.",
+      "lead": "Nos clients sont des importateurs, distributeurs, grossistes, jardineries et vendeurs en ligne.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europe"
+        },
+        {
+          "n": "30",
+          "l": "États-Unis"
+        },
+        {
+          "n": "10",
+          "l": "Moyen-Orient"
+        },
+        {
+          "n": "10",
+          "l": "Japon"
+        }
+      ],
+      "note": "Part des expéditions annuelles, arrondie. En Europe, les petites commandes peuvent passer par notre partenaire européen."
+    },
+    "green": {
+      "eyebrow": "Développement durable",
+      "title": "Un produit naturel, fabriqué naturellement.",
+      "items": [
+        {
+          "t": "Croissance rapide, repousse spontanée",
+          "d": "Le bambou est coupé à 4–6 ans et repousse à partir des mêmes racines. La récolte hivernale préserve la santé de la forêt et donne les plus belles jeunes pousses au printemps."
+        },
+        {
+          "t": "Aucun produit chimique sur la canne",
+          "d": "Ni pesticides, ni peinture. La teinte carbonisée vient de la chaleur ; le noir naturel est la couleur propre de la canne."
+        },
+        {
+          "t": "Eau épurée et réutilisée",
+          "d": "L'eau des cuves d'ébouillantage est filtrée et épurée, puis sert à irriguer les terres agricoles voisines."
+        },
+        {
+          "t": "Les chutes deviennent combustible",
+          "d": "Les déchets de bambou sont pressés en granulés de biomasse et brûlés comme combustible — notamment dans le four de carbonisation."
+        },
+        {
+          "t": "Du travail dans les villages",
+          "d": "Les canisses sont fabriquées dans les villages du bambou eux-mêmes, par des ouvriers locaux qui connaissent la matière."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "L'usine en images",
+      "title": "Dans les ateliers et l'entrepôt.",
+      "labels": [
+        "Perches de bambou blanc dans la cour",
+        "Ligature de rouleaux de canisse",
+        "Rouleaux de bambou noir naturel en stock",
+        "Rouleaux de bordure en bambou",
+        "Perches de bambou Moso",
+        "Rouleaux naturels et noirs déroulés",
+        "Rouleaux sans sac, extrémités filmées",
+        "Écrans en bambou Tonkin chargés dans un conteneur"
+      ]
+    },
+    "links": {
+      "eyebrow": "Fabriqué ici",
+      "title": "Les produits de cette usine."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Les questions des acheteurs sur notre usine.",
+      "items": [
+        {
+          "q": "Êtes-vous un fabricant ou une société de négoce ?",
+          "a": "Les deux, pour être honnêtes. Xiamen BestHome est la société d'export ; les ateliers de canisse bambou de Huangshan, dans l'Anhui, ont été créés en 2017 par notre fondatrice avec un fabricant de canisses, qui dirige la production. Pour certains produits, nous travaillons aussi avec quelques ateliers partenaires dans l'Anhui et le Guangdong. Nous fixons les spécifications et contrôlons nous-mêmes chaque lot."
+        },
+        {
+          "q": "Quel est le délai d'une commande ?",
+          "a": "Les échantillons demandent 5 à 10 jours. La production prend environ 15 à 30 jours par conteneur 40HC, selon le produit et la saison. La haute saison s'étend de septembre à juin : anticipez vos commandes de printemps."
+        },
+        {
+          "q": "Quelle est la commande minimum ?",
+          "a": "Un conteneur 20GP ou 40HQ. Vous pouvez panacher produits et dimensions dans un même conteneur, sans minimum par article."
+        },
+        {
+          "q": "Pouvez-vous emballer sous ma propre marque ?",
+          "a": "Oui : sacs imprimés, fiches couleur, étiquettes volantes, étiquettes et codes-barres. C'est possible quelle que soit la quantité, mais le prix unitaire est le plus avantageux à partir d'environ 500 pièces par dimension."
+        },
+        {
+          "q": "Comment évitez-vous la moisissure dans le conteneur ?",
+          "a": "L'ébouillantage, le séchage au soleil et la chambre de séchage ramènent le bambou sous 15 % d'humidité, ce que nous vérifions à l'humidimètre avant chargement. Les rouleaux ne sont emballés qu'une fois parfaitement secs."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Commandez en direct d'usine",
+      "title": "Planifions ensemble votre prochain conteneur.",
+      "lead": "Indiquez-nous les produits, dimensions et emballages souhaités — nous vous répondons avec un prix et une date de production.",
+      "ctaQuote": "Demander un devis",
+      "ctaContact": "Nous contacter"
+    }
   }
 }

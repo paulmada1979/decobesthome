@@ -201,6 +201,11 @@ export default async function BambooVariantPage({
                 ))}
               </tbody>
             </table>
+            <p style={{ marginTop: "18px" }}>
+              <Link className="textlink" href="/factory">
+                {td("factoryLink")} <span className="arr">→</span>
+              </Link>
+            </p>
           </Reveal>
         </div>
       </section>

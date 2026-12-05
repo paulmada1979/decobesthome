@@ -9,6 +9,7 @@
   "nav": {
     "home": "Inicio",
     "about": "Sobre nosotros",
+    "factory": "Fábrica",
     "products": "Productos",
     "journal": "Blog",
     "inspiration": "Inspiración",
@@ -1900,7 +1901,8 @@
         "lead": "Recorra la gama en jardines e interiores reales — pulse una foto para abrir la página del producto.",
         "prev": "Anterior",
         "next": "Siguiente"
-      }
+      },
+      "factoryLink": "Vea cómo se fabrica en nuestra fábrica"
     },
     "reed": {
       "shared": {
@@ -6386,7 +6388,8 @@
           "t": "Entrega global",
           "d": "Una exportación y logística fiables mantienen su pedido en movimiento y dentro del plazo."
         }
-      }
+      },
+      "factoryCta": "Conozca nuestra fábrica"
     },
     "cta": {
       "eyebrow": "Trabaje con nosotros",
@@ -8669,5 +8672,304 @@
     "coverCaption": "Catálogo mayorista 2026",
     "coverMeta": "PDF · 21 páginas",
     "navBrochure": "Folleto"
+  },
+  "factory": {
+    "meta": {
+      "title": "Fábrica de vallas de bambú en China: proceso y calidad",
+      "description": "Fábrica BestHome en Anhui (China): vallas de bambú hechas a mano desde 2017, unos 300 × 40HC al año, humedad bajo el 15 % y cada lote revisado antes de cargar."
+    },
+    "hero": {
+      "crumb": "Nuestra fábrica",
+      "eyebrow": "Fábrica de vallas de bambú · Anhui, China",
+      "title": "Donde se fabrica su valla de bambú.",
+      "lead": "Fotos reales de nuestra producción en Anhui: desde el bambú en bruto en el patio hasta un contenedor 40HC cargado. Sin imágenes de archivo: así se fabrica su pedido.",
+      "imageAlt": "Pilas de rollos de valla de bambú negro de media caña en el almacén de la fábrica"
+    },
+    "intro": {
+      "eyebrow": "Quién fabrica su valla",
+      "title": "Una oficina de exportación en Xiamen y una fábrica de vallas de bambú en Anhui.",
+      "p1": "Nuestra producción de vallas de bambú comenzó en 2017 en Yuting Town, cerca de Huangshan (Anhui), en pleno bosque de bambú y junto a los pueblos donde se cultivan y cortan las cañas. En 2020 abrimos nuestra oficina de exportación, Xiamen BestHome, que se encarga de las ventas, la documentación y el transporte para los compradores del extranjero.",
+      "p2": "Hoy, a los talleres de Huangshan se suman algunos talleres asociados en otras zonas de Anhui y en Guangdong, donde crecen el bambú Tonkin y el bambú partido. Planificamos cada pedido, fijamos las especificaciones y revisamos la mercancía nosotros mismos antes de que nada entre en un contenedor.",
+      "p3": "La mayor parte del trabajo se sigue haciendo a mano. Trabajadores de la zona clasifican, taladran y unen con alambre las cañas una a una: eso es lo que mantiene una valla de bambú natural recta, firme y uniforme."
+    },
+    "stats": {
+      "since": "Fabricando vallas de bambú para la exportación",
+      "area": "m² de talleres y almacén, más un patio de bambú de 2.500 m²",
+      "team": "Personas en producción, control de calidad y la oficina de exportación",
+      "containers": "Contenedores 40HC enviados cada año"
+    },
+    "story": {
+      "eyebrow": "Cómo empezó todo",
+      "title": "De la piedra natural al bambú natural.",
+      "p1": "Antes del bambú, nuestra fundadora Mindy Dong pasó años exportando piedra natural. En sus viajes a Europa y Estados Unidos vio cómo los compradores preguntaban cada vez más por el origen de los productos y su impacto en el medio ambiente, y vio también lo que la extracción en cantera le hace a una montaña.",
+      "p2": "En un viaje a Anji (Zhejiang), la región bambusera más conocida de China, conoció a un fabricante de vallas de bambú. Juntos montaron el taller de Huangshan en 2017: él dirige la producción y Mindy, la exportación desde Xiamen. El bambú vuelve a crecer en pocos años, no necesita replantarse y se corta a mano: un material mejor sobre el que construir un negocio.",
+      "imageAlt": "Rollos de valla de bambú natural almacenados en el almacén de la fábrica"
+    },
+    "process": {
+      "eyebrow": "Paso a paso",
+      "title": "Cómo se fabrica un rollo de valla de bambú.",
+      "lead": "Diez pasos, fotografiados en nuestros propios talleres. La mayoría se hacen a mano.",
+      "steps": [
+        {
+          "t": "Bambú en bruto, cortado en invierno",
+          "d": "Las cañas se cosechan con 4–6 años, sobre todo de diciembre a febrero. En invierno la caña contiene menos azúcar y agua, por lo que la madera es más densa y mucho menos atractiva para los insectos. El bambú blanco procede de Anhui, Zhejiang y Jiangxi; el bambú negro natural, de la región del Yangtsé; el bambú Tonkin y el bambú partido, de Guangdong.",
+          "alt": "Postes de bambú Moso recién cortados apilados en el patio de la fábrica"
+        },
+        {
+          "t": "Clasificación por diámetro",
+          "d": "Cada caña se clasifica a mano por calibres de diámetro y se corta a medida. Esto es lo que da a un rollo su aspecto uniforme: un rollo, un calibre; por ejemplo, 10–15, 15–20 o 20–25 mm.",
+          "alt": "Trabajadores clasificando cañas de bambú por diámetro en el taller"
+        },
+        {
+          "t": "Hervido contra insectos y moho",
+          "d": "Las cañas se hierven durante 15–30 minutos en un tanque de agua de 7 metros con un poco de peróxido de hidrógeno y álcali. Así se eliminan los huevos y las esporas de moho, así como los azúcares que los atraen. No se utilizan pesticidas.",
+          "alt": "Postes de bambú tras el hervido y desengrasado, con vapor saliendo del tanque"
+        },
+        {
+          "t": "Secado al sol y al aire",
+          "d": "Tras el hervido, las cañas se secan al aire libre. El sol da al bambú verde su cálido color amarillo natural; un secado lento mantiene las cañas flexibles y evita las grietas.",
+          "alt": "Cañas de bambú hervidas secándose al sol fuera del taller"
+        },
+        {
+          "t": "Cámara de secado",
+          "d": "A continuación, las cañas pasan a una cámara de secado a baja temperatura, 30–40 °C, que las seca de forma uniforme por dentro y por fuera. Antes del envío, nuestra valla de bambú tiene menos de un 15 % de humedad: la cifra más importante para evitar el moho en el contenedor.",
+          "alt": "Rollos de valla de bambú apilados delante de la cámara de secado"
+        },
+        {
+          "t": "Carbonizado (para la valla carbonizada)",
+          "d": "Para el bambú carbonizado, las cañas se calientan en un horno cerrado sin oxígeno a unos 380–400 °C durante 3–4 horas. Así adquieren un color entre camel y marrón oscuro en todo su espesor, sin pintura ni tinte, y la caña se vuelve más dura y menos atractiva para los insectos.",
+          "alt": "Cañas de bambú cargadas en el horno de carbonizado"
+        },
+        {
+          "t": "Taladrado",
+          "d": "Cada caña se taladra en posiciones fijas para que los alambres queden alineados a lo largo de todo el rollo. La valla de media caña se parte y se taladra del mismo modo.",
+          "alt": "Un trabajador taladrando cañas de bambú de media caña"
+        },
+        {
+          "t": "Unión con alambre a mano",
+          "d": "Los trabajadores ensartan las cañas en alambre galvanizado (Ø 1,6 mm) sobre mesas largas, con 3 alambres hasta 1,0 m de altura y 4 por encima, y aprietan cada caña contra la siguiente.",
+          "alt": "Trabajadores uniendo con alambre rollos de valla de bambú natural sobre mesas largas"
+        },
+        {
+          "t": "Embalaje",
+          "d": "Cada rollo se revisa, se enrolla bien apretado y se embala como usted lo necesite: saco de rafia impreso, bolsa con ventana y su hoja a color, o sin bolsa, con los extremos envueltos en film y su etiqueta.",
+          "alt": "Rollos de valla de bambú embalados en sacos de rafia blancos impresos"
+        },
+        {
+          "t": "Carga del contenedor",
+          "d": "Cargamos en la fábrica y el contenedor va por camión a Shanghái (pantallas Tonkin: Shenzhen). Se pueden combinar productos en un mismo contenedor.",
+          "alt": "Trabajadores cargando rollos de valla de bambú embalados en un contenedor"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Control de calidad",
+      "title": "Qué revisamos antes de cargar cada contenedor.",
+      "lead": "Nuestro propio equipo de control de calidad revisa cada lote frente a su pedido antes de cargar nada.",
+      "items": [
+        {
+          "t": "Medidas",
+          "d": "Longitud y altura de cada rollo o panel frente a su pedido."
+        },
+        {
+          "t": "Diámetro de la caña",
+          "d": "Medido con calibre o cinta en rollos de muestra, para que el calibre coincida con lo que ha pedido."
+        },
+        {
+          "t": "Humedad",
+          "d": "Control con medidor de humedad: por debajo del 15 % antes de la carga, para que nada se enmohezca en el contenedor."
+        },
+        {
+          "t": "Peso",
+          "d": "Los rollos de muestra se pesan y se comparan con el peso estándar para esa medida."
+        },
+        {
+          "t": "Alambre",
+          "d": "Sin óxido, alambres rectos y tensos, y el número correcto de alambres según la altura."
+        },
+        {
+          "t": "Aspecto",
+          "d": "Sin ennegrecimiento, moho ni agujeros de insectos; color uniforme en todo el rollo."
+        }
+      ],
+      "photos": [
+        "Medición del diámetro de la caña: 24,5 mm",
+        "Medición de cañas negras de media caña",
+        "Medidor de humedad: 8 %",
+        "Revisión de una valla natural desenrollada"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Capacidad",
+      "title": "Producción y plazos de entrega.",
+      "lead": "Cifras aproximadas de la fábrica. La temporada alta va de principios de septiembre a finales de junio.",
+      "cols": [
+        "Producto",
+        "Al mes",
+        "Al año"
+      ],
+      "rows": [
+        [
+          "Rollos de valla de bambú",
+          "≈ 10–15 × 40HC (≈ 21.000–33.000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Postes de bambú Moso",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Paneles de valla de bambú",
+          "≈ 1 × 40HC (≈ 3.500 uds.)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bordillo de bambú",
+          "≈ 1 × 40HC (≈ 2.700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Celosía de bambú extensible",
+          "bajo pedido",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Muestras",
+          "v": "5–10 días"
+        },
+        {
+          "k": "Producción",
+          "v": "15–30 días por 40HC"
+        },
+        {
+          "k": "Pedido mínimo",
+          "v": "1 × 20GP o 40HQ · productos combinables, sin mínimo por artículo"
+        },
+        {
+          "k": "Puerto de carga",
+          "v": "Shanghái (pantallas Tonkin: Shenzhen)"
+        },
+        {
+          "k": "Alturas de los rollos",
+          "v": "Desde 0,9 m hasta 2,5 m"
+        },
+        {
+          "k": "Colores",
+          "v": "Natural, negro natural, carbonizado; otros colores teñidos bajo pedido"
+        },
+        {
+          "k": "Marca propia",
+          "v": "Sus etiquetas, códigos de barras y hojas a color; el mejor precio a partir de 500 uds. por medida"
+        },
+        {
+          "k": "Documentos de exportación",
+          "v": "Certificado de origen, certificados de fumigación y fitosanitario, certificado de origen RCEP cuando corresponda"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "A quién enviamos",
+      "title": "Importadores y comercio de jardín en Europa, EE. UU., Oriente Medio y Japón.",
+      "lead": "Nuestros clientes son importadores, distribuidores, mayoristas, centros de jardinería y vendedores online.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europa"
+        },
+        {
+          "n": "30",
+          "l": "EE. UU."
+        },
+        {
+          "n": "10",
+          "l": "Oriente Medio"
+        },
+        {
+          "n": "10",
+          "l": "Japón"
+        }
+      ],
+      "note": "Porcentaje de los envíos anuales, redondeado. Los pedidos más pequeños en Europa pueden gestionarse a través de nuestro socio europeo."
+    },
+    "green": {
+      "eyebrow": "Sostenibilidad",
+      "title": "Un producto natural, fabricado de forma natural.",
+      "items": [
+        {
+          "t": "Crece rápido y rebrota solo",
+          "d": "El bambú se corta a los 4–6 años y rebrota desde las mismas raíces. La cosecha en invierno mantiene sano el bosque y da los mejores brotes nuevos en primavera."
+        },
+        {
+          "t": "Sin productos químicos en la caña",
+          "d": "Sin pesticidas ni pintura. El color carbonizado se obtiene con calor; el negro natural es el color propio de la caña."
+        },
+        {
+          "t": "Agua depurada y reutilizada",
+          "d": "El agua de los tanques de hervido se filtra y depura, y después se usa para regar las tierras de cultivo de la zona."
+        },
+        {
+          "t": "Los recortes se convierten en combustible",
+          "d": "Los restos de bambú se prensan en pellets de biomasa y se queman como combustible, también en el horno de carbonizado."
+        },
+        {
+          "t": "Trabajo local en los pueblos",
+          "d": "Las vallas se fabrican en los propios pueblos del bambú, por trabajadores de la zona que conocen el material."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Más de la fábrica",
+      "title": "Por los talleres y el almacén.",
+      "labels": [
+        "Postes de bambú blanco en el patio",
+        "Unión con alambre de rollos de valla",
+        "Rollos de bambú negro natural en stock",
+        "Rollos de bordillo de bambú",
+        "Postes de bambú Moso",
+        "Rollos natural y negro desenrollados",
+        "Rollos embalados sin bolsa, con los extremos envueltos en film",
+        "Pantallas de bambú Tonkin cargadas en un contenedor"
+      ]
+    },
+    "links": {
+      "eyebrow": "Fabricado aquí",
+      "title": "Productos de esta fábrica."
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Lo que los compradores preguntan sobre nuestra fábrica.",
+      "items": [
+        {
+          "q": "¿Son ustedes fábrica o empresa comercial?",
+          "a": "Ambas cosas, para ser sinceros. Xiamen BestHome es la empresa exportadora; los talleres de vallas de bambú de Huangshan (Anhui) los fundó en 2017 nuestra fundadora junto con un fabricante de vallas de bambú, que dirige la producción. Para algunos productos trabajamos también con algunos talleres asociados en Anhui y Guangdong. Nosotros fijamos las especificaciones y revisamos cada lote."
+        },
+        {
+          "q": "¿Cuánto tarda un pedido?",
+          "a": "Las muestras tardan 5–10 días. La producción lleva unos 15–30 días por contenedor 40HC, según el producto y la temporada. La temporada alta va de septiembre a junio, así que le recomendamos planificar con antelación los pedidos de primavera."
+        },
+        {
+          "q": "¿Cuál es el pedido mínimo?",
+          "a": "Un contenedor 20GP o 40HQ. Puede combinar productos y medidas en un mismo contenedor, sin mínimo por artículo."
+        },
+        {
+          "q": "¿Pueden embalar con mi propia marca?",
+          "a": "Sí: bolsas impresas, hojas a color, etiquetas colgantes, etiquetas y códigos de barras. Es posible con cualquier cantidad, pero el precio unitario es mejor a partir de unas 500 piezas por medida."
+        },
+        {
+          "q": "¿Cómo evitan el moho en el contenedor?",
+          "a": "El hervido, el secado al sol y la cámara de secado dejan el bambú por debajo del 15 % de humedad, lo que comprobamos con un medidor de humedad antes de la carga. Los rollos solo se embalan cuando están completamente secos."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Pida directo de fábrica",
+      "title": "Planifique su próximo contenedor con nosotros.",
+      "lead": "Indíquenos los productos, medidas y embalaje que necesita: le responderemos con un precio y una fecha de producción.",
+      "ctaQuote": "Solicitar presupuesto",
+      "ctaContact": "Contacto"
+    }
   }
 }

@@ -181,6 +181,11 @@ export default async function AboutPage({
               </li>
             ))}
           </Reveal>
+          <Reveal style={{ marginTop: "28px" }}>
+            <Link className="btn btn-ghost" href="/factory">
+              {t("process.factoryCta")} <span className="arr">→</span>
+            </Link>
+          </Reveal>
         </div>
       </section>
 

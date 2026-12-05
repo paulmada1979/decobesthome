@@ -9,6 +9,7 @@
   "nav": {
     "home": "Startseite",
     "about": "Über uns",
+    "factory": "Unser Werk",
     "products": "Produkte",
     "journal": "Blog",
     "inspiration": "Inspiration",
@@ -1908,7 +1909,8 @@
         "lead": "Sehen Sie das Sortiment in echten Gärten und Innenräumen — tippen Sie auf ein Foto, um die Produktseite zu öffnen.",
         "prev": "Zurück",
         "next": "Weiter"
-      }
+      },
+      "factoryLink": "So entsteht es in unserer Fabrik"
     },
     "reed": {
       "shared": {
@@ -6394,7 +6396,8 @@
           "t": "Weltweite Lieferung",
           "d": "Zuverlässiger Export und Logistik halten Ihre Bestellung in Bewegung und im Zeitplan."
         }
-      }
+      },
+      "factoryCta": "Ein Blick in unsere Fabrik"
     },
     "cta": {
       "eyebrow": "Arbeiten Sie mit uns",
@@ -8677,5 +8680,304 @@
     "coverCaption": "Großhandelskatalog 2026",
     "coverMeta": "PDF · 21 Seiten",
     "navBrochure": "Broschüre"
+  },
+  "factory": {
+    "meta": {
+      "title": "Unsere Bambuszaun-Fabrik in China: Produktion & Qualität",
+      "description": "Einblick in die BestHome-Bambuszaunfabrik in Anhui: Handarbeit seit 2017, ca. 300 × 40HC pro Jahr, unter 15 % Feuchtigkeit, jede Charge vor Verladung geprüft."
+    },
+    "hero": {
+      "crumb": "Unser Werk",
+      "eyebrow": "Bambuszaun-Fabrik · Anhui, China",
+      "title": "Hier entsteht Ihr Bambus-Sichtschutz.",
+      "lead": "Echte Fotos aus unserer Produktion in Anhui: vom Rohbambus auf dem Lagerplatz bis zum beladenen 40HC-Container. Keine Stockfotos – so wird Ihre Bestellung gefertigt.",
+      "imageAlt": "Gestapelte Rollen aus halbrundem schwarzem Bambus im Lager der Fabrik"
+    },
+    "intro": {
+      "eyebrow": "Wer Ihren Zaun herstellt",
+      "title": "Ein Exportbüro in Xiamen und eine Bambuszaun-Fabrik in Anhui.",
+      "p1": "Unsere Bambuszaun-Produktion begann 2017 in Yuting Town bei Huangshan, Anhui – mitten in den Bambuswäldern, nahe den Dörfern, in denen die Rohre wachsen und geschnitten werden. 2020 eröffneten wir unser Exportbüro Xiamen BestHome, das Vertrieb, Exportpapiere und Versand für Kunden im Ausland übernimmt.",
+      "p2": "Heute ergänzen einige Partnerwerkstätten an anderen Orten in Anhui und in Guangdong, wo Tonkin- und Spaltbambus wächst, die Werkstätten in Huangshan. Wir planen jeden Auftrag, legen die Spezifikation fest und prüfen die Ware selbst, bevor etwas in den Container kommt.",
+      "p3": "Der Großteil der Arbeit ist noch immer Handarbeit. Arbeiter aus der Region sortieren, bohren und verdrahten die Rohre einzeln – nur so bleibt eine Bambusmatte aus Naturbambus gerade, straff und gleichmäßig."
+    },
+    "stats": {
+      "since": "Herstellung von Bambuszäunen für den Export",
+      "area": "m² Werkstätten und Lager, dazu ein 2.500 m² großer Bambus-Lagerplatz",
+      "team": "Mitarbeiter in Produktion, Qualitätskontrolle und Exportbüro",
+      "containers": "40HC-Container verschifft pro Jahr"
+    },
+    "story": {
+      "eyebrow": "Wie alles begann",
+      "title": "Vom Naturstein zum Naturbambus.",
+      "p1": "Bevor sie zum Bambus kam, exportierte unsere Gründerin Mindy Dong jahrelang Naturstein. Auf Reisen nach Europa und in die USA erlebte sie, wie Einkäufer immer häufiger nach der Herkunft der Produkte und ihren Folgen für die Umwelt fragten – und sie sah, was ein Steinbruch mit einem Berg macht.",
+      "p2": "Auf einer Reise nach Anji in Zhejiang, Chinas bekanntester Bambusregion, lernte sie einen Bambuszaun-Hersteller kennen. Gemeinsam gründeten sie 2017 die Werkstatt in Huangshan: Er leitet die Produktion, Mindy den Export aus Xiamen. Bambus wächst in wenigen Jahren nach, muss nicht neu gepflanzt werden und wird von Hand geschnitten – ein besseres Material, um darauf ein Unternehmen aufzubauen.",
+      "imageAlt": "Rollen aus natürlichem Bambus-Sichtschutz im Lager der Fabrik"
+    },
+    "process": {
+      "eyebrow": "Schritt für Schritt",
+      "title": "So entsteht eine Bambusmatte als Rolle.",
+      "lead": "Zehn Arbeitsschritte, fotografiert in unseren eigenen Werkstätten. Die meisten davon in Handarbeit.",
+      "steps": [
+        {
+          "t": "Rohbambus, im Winter geschnitten",
+          "d": "Die Rohre werden im Alter von 4–6 Jahren geerntet, überwiegend von Dezember bis Februar. Im Winter enthält das Rohr weniger Zucker und Wasser; das Holz ist dadurch dichter und für Insekten deutlich weniger attraktiv. Weißer Bambus stammt aus Anhui, Zhejiang und Jiangxi, natürlich schwarzer Bambus aus der Jangtse-Region, Tonkin- und Spaltbambus aus Guangdong.",
+          "alt": "Frisch geschnittene Moso-Bambusstangen, gestapelt auf dem Lagerplatz der Fabrik"
+        },
+        {
+          "t": "Sortieren nach Durchmesser",
+          "d": "Jedes Rohr wird von Hand in Durchmesserklassen sortiert und auf Länge geschnitten. Das sorgt für das gleichmäßige Bild einer Rolle: eine Rolle, eine Klasse – zum Beispiel 10–15, 15–20 oder 20–25 mm.",
+          "alt": "Arbeiter sortieren Bambusrohre in der Werkstatt nach Durchmesser"
+        },
+        {
+          "t": "Abkochen gegen Insekten und Schimmel",
+          "d": "Die Rohre werden 15–30 Minuten in einem 7 Meter langen Wasserbecken mit etwas Wasserstoffperoxid und Lauge gekocht. Das tötet Eier und Schimmelsporen ab und entfernt den Zucker, der sie anzieht. Pestizide werden nicht eingesetzt.",
+          "alt": "Bambusstangen nach dem Kochen und Entfetten, Dampf steigt aus dem Becken auf"
+        },
+        {
+          "t": "Trocknen an Sonne und Luft",
+          "d": "Nach dem Kochen trocknen die Rohre an der frischen Luft. Die Sonne färbt den grünen Bambus in sein warmes, natürliches Gelb; die langsame Trocknung hält die Rohre biegsam und verhindert Risse.",
+          "alt": "Gekochte Bambusrohre trocknen in der Sonne vor der Werkstatt"
+        },
+        {
+          "t": "Trockenkammer",
+          "d": "Anschließend kommen die Rohre in eine beheizte Trockenkammer bei niedrigen 30–40 °C, die sie innen und außen gleichmäßig trocknet. Vor dem Versand liegt unser Bambuszaun unter 15 % Feuchtigkeit – der wichtigste Wert gegen Schimmel im Container.",
+          "alt": "Gestapelte Bambusmatten-Rollen vor der Trockenkammer"
+        },
+        {
+          "t": "Karbonisieren (für karbonisierten Zaun)",
+          "d": "Für karbonisierten Bambus werden die Rohre in einem geschlossenen Ofen ohne Sauerstoff 3–4 Stunden lang auf etwa 380–400 °C erhitzt. Dadurch färben sie sich durch und durch kamelbraun bis dunkelbraun – ohne Farbe oder Beize – und werden härter und für Insekten weniger attraktiv.",
+          "alt": "Bambusrohre werden in den Karbonisierungsofen geladen"
+        },
+        {
+          "t": "Bohren",
+          "d": "Jedes Rohr wird an festen Positionen gebohrt, damit die Drähte über die gesamte Rolle in einer Linie laufen. Halbrunde Zäune werden auf die gleiche Weise gespalten und gebohrt.",
+          "alt": "Ein Arbeiter bohrt halbrunde Bambusrohre"
+        },
+        {
+          "t": "Verdrahten von Hand",
+          "d": "An langen Tischen fädeln Arbeiter die Rohre auf verzinkten Draht (Ø 1,6 mm) – 3 Drähte bis 1,0 m Höhe, 4 darüber – und ziehen jedes Rohr fest an das nächste.",
+          "alt": "Arbeiter verdrahten Rollen aus natürlichem Bambus-Sichtschutz an langen Tischen"
+        },
+        {
+          "t": "Verpacken",
+          "d": "Jede Rolle wird geprüft, straff aufgerollt und so verpackt, wie Sie es brauchen: bedruckter Gewebesack, Sichtfensterbeutel mit Ihrem Farbeinleger oder ohne Beutel mit folierten Enden und Ihrem Etikett.",
+          "alt": "Bambusmatten-Rollen, verpackt in weißen bedruckten Gewebesäcken"
+        },
+        {
+          "t": "Beladen des Containers",
+          "d": "Wir beladen direkt im Werk; der Container fährt per Lkw nach Shanghai (Tonkin-Sichtschutz: Shenzhen). Verschiedene Produkte können in einem Container gemischt werden.",
+          "alt": "Arbeiter laden verpackte Bambusmatten-Rollen in einen Container"
+        }
+      ]
+    },
+    "qc": {
+      "eyebrow": "Qualitätskontrolle",
+      "title": "Was wir vor dem Beladen jedes Containers prüfen.",
+      "lead": "Unser eigenes QC-Team prüft jede Charge gegen Ihre Bestellung, bevor etwas verladen wird.",
+      "items": [
+        {
+          "t": "Maße",
+          "d": "Länge und Höhe jeder Rolle bzw. jedes Elements im Abgleich mit Ihrer Bestellung."
+        },
+        {
+          "t": "Rohrdurchmesser",
+          "d": "Gemessen mit Messschieber oder Maßband an Musterrollen, damit die Klasse Ihrer Bestellung entspricht."
+        },
+        {
+          "t": "Feuchtigkeit",
+          "d": "Prüfung mit dem Feuchtemessgerät – vor dem Verladen unter 15 %, damit im Container nichts schimmelt."
+        },
+        {
+          "t": "Gewicht",
+          "d": "Musterrollen werden gewogen und mit dem Standardgewicht für die jeweilige Größe verglichen."
+        },
+        {
+          "t": "Draht",
+          "d": "Kein Rost, Drähte gerade und straff, die richtige Anzahl Drähte für die Höhe."
+        },
+        {
+          "t": "Optik",
+          "d": "Keine Schwarzfärbung, kein Schimmel, keine Insektenlöcher; gleichmäßige Farbe über die ganze Rolle."
+        }
+      ],
+      "photos": [
+        "Messung des Rohrdurchmessers: 24,5 mm",
+        "Messung halbrunder schwarzer Rohre",
+        "Feuchtemessgerät: 8 %",
+        "Prüfung einer ausgerollten Naturbambus-Matte"
+      ]
+    },
+    "capacity": {
+      "eyebrow": "Kapazität",
+      "title": "Produktionsmengen und Lieferzeiten.",
+      "lead": "Ungefähre Werte aus dem Werk. Die Hauptsaison läuft von Anfang September bis Ende Juni.",
+      "cols": [
+        "Produkt",
+        "Pro Monat",
+        "Pro Jahr"
+      ],
+      "rows": [
+        [
+          "Bambusmatten als Rolle",
+          "≈ 10–15 × 40HC (≈ 21.000–33.000 m²)",
+          "≈ 150 × 40HC"
+        ],
+        [
+          "Moso-Bambusstangen",
+          "≈ 10 × 40HC",
+          "≈ 100 × 40HC"
+        ],
+        [
+          "Bambus-Zaunelemente",
+          "≈ 1 × 40HC (≈ 3.500 Stück)",
+          "≈ 10 × 40HC"
+        ],
+        [
+          "Bambus-Beeteinfassung",
+          "≈ 1 × 40HC (≈ 2.700 m²)",
+          "≈ 8–10 × 40HC"
+        ],
+        [
+          "Ausziehbares Bambus-Rankgitter",
+          "auf Bestellung",
+          "≈ 4–5 × 40HC"
+        ]
+      ],
+      "terms": [
+        {
+          "k": "Muster",
+          "v": "5–10 Tage"
+        },
+        {
+          "k": "Produktion",
+          "v": "15–30 Tage pro 40HC"
+        },
+        {
+          "k": "MOQ",
+          "v": "1 × 20GP oder 40HQ · Produkte mischbar, keine Mindestmenge pro Artikel"
+        },
+        {
+          "k": "Verladehafen",
+          "v": "Shanghai (Tonkin-Sichtschutz: Shenzhen)"
+        },
+        {
+          "k": "Höhen der Rollmatten",
+          "v": "Von 0,9 m bis 2,5 m"
+        },
+        {
+          "k": "Farben",
+          "v": "Natur, Naturschwarz, karbonisiert; weitere Farben auf Anfrage eingefärbt"
+        },
+        {
+          "k": "Eigenmarke",
+          "v": "Ihre Etiketten, Barcodes und Farbeinleger – bester Preis ab 500 Stück pro Größe"
+        },
+        {
+          "k": "Exportdokumente",
+          "v": "Ursprungszeugnis, Begasungs- und Pflanzengesundheitszeugnis, RCEP-Ursprungszeugnis, sofern zutreffend"
+        }
+      ]
+    },
+    "markets": {
+      "eyebrow": "Wohin wir liefern",
+      "title": "Importeure und Gartenhandel in Europa, den USA, im Nahen Osten und in Japan.",
+      "lead": "Zu unseren Kunden zählen Importeure, Distributoren, Großhändler, Gartencenter und Online-Händler.",
+      "items": [
+        {
+          "n": "50",
+          "l": "Europa"
+        },
+        {
+          "n": "30",
+          "l": "USA"
+        },
+        {
+          "n": "10",
+          "l": "Naher Osten"
+        },
+        {
+          "n": "10",
+          "l": "Japan"
+        }
+      ],
+      "note": "Anteil an den jährlichen Lieferungen, gerundet. Kleinere Bestellungen in Europa können über unseren europäischen Partner abgewickelt werden."
+    },
+    "green": {
+      "eyebrow": "Nachhaltigkeit",
+      "title": "Ein Naturprodukt, auf natürliche Weise hergestellt.",
+      "items": [
+        {
+          "t": "Schnellwachsend, wächst von selbst nach",
+          "d": "Bambus wird nach 4–6 Jahren geschnitten und treibt aus denselben Wurzeln neu aus. Die Ernte im Winter hält den Wald gesund und sorgt im Frühjahr für die besten neuen Triebe."
+        },
+        {
+          "t": "Keine Chemie am Rohr",
+          "d": "Keine Pestizide, keine Farbe. Die karbonisierte Farbe entsteht durch Hitze; Naturschwarz ist die eigene Farbe des Rohrs."
+        },
+        {
+          "t": "Wasser gereinigt und wiederverwendet",
+          "d": "Das Wasser aus den Kochbecken wird gefiltert und gereinigt und anschließend zur Bewässerung landwirtschaftlicher Flächen in der Umgebung genutzt."
+        },
+        {
+          "t": "Verschnitt wird zu Brennstoff",
+          "d": "Bambusreste werden zu Biomassepellets gepresst und als Brennstoff genutzt – auch im Karbonisierungsofen."
+        },
+        {
+          "t": "Arbeit in den Dörfern vor Ort",
+          "d": "Die Zäune entstehen direkt in den Bambusdörfern, gefertigt von Arbeitern aus der Region, die das Material kennen."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Mehr aus dem Werk",
+      "title": "Rundgang durch Werkstätten und Lager.",
+      "labels": [
+        "Weiße Bambusstangen auf dem Lagerplatz",
+        "Verdrahten der Rollmatten",
+        "Rollen aus natürlich schwarzem Bambus auf Lager",
+        "Rollen mit Bambus-Beeteinfassung",
+        "Moso-Bambusstangen",
+        "Ausgerollte Natur- und Schwarzbambus-Matten",
+        "Rollen ohne Beutel verpackt, Enden foliert",
+        "Tonkin-Bambus-Sichtschutz im Container verladen"
+      ]
+    },
+    "links": {
+      "eyebrow": "Hier gefertigt",
+      "title": "Produkte aus diesem Werk."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Häufige Fragen von Einkäufern zu unserem Werk.",
+      "items": [
+        {
+          "q": "Sind Sie Hersteller oder Handelsunternehmen?",
+          "a": "Ehrlich gesagt beides. Xiamen BestHome ist das Exportunternehmen; die Bambuszaun-Werkstätten in Huangshan, Anhui, wurden 2017 von unserer Gründerin gemeinsam mit einem Bambuszaun-Hersteller gegründet, der die Produktion leitet. Für einige Produkte arbeiten wir zusätzlich mit einigen Partnerwerkstätten in Anhui und Guangdong zusammen. Wir legen die Spezifikation fest und prüfen jede Charge selbst."
+        },
+        {
+          "q": "Wie lange dauert ein Auftrag?",
+          "a": "Muster dauern 5–10 Tage. Die Produktion dauert je nach Produkt und Saison etwa 15–30 Tage pro 40HC-Container. Die Hauptsaison läuft von September bis Juni – planen Sie Bestellungen für das Frühjahr daher frühzeitig."
+        },
+        {
+          "q": "Wie hoch ist die Mindestbestellmenge?",
+          "a": "Ein 20GP- oder 40HQ-Container. Sie können verschiedene Produkte und Größen in einem Container mischen, ohne Mindestmenge pro Artikel."
+        },
+        {
+          "q": "Können Sie mit meiner eigenen Marke verpacken?",
+          "a": "Ja: bedruckte Beutel, Farbeinleger, Hängeetiketten, Etiketten und Barcodes. Das ist bei jeder Menge möglich, der beste Stückpreis gilt jedoch ab etwa 500 Stück pro Größe."
+        },
+        {
+          "q": "Wie verhindern Sie Schimmel im Container?",
+          "a": "Kochen, Sonnentrocknung und Trockenkammer bringen den Bambus unter 15 % Feuchtigkeit, was wir vor dem Verladen mit einem Feuchtemessgerät prüfen. Die Rollen werden erst verpackt, wenn sie vollständig trocken sind."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Direkt ab Werk bestellen",
+      "title": "Planen Sie Ihren nächsten Container mit uns.",
+      "lead": "Nennen Sie uns die gewünschten Produkte, Größen und die Verpackung – wir antworten mit einem Preis und einem Produktionstermin.",
+      "ctaQuote": "Angebot anfordern",
+      "ctaContact": "Kontakt aufnehmen"
+    }
   }
 }

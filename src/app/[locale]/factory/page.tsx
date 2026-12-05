@@ -184,7 +184,7 @@ export default async function FactoryPage({
       {/* HEAD OFFICE (Xiamen) */}
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("office.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("office.title")}
@@ -234,7 +234,7 @@ export default async function FactoryPage({
       {/* QUALITY CONTROL */}
       <section className="section">
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("qc.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("qc.title")}
@@ -261,7 +261,7 @@ export default async function FactoryPage({
       {/* CAPACITY + TERMS */}
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("capacity.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("capacity.title")}
@@ -270,7 +270,7 @@ export default async function FactoryPage({
               {t("capacity.lead")}
             </p>
           </Reveal>
-          <Reveal as="div" className="size-chart-wrap" delay={1}>
+          <Reveal as="div" className="size-chart-wrap" style={{ maxWidth: "none" }} delay={1}>
             <table className="size-chart">
               <thead>
                 <tr>
@@ -290,7 +290,7 @@ export default async function FactoryPage({
               </tbody>
             </table>
           </Reveal>
-          <Reveal style={{ maxWidth: "960px" }}>
+          <Reveal>
             <table className="spec" style={{ marginTop: "28px" }}>
               <tbody>
                 {terms.map((row) => (
@@ -361,7 +361,7 @@ export default async function FactoryPage({
       {/* SUSTAINABILITY */}
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("green.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("green.title")}
@@ -386,7 +386,7 @@ export default async function FactoryPage({
       {/* GALLERY */}
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("gallery.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("gallery.title")}
@@ -403,7 +403,7 @@ export default async function FactoryPage({
       {/* MADE HERE */}
       <section className="section" style={{ background: "var(--bone-2)" }}>
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("links.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.7rem,3vw,2.4rem)" }}>
               {t("links.title")}
@@ -422,7 +422,7 @@ export default async function FactoryPage({
       {/* FAQ */}
       <section className="section">
         <div className="container">
-          <Reveal style={{ maxWidth: "62ch" }}>
+          <Reveal>
             <p className="eyebrow">{t("faq.eyebrow")}</p>
             <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.8rem,3vw,2.6rem)" }}>
               {t("faq.title")}

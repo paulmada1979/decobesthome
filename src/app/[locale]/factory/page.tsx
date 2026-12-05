@@ -30,7 +30,7 @@ const STEP_IMGS = [
   "container-loading",
 ];
 const OFFICE_IMGS = ["office-entrance", "office-lounge", "office-meeting-corner", "office-garden"];
-const QC_IMGS = ["qc-diameter", "qc-diameter-half-round", "qc-moisture", "qc-roll-unrolled"];
+const QC_IMGS = ["qc-diameter", "qc-diameter-half-round", "qc-moisture", "qc-roll-unrolled", "qc-wire-binding", "qc-surface-flaming"];
 const GALLERY_IMGS = [
   "raw-white-bamboo",
   "workers-wiring",

@@ -8768,7 +8768,7 @@
         },
         {
           "t": "Carga del contenedor",
-          "d": "Cargamos en la fábrica y el contenedor va por camión a Shanghái (pantallas Tonkin: Shenzhen). Se pueden combinar productos en un mismo contenedor.",
+          "d": "Cargamos en la fábrica y el contenedor va por camión a Shanghái. Se pueden combinar productos en un mismo contenedor.",
           "alt": "Trabajadores cargando rollos de valla de bambú embalados en un contenedor"
         }
       ]
@@ -8863,7 +8863,7 @@
         },
         {
           "k": "Puerto de carga",
-          "v": "Shanghái (pantallas Tonkin: Shenzhen)"
+          "v": "Shanghái"
         },
         {
           "k": "Alturas de los rollos",
@@ -8926,10 +8926,6 @@
         {
           "t": "Los recortes se convierten en combustible",
           "d": "Los restos de bambú se prensan en pellets de biomasa y se queman como combustible, también en el horno de carbonizado."
-        },
-        {
-          "t": "Trabajo local en los pueblos",
-          "d": "Las vallas se fabrican en los propios pueblos del bambú, por trabajadores de la zona que conocen el material."
         }
       ]
     },

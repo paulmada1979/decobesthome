@@ -8776,7 +8776,7 @@
         },
         {
           "t": "Container laden",
-          "d": "Wij laden bij de fabriek en de container gaat per vrachtwagen naar Shanghai (Tonkin-schermen: Shenzhen). Producten kunnen in één container worden gecombineerd.",
+          "d": "Wij laden bij de fabriek en de container gaat per vrachtwagen naar Shanghai. Producten kunnen in één container worden gecombineerd.",
           "alt": "Medewerkers laden verpakte bamboe schuttingrollen in een container"
         }
       ]
@@ -8871,7 +8871,7 @@
         },
         {
           "k": "Laadhaven",
-          "v": "Shanghai (Tonkin-schermen: Shenzhen)"
+          "v": "Shanghai"
         },
         {
           "k": "Hoogtes schuttingrollen",
@@ -8934,10 +8934,6 @@
         {
           "t": "Restafval wordt brandstof",
           "d": "Bamboeafval wordt tot biomassapellets geperst en als brandstof gebruikt — ook in de carbonisatieoven."
-        },
-        {
-          "t": "Werk in de dorpen",
-          "d": "De schuttingen worden in de bamboedorpen zelf gemaakt, door lokale medewerkers die het materiaal kennen."
         }
       ]
     },

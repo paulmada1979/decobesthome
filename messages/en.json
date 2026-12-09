@@ -8795,7 +8795,7 @@
         },
         {
           "t": "Loading the container",
-          "d": "We load at the factory and the container goes by truck to Shanghai (Tonkin screens: Shenzhen). Products can be mixed in one container.",
+          "d": "We load at the factory and the container goes by truck to Shanghai. Products can be mixed in one container.",
           "alt": "Workers loading packed bamboo fence rolls into a container"
         }
       ]
@@ -8890,7 +8890,7 @@
         },
         {
           "k": "Loading port",
-          "v": "Shanghai (Tonkin screens: Shenzhen)"
+          "v": "Shanghai"
         },
         {
           "k": "Fence roll heights",
@@ -8953,10 +8953,6 @@
         {
           "t": "Offcuts become fuel",
           "d": "Bamboo waste is pressed into biomass pellets and burned as fuel — including in the carbonizing kiln."
-        },
-        {
-          "t": "Local village work",
-          "d": "Fences are made in the bamboo villages themselves, by local workers who know the material."
         }
       ]
     },

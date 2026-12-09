@@ -8776,7 +8776,7 @@
         },
         {
           "t": "Beladen des Containers",
-          "d": "Wir beladen direkt im Werk; der Container fährt per Lkw nach Shanghai (Tonkin-Sichtschutz: Shenzhen). Verschiedene Produkte können in einem Container gemischt werden.",
+          "d": "Wir beladen direkt im Werk; der Container fährt per Lkw nach Shanghai. Verschiedene Produkte können in einem Container gemischt werden.",
           "alt": "Arbeiter laden verpackte Bambusmatten-Rollen in einen Container"
         }
       ]
@@ -8871,7 +8871,7 @@
         },
         {
           "k": "Verladehafen",
-          "v": "Shanghai (Tonkin-Sichtschutz: Shenzhen)"
+          "v": "Shanghai"
         },
         {
           "k": "Höhen der Rollmatten",
@@ -8934,10 +8934,6 @@
         {
           "t": "Verschnitt wird zu Brennstoff",
           "d": "Bambusreste werden zu Biomassepellets gepresst und als Brennstoff genutzt – auch im Karbonisierungsofen."
-        },
-        {
-          "t": "Arbeit in den Dörfern vor Ort",
-          "d": "Die Zäune entstehen direkt in den Bambusdörfern, gefertigt von Arbeitern aus der Region, die das Material kennen."
         }
       ]
     },

@@ -8776,7 +8776,7 @@
         },
         {
           "t": "Chargement du conteneur",
-          "d": "Nous chargeons à l'usine, puis le conteneur part par camion vers Shanghai (écrans en Tonkin : Shenzhen). Plusieurs produits peuvent être panachés dans un même conteneur.",
+          "d": "Nous chargeons à l'usine, puis le conteneur part par camion vers Shanghai. Plusieurs produits peuvent être panachés dans un même conteneur.",
           "alt": "Ouvriers chargeant des rouleaux de canisse bambou emballés dans un conteneur"
         }
       ]
@@ -8871,7 +8871,7 @@
         },
         {
           "k": "Port de chargement",
-          "v": "Shanghai (écrans en Tonkin : Shenzhen)"
+          "v": "Shanghai"
         },
         {
           "k": "Hauteurs des canisses",
@@ -8934,10 +8934,6 @@
         {
           "t": "Les chutes deviennent combustible",
           "d": "Les déchets de bambou sont pressés en granulés de biomasse et brûlés comme combustible — notamment dans le four de carbonisation."
-        },
-        {
-          "t": "Du travail dans les villages",
-          "d": "Les canisses sont fabriquées dans les villages du bambou eux-mêmes, par des ouvriers locaux qui connaissent la matière."
         }
       ]
     },

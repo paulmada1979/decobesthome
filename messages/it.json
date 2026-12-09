@@ -8768,7 +8768,7 @@
         },
         {
           "t": "Carico del container",
-          "d": "Carichiamo in fabbrica e il container raggiunge Shanghai su camion (frangivista Tonkin: Shenzhen). In un unico container si possono combinare prodotti diversi.",
+          "d": "Carichiamo in fabbrica e il container raggiunge Shanghai su camion. In un unico container si possono combinare prodotti diversi.",
           "alt": "Operai che caricano arelle in bambù imballate in un container"
         }
       ]
@@ -8863,7 +8863,7 @@
         },
         {
           "k": "Porto di carico",
-          "v": "Shanghai (frangivista Tonkin: Shenzhen)"
+          "v": "Shanghai"
         },
         {
           "k": "Altezze delle arelle",
@@ -8926,10 +8926,6 @@
         {
           "t": "Gli scarti diventano combustibile",
           "d": "Gli scarti di bambù vengono pressati in pellet di biomassa e bruciati come combustibile, anche nel forno di carbonizzazione."
-        },
-        {
-          "t": "Lavoro nei villaggi locali",
-          "d": "Le recinzioni nascono direttamente nei villaggi del bambù, per mano di operai del posto che conoscono il materiale."
         }
       ]
     },

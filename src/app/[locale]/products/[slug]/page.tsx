@@ -124,9 +124,11 @@ export default async function ProductDetailPage({
     ]),
   ];
 
-  const related = listedProducts
-    .filter((p) => p.id !== product.id)
-    .slice(0, 3)
+  const related = (
+    product.related
+      ? product.related.map((id) => products.find((p) => p.id === id)).filter((p): p is (typeof products)[number] => Boolean(p))
+      : listedProducts.filter((p) => p.id !== product.id).slice(0, 3)
+  )
     .map((p) => ({ ...p, order: products.findIndex((x) => x.id === p.id) + 1 }));
 
   // Category pages: tighter vertical rhythm and full-width text (no narrow column).

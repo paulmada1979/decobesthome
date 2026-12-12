@@ -42,6 +42,8 @@ export type Product = {
   gradePhotos?: string[];
   /** "In real spaces" showcase gallery images (paths); labels in messages {id}.showcase. */
   showcasePhotos?: string[];
+  /** Optional "Related products" ids for the bottom of the page (default: first 3 listed). */
+  related?: string[];
 };
 
 /** Authoritative catalog order (12 ranges). Names live in messages products.names.{id}. */
@@ -156,6 +158,7 @@ export const products: Product[] = [
     hasVariations: true,
     variationsFirst: true,
     variationDir: "blinds",
+    related: ["reed-fencing", "bamboo-room-dividers", "bamboo-rugs"],
     heroImage: "/images/blinds/hero.webp",
     gallery: [
       "/images/blinds/hero.webp",

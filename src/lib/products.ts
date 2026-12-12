@@ -157,7 +157,7 @@ export const products: Product[] = [
     hasAbout: true,
     hasVariations: true,
     variationDir: "curtains",
-    hiddenVariations: ["var-decorative.webp"],
+    hiddenVariations: ["var-decorative.webp", "var-blind.webp"],
     related: ["bamboo-blinds", "reed-fencing", "bamboo-room-dividers"],
     gallery: [
       "/images/curtains-hero-w.webp",

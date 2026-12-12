@@ -1703,7 +1703,34 @@
             "note": "Misure personalizzate su richiesta. I prezzi per container valgono per un 40HQ con misure piccole e grandi miste, non per una sola misura."
           },
           "metaTitle": "Tende in Bambù a Rullo e a Pacchetto | Ingrosso",
-          "metaDescription": "Tende a rullo e a pacchetto in bambù in 15 modelli, 8 larghezze (60–180 cm) e 3 lunghezze. Ca. 15.000 m² per 40HQ, marchio proprio, spedizione da Ningbo o Shanghai."
+          "metaDescription": "Tende a rullo e a pacchetto in bambù in 15 modelli, 8 larghezze (60–180 cm) e 3 lunghezze. Ca. 15.000 m² per 40HQ, marchio proprio, spedizione da Ningbo o Shanghai.",
+          "reed": {
+            "eyebrow": "Disponibili anche",
+            "title": "Tende in canna palustre",
+            "lead": "Canna palustre naturale al posto del bambù: tende a rullo e tende a pendere per finestre, porte e divisori, in canna naturale o carbonizzata (più scura).",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Tenda a rullo in canna palustre naturale",
+                "desc": "Tenda a rullo in canna palustre color sabbia chiaro con semplice tirante, per finestre."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Tenda a rullo carbonizzata",
+                "desc": "Tenda in canna palustre più scura trattata a calore, con un tono caldo e profondo."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Tenda a pendere in canna palustre",
+                "desc": "Tenda in canna palustre a pendere libera per porte e separé."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Tenda per finestra in canna palustre",
+                "desc": "Tenda in canna palustre a stelo fine per una filtrazione della luce morbida e uniforme."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Bambù naturale",

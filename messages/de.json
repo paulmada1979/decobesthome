@@ -1709,7 +1709,34 @@
             "note": "Sondergrößen auf Anfrage. Containerpreise gelten für einen 40HQ mit gemischten kleinen und großen Größen, nicht für nur eine Größe."
           },
           "metaTitle": "Bambusrollos & Raffrollos | Großhandel ab Fabrik",
-          "metaDescription": "Bambusrollos und Raffrollos in 15 Ausführungen, 8 Breiten (60–180 cm) und 3 Längen. Ca. 15.000 m² pro 40HQ, Private Label, Verladung ab Ningbo oder Shanghai."
+          "metaDescription": "Bambusrollos und Raffrollos in 15 Ausführungen, 8 Breiten (60–180 cm) und 3 Längen. Ca. 15.000 m² pro 40HQ, Private Label, Verladung ab Ningbo oder Shanghai.",
+          "reed": {
+            "eyebrow": "Ebenfalls erhältlich",
+            "title": "Schilfrohr-Vorhänge",
+            "lead": "Natürliches Schilfrohr statt Bambus: aufrollbare Schilfrollos und frei hängende Schilfvorhänge für Fenster, Türöffnungen und als Raumteiler, in natur oder karbonisiert (dunkler).",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Natürliches Schilfrohr-Rollo",
+                "desc": "Hellbeiges Schilfrohr-Rollo mit einfachem Zug für Fenster."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Karbonisiertes Rollo",
+                "desc": "Wärmebehandeltes, dunkleres Schilfrohr-Rollo mit warmem, tiefem Ton."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Schilfrohr-Hängevorhang",
+                "desc": "Frei hängender Schilfrohrvorhang für Türöffnungen und Raumteiler."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Schilfrohr-Fensterrollo",
+                "desc": "Feinhalmiges Schilfrohr-Rollo für weiche, gleichmäßige Lichtfilterung."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Natürlicher Bambus",

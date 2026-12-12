@@ -1709,7 +1709,34 @@
             "note": "Tailles sur mesure sur demande. Les prix conteneur s'entendent pour un 40HQ de tailles petites et grandes mélangées, pas une seule taille."
           },
           "metaTitle": "Stores en Bambou Enrouleurs & Bateau | Grossiste Usine",
-          "metaDescription": "Stores enrouleurs et stores bateau en bambou : 15 modèles, 8 largeurs (60–180 cm) et 3 longueurs. Env. 15 000 m² par 40HQ, marque propre, départ Ningbo ou Shanghai."
+          "metaDescription": "Stores enrouleurs et stores bateau en bambou : 15 modèles, 8 largeurs (60–180 cm) et 3 longueurs. Env. 15 000 m² par 40HQ, marque propre, départ Ningbo ou Shanghai.",
+          "reed": {
+            "eyebrow": "Également disponible",
+            "title": "Rideaux en roseau",
+            "lead": "Du roseau naturel à la place du bambou : stores enrouleurs en roseau et rideaux suspendus pour fenêtres, portes et séparations de pièce, en roseau naturel ou carbonisé (plus foncé).",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Store enrouleur en roseau naturel",
+                "desc": "Store enrouleur en roseau ton clair avec un simple tirage, pour les fenêtres."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Store enrouleur carbonisé",
+                "desc": "Store en roseau plus foncé, traité à la chaleur, à la teinte chaude et profonde."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Rideau de roseau suspendu",
+                "desc": "Rideau de roseau à suspension libre pour les portes et les cloisons."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Store de fenêtre en roseau",
+                "desc": "Store en roseau à fins brins pour un filtrage de la lumière doux et uniforme."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Bambou naturel",

@@ -1709,7 +1709,34 @@
             "note": "Maatwerk op aanvraag. Containerprijzen gelden voor een 40HQ met gemixte kleine en grote maten, niet voor één maat."
           },
           "metaTitle": "Bamboe Rolgordijnen & Vouwgordijnen | Groothandel",
-          "metaDescription": "Bamboe rolgordijnen en vouwgordijnen in 15 uitvoeringen, 8 breedtes (60–180 cm) en 3 lengtes. Ca. 15.000 m² per 40HQ, private label, verscheept vanuit Ningbo of Shanghai."
+          "metaDescription": "Bamboe rolgordijnen en vouwgordijnen in 15 uitvoeringen, 8 breedtes (60–180 cm) en 3 lengtes. Ca. 15.000 m² per 40HQ, private label, verscheept vanuit Ningbo of Shanghai.",
+          "reed": {
+            "eyebrow": "Ook leverbaar",
+            "title": "Rietgordijnen",
+            "lead": "Natuurlijk riet in plaats van bamboe: oprolbare rieten rolgordijnen en vrij hangende rietgordijnen voor ramen, deuropeningen en als roomdivider, in naturel of gecarboniseerd (donkerder) riet.",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Natuurlijk rieten rolgordijn",
+                "desc": "Lichtbruin rieten rolgordijn met een eenvoudig trekkoord voor ramen."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Gecarboniseerd rolgordijn",
+                "desc": "Warmtebehandeld, donkerder rietgordijn met een warme, diepe tint."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Hangend rietgordijn",
+                "desc": "Vrijhangend rietgordijn voor deuropeningen en kamerschermen."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Rieten raamgordijn",
+                "desc": "Fijngesteeld rietgordijn voor een zachte, gelijkmatige lichtfiltering."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Natuurlijk bamboe",

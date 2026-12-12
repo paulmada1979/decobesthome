@@ -1703,7 +1703,34 @@
             "note": "Medidas a medida bajo pedido. Los precios por contenedor son para un 40HQ con medidas pequeñas y grandes mezcladas, no una sola medida."
           },
           "metaTitle": "Estores de Bambú Enrollables y Plegables | Mayorista",
-          "metaDescription": "Estores enrollables y plegables de bambú en 15 modelos, 8 anchos (60–180 cm) y 3 largos. Aprox. 15.000 m² por 40HQ, marca propia, envío desde Ningbo o Shanghái."
+          "metaDescription": "Estores enrollables y plegables de bambú en 15 modelos, 8 anchos (60–180 cm) y 3 largos. Aprox. 15.000 m² por 40HQ, marca propia, envío desde Ningbo o Shanghái.",
+          "reed": {
+            "eyebrow": "También disponible",
+            "title": "Cortinas de junco",
+            "lead": "Junco natural en lugar de bambú: estores enrollables y cortinas colgantes de junco para ventanas, puertas y separadores de ambientes, en junco natural o carbonizado (más oscuro).",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Estor enrollable de junco natural",
+                "desc": "Estor enrollable de junco en tono tostado claro con un sencillo tiro para ventanas."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Estor enrollable carbonizado",
+                "desc": "Estor de junco más oscuro tratado térmicamente, con un tono cálido y profundo."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Cortina de junco colgante",
+                "desc": "Cortina de junco de caída libre para vanos y separadores de ambientes."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Estor de junco para ventana",
+                "desc": "Estor de junco de caña fina para un filtrado de luz suave y uniforme."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Bambú natural",

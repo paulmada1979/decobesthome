@@ -1710,7 +1710,34 @@
             "note": "Custom sizes on request. Container prices are for a 40HQ with mixed small and large sizes, not one size only."
           },
           "metaTitle": "Bamboo Blinds & Roman Shades | Wholesale Factory Direct",
-          "metaDescription": "Bamboo roll-up blinds and Roman shades in 15 styles, 8 widths (60–180 cm) and 3 lengths. About 15,000 m² per 40HQ, private label, shipped from Ningbo or Shanghai."
+          "metaDescription": "Bamboo roll-up blinds and Roman shades in 15 styles, 8 widths (60–180 cm) and 3 lengths. About 15,000 m² per 40HQ, private label, shipped from Ningbo or Shanghai.",
+          "reed": {
+            "eyebrow": "Also available",
+            "title": "Reed curtains",
+            "lead": "Natural reed instead of bamboo: roll-up reed blinds and free-hanging reed curtains for windows, doorways and room dividers, in natural or carbonized (darker) reed.",
+            "items": [
+              {
+                "img": "var-natural.webp",
+                "title": "Natural reed roller blind",
+                "desc": "Light-tan reed roller blind with a simple pull for windows."
+              },
+              {
+                "img": "var-carbonized.webp",
+                "title": "Carbonized roller blind",
+                "desc": "Heat-treated darker reed blind with a warm, deep tone."
+              },
+              {
+                "img": "var-decorative.webp",
+                "title": "Hanging reed curtain",
+                "desc": "Free-hanging reed curtain for doorways and room dividers."
+              },
+              {
+                "img": "var-blind.webp",
+                "title": "Reed window blind",
+                "desc": "Fine-stem reed blind for soft, even light filtering."
+              }
+            ]
+          }
         },
         "bamboo-rugs": {
           "eyebrow": "Natural bamboo",

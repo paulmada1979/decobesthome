@@ -44,6 +44,8 @@ export type Product = {
   showcasePhotos?: string[];
   /** Optional "Related products" ids for the bottom of the page (default: first 3 listed). */
   related?: string[];
+  /** Extra variation groups under the main range: messages key under items.{id} + image folder. */
+  extraVariations?: { key: string; dir: string }[];
 };
 
 /** Authoritative catalog order (12 ranges). Names live in messages products.names.{id}. */
@@ -158,6 +160,7 @@ export const products: Product[] = [
     hasVariations: true,
     variationsFirst: true,
     variationDir: "blinds",
+    extraVariations: [{ key: "reed", dir: "curtains" }],
     related: ["reed-fencing", "bamboo-room-dividers", "bamboo-rugs"],
     heroImage: "/images/blinds/hero.webp",
     gallery: [

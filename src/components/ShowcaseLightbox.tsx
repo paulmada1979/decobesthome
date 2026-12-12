@@ -17,7 +17,15 @@ const ZoomIcon = () => (
   </span>
 );
 
-export default function ShowcaseLightbox({ images }: { images: ShowcaseImage[] }) {
+/** layout "masonry" (default): inspiration-style cards with captions.
+ *  layout "grid": the product-page "In real spaces" 3-column grid, click to enlarge. */
+export default function ShowcaseLightbox({
+  images,
+  layout = "masonry",
+}: {
+  images: ShowcaseImage[];
+  layout?: "masonry" | "grid";
+}) {
   const [index, setIndex] = useState<number | null>(null);
 
   const open = index !== null;
@@ -45,6 +53,17 @@ export default function ShowcaseLightbox({ images }: { images: ShowcaseImage[] }
 
   return (
     <>
+      {layout === "grid" ? (
+        <div className="showcase-grid">
+          {images.map((img, i) => (
+            <button key={img.src} className="ph ph-zoom" onClick={() => setIndex(i)} aria-label={img.label}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img loading="lazy" src={img.src} alt={img.label} />
+              <ZoomIcon />
+            </button>
+          ))}
+        </div>
+      ) : (
       <div className="insp-grid insp-grid--sm" style={{ marginTop: "clamp(24px,3vw,40px)" }}>
         {images.map((img, i) => (
           <button
@@ -62,6 +81,7 @@ export default function ShowcaseLightbox({ images }: { images: ShowcaseImage[] }
           </button>
         ))}
       </div>
+      )}
 
       <div className={`lightbox${open ? " open" : ""}`} role="dialog" aria-modal="true">
         <span className="lb-count">{open ? `${index + 1} / ${images.length}` : ""}</span>

@@ -408,13 +408,11 @@ export default async function ProductDetailPage({
                 />
               </Reveal>
             ) : (
-              <Reveal as="div" className="showcase-grid" delay={1}>
-                {product.showcasePhotos.map((src, i) => (
-                  <div className="ph" key={src}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img loading="lazy" src={src} alt={`${name} ${i + 1}`} />
-                  </div>
-                ))}
+              <Reveal delay={1}>
+                <ShowcaseLightbox
+                  layout="grid"
+                  images={product.showcasePhotos.map((src, i) => ({ src, label: `${name} · ${i + 1}` }))}
+                />
               </Reveal>
             )}
           </div>

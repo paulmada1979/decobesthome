@@ -1610,12 +1610,14 @@
             "lead": "Stores enrouleurs ou rideaux à suspension libre, naturels ou carbonisés — choisissez le style adapté à votre fenêtre ou à votre porte.",
             "items": [
               {
-                "img": "var-natural.webp",
+                "img": "front-natural.webp",
+                "img2": "side-natural.webp",
                 "title": "Store enrouleur en roseau naturel",
                 "desc": "Store enrouleur en roseau ton clair avec un simple tirage, pour les fenêtres."
               },
               {
-                "img": "var-carbonized.webp",
+                "img": "front-carbonized.webp",
+                "img2": "side-carbonized.webp",
                 "title": "Store enrouleur carbonisé",
                 "desc": "Store en roseau plus foncé, traité à la chaleur, à la teinte chaude et profonde."
               },

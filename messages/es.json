@@ -1604,12 +1604,14 @@
             "lead": "Estores enrollables o cortinas de caída libre, en natural o carbonizado: elija el estilo para su ventana o vano.",
             "items": [
               {
-                "img": "var-natural.webp",
+                "img": "front-natural.webp",
+                "img2": "side-natural.webp",
                 "title": "Estor enrollable de junco natural",
                 "desc": "Estor enrollable de junco en tono tostado claro con un sencillo tiro para ventanas."
               },
               {
-                "img": "var-carbonized.webp",
+                "img": "front-carbonized.webp",
+                "img2": "side-carbonized.webp",
                 "title": "Estor enrollable carbonizado",
                 "desc": "Estor de junco más oscuro tratado térmicamente, con un tono cálido y profundo."
               },

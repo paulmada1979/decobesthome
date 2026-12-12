@@ -65,7 +65,7 @@ const ArrowOut = () => (
 );
 
 type Block = { p: string } | { h2: string } | { h3: string } | { ul: string[] };
-type Variation = { img: string; title: string; desc: string; href?: string };
+type Variation = { img: string; img2?: string; title: string; desc: string; href?: string };
 
 /** Watermarked banner of a product page, for the category-page banner strip. */
 function stripBanner(href: string): string | undefined {
@@ -161,9 +161,15 @@ export default async function ProductDetailPage({
             const v = { ...raw, href: raw.href ?? variantHrefForCard(product.slug, raw.img) };
             const inner = (
               <>
-                <div className="ph">
+                <div className={v.img2 ? "ph ph-flip" : "ph"}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img loading="lazy" src={`/images/${product.variationDir}/${v.img}`} alt={v.title} />
+                  {v.img2 && (
+                    // second view (e.g. side view), shown on hover / tap
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img loading="lazy" className="alt" src={`/images/${product.variationDir}/${v.img2}`} alt="" aria-hidden="true" />
+                  )}
+                  {v.img2 && <span className="flip-dots" aria-hidden="true"><i /><i /></span>}
                 </div>
                 <div className="body">
                   <h3 className="h4">{v.title}</h3>

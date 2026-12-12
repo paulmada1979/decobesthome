@@ -624,6 +624,15 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
 .var-card .ph{ aspect-ratio:1/1; overflow:hidden; background:var(--sand); }
 .var-card .ph img{ width:100%; height:100%; object-fit:cover; transition:transform .8s var(--ease); }
 .var-card:hover .ph img{ transform:scale(1.05); }
+/* two-view card (front + side): side view fades in on hover/focus/tap */
+.var-card .ph-flip{ position:relative; }
+.var-card .ph-flip .alt{ position:absolute; inset:0; opacity:0; transition:opacity .45s var(--ease), transform .8s var(--ease); }
+.var-card:hover .ph-flip .alt, .var-card:focus-within .ph-flip .alt, .var-card:active .ph-flip .alt{ opacity:1; }
+.flip-dots{ position:absolute; left:50%; bottom:10px; transform:translateX(-50%); display:flex; gap:6px; padding:5px 7px; border-radius:99px; background:rgba(35,42,31,.35); }
+.flip-dots i{ width:6px; height:6px; border-radius:50%; background:#fff; opacity:.95; transition:opacity .3s; }
+.flip-dots i:last-child{ opacity:.4; }
+.var-card:hover .flip-dots i:first-child, .var-card:focus-within .flip-dots i:first-child{ opacity:.4; }
+.var-card:hover .flip-dots i:last-child, .var-card:focus-within .flip-dots i:last-child{ opacity:.95; }
 .var-card .body{ padding:16px 16px 18px; }
 .var-card .body h3{ font-size:1.02rem; line-height:1.2; }
 .var-card .body p{ margin-top:7px; font-size:.86rem; line-height:1.5; }

@@ -1604,12 +1604,14 @@
             "lead": "مصدّات لفّ أو ستائر معلّقة بحرية، طبيعية أو مكربنة — اختر الطراز المناسب لنافذتك أو مدخلك.",
             "items": [
               {
-                "img": "var-natural.webp",
+                "img": "front-natural.webp",
+                "img2": "side-natural.webp",
                 "title": "مصدّ لفّ من القصب الطبيعي",
                 "desc": "مصدّ لفّ من القصب بلون بُنّي فاتح مع سحب بسيط للنوافذ."
               },
               {
-                "img": "var-carbonized.webp",
+                "img": "front-carbonized.webp",
+                "img2": "side-carbonized.webp",
                 "title": "مصدّ لفّ مكربن",
                 "desc": "مصدّ من القصب المعالَج حرارياً بلون أغمق ودرجة دافئة وعميقة."
               },

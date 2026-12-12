@@ -1604,12 +1604,14 @@
             "lead": "Tende a rullo o tende a pendere libera, naturali o carbonizzate: scelga lo stile per la Sua finestra o porta.",
             "items": [
               {
-                "img": "var-natural.webp",
+                "img": "front-natural.webp",
+                "img2": "side-natural.webp",
                 "title": "Tenda a rullo in canna palustre naturale",
                 "desc": "Tenda a rullo in canna palustre color sabbia chiaro con semplice tirante, per finestre."
               },
               {
-                "img": "var-carbonized.webp",
+                "img": "front-carbonized.webp",
+                "img2": "side-carbonized.webp",
                 "title": "Tenda a rullo carbonizzata",
                 "desc": "Tenda in canna palustre più scura trattata a calore, con un tono caldo e profondo."
               },

@@ -1540,10 +1540,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Populaire · Décoration d'intérieur",
-          "lead": "Stores enrouleurs et rideaux suspendus en roseau naturel — une lumière douce et filtrée et de l’intimité pour fenêtres, portes et terrasses. Sur mesure, en direct d’usine.",
+          "lead": "Stores enrouleurs en roseau naturel — une lumière douce et filtrée et de l’intimité pour fenêtres, portes et terrasses. Sur mesure, en direct d’usine.",
           "pill": "Écologique · 100 % naturel",
           "name": "Rideaux en roseau",
-          "desc": "Tissés à partir de tiges de roseau naturel, ces stores enrouleurs et rideaux suspendus filtrent le soleil en une lueur chaude et douce tout en apportant intimité et texture. Une façon naturelle et durable d’habiller fenêtres, portes et séparations, à l’intérieur comme à l’extérieur.",
+          "desc": "Tissés à partir de tiges de roseau naturel, ces stores enrouleurs filtrent le soleil en une lueur chaude et douce tout en apportant intimité et texture. Une façon naturelle et durable d’habiller fenêtres, portes vitrées et terrasses couvertes.",
           "spec": [
             {
               "k": "Matériau",
@@ -1551,7 +1551,7 @@
             },
             {
               "k": "Formats",
-              "v": "Stores enrouleurs · rideaux suspendus"
+              "v": "Stores enrouleurs à cordon"
             },
             {
               "k": "Finition",
@@ -1563,7 +1563,7 @@
             },
             {
               "k": "Utilisation",
-              "v": "Fenêtres, portes, cloisons, terrasses"
+              "v": "Fenêtres, portes vitrées, terrasses, pergolas"
             },
             {
               "k": "MOQ et OEM",
@@ -1579,16 +1579,16 @@
             "title": "Une lumière douce et tamisée — naturellement",
             "body": [
               {
-                "p": "Tissés à partir de fines tiges de roseau naturel, ces stores et rideaux filtrent la lumière vive en une lueur chaude et diffuse — la pièce s’adoucit tout en restant claire et intime."
+                "p": "Tissés à partir de fines tiges de roseau naturel, ces stores enrouleurs filtrent la lumière vive en une lueur chaude et diffuse — la pièce s’adoucit tout en restant claire et intime."
               },
               {
-                "p": "Ils conviennent aux fenêtres, aux portes et aux séparations ouvertes, à l’intérieur ou sous une terrasse couverte, et apportent la même texture naturelle et la même chaleur que nos canisses en roseau."
+                "p": "Ils conviennent aux fenêtres et portes vitrées à l’intérieur, ou à une terrasse couverte ou une pergola à l’extérieur, et apportent la même texture naturelle et la même chaleur que nos canisses en roseau."
               },
               {
-                "h3": "Stores enrouleurs ou rideaux suspendus"
+                "h3": "Enroulement simple, naturel ou carbonisé"
               },
               {
-                "p": "Optez pour des stores enrouleurs lisses dotés d'un simple mécanisme à tirage pour vos fenêtres, ou pour des rideaux de roseau à suspension libre pour vos portes et cloisons — disponibles en finition naturelle ou carbonisée (plus foncée)."
+                "p": "Un simple cordon permet d’enrouler le store à la hauteur voulue et de le redescendre. Choisissez un roseau naturel clair ou carbonisé (traité à la chaleur, plus foncé), en largeurs et hauteurs standard ou sur mesure."
               },
               {
                 "h3": "Pourquoi le roseau naturel"
@@ -1606,8 +1606,8 @@
           },
           "variations": {
             "eyebrow": "Variantes",
-            "title": "Stores et rideaux en roseau",
-            "lead": "Stores enrouleurs ou rideaux à suspension libre, naturels ou carbonisés — choisissez le style adapté à votre fenêtre ou à votre porte.",
+            "title": "Stores enrouleurs en roseau",
+            "lead": "Roseau naturel ou carbonisé, avec un simple cordon — choisissez le style pour votre fenêtre ou terrasse.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1634,7 +1634,7 @@
             ]
           },
           "metaTitle": "Rideaux en Roseau & Stores Enrouleurs en Roseau | Gros, direct usine",
-          "metaDescription": "Stores enrouleurs et rideaux suspendus en roseau naturel, finition naturelle ou carbonisée, tailles standard et sur mesure. Vente en gros direct usine, marque privée possible."
+          "metaDescription": "Stores enrouleurs en roseau naturel, finition naturelle ou carbonisée, tailles standard et sur mesure pour fenêtres, portes et terrasses. Vente en gros direct usine, marque privée possible."
         },
         "bamboo-blinds": {
           "eyebrow": "Intérieur · Décoration de fenêtre",

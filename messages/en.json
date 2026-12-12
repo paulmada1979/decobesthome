@@ -1541,10 +1541,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Popular · Interior décor",
-          "lead": "Natural reed roller blinds and hanging reed curtains — soft, filtered light and privacy for windows, doorways and patios. Made to size, factory-direct.",
+          "lead": "Natural reed roller blinds — soft, filtered light and privacy for windows, doors and patios. Made to size, factory-direct.",
           "pill": "Eco-friendly · 100% natural",
           "name": "Reed curtains",
-          "desc": "Woven from natural reed stems, these roller blinds and hanging curtains filter sunlight into a warm, soft glow while adding privacy and texture. A natural, sustainable way to dress windows, doorways and dividers indoors and out.",
+          "desc": "Woven from natural reed stems, these roll-up blinds filter sunlight into a warm, soft glow while adding privacy and texture. A natural, sustainable way to dress windows, glass doors and covered patios.",
           "spec": [
             {
               "k": "Material",
@@ -1552,7 +1552,7 @@
             },
             {
               "k": "Formats",
-              "v": "Roller blinds · hanging curtains"
+              "v": "Roll-up blinds with pull cord"
             },
             {
               "k": "Finish",
@@ -1564,7 +1564,7 @@
             },
             {
               "k": "Use",
-              "v": "Windows, doorways, room dividers, patios"
+              "v": "Windows, glass doors, patios, pergolas"
             },
             {
               "k": "MOQ & OEM",
@@ -1580,16 +1580,16 @@
             "title": "Soft, filtered light — naturally",
             "body": [
               {
-                "p": "Woven from slender natural reed stems, these roller blinds and curtains filter harsh sunlight into a warm, diffused glow — softening a room while keeping it bright and private."
+                "p": "Woven from slender natural reed stems, these roller blinds filter harsh sunlight into a warm, diffused glow — softening a room while keeping it bright and private."
               },
               {
-                "p": "They suit windows, doorways and open partitions alike, indoors or on a covered patio, bringing the same organic texture and warmth as our reed fencing into the home."
+                "p": "They suit windows and glass doors indoors, or a covered patio or pergola outside, bringing the same organic texture and warmth as our reed fencing into the home."
               },
               {
-                "h3": "Roller blinds or hanging curtains"
+                "h3": "Simple roll-up, natural or carbonized"
               },
               {
-                "p": "Choose smooth roller blinds with a simple pull mechanism for windows, or free-hanging reed curtains for doorways and room dividers — both in a natural or carbonized (darker) finish."
+                "p": "A simple pull cord rolls the blind up to any height and lets it down again. Choose natural light-tan reed or carbonized (heat-treated, darker) reed, in standard or custom widths and drops."
               },
               {
                 "h3": "Why natural reed"
@@ -1607,8 +1607,8 @@
           },
           "variations": {
             "eyebrow": "Variations",
-            "title": "Reed blinds & curtains",
-            "lead": "Roller blinds or free-hanging curtains, natural or carbonized — choose the style for your window or doorway.",
+            "title": "Reed roller blinds",
+            "lead": "Natural or carbonized reed, with a simple pull cord — choose the style for your window or patio.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1635,7 +1635,7 @@
             ]
           },
           "metaTitle": "Reed Curtains & Reed Roller Blinds | Wholesale Factory Direct",
-          "metaDescription": "Natural reed roller blinds and hanging reed curtains, natural or carbonized, in standard and custom sizes. Factory-direct wholesale, private label welcome."
+          "metaDescription": "Natural reed roller blinds in natural or carbonized finish, standard and custom sizes, for windows, doors and patios. Factory-direct wholesale, private label welcome."
         },
         "bamboo-blinds": {
           "eyebrow": "Interior · Window décor",

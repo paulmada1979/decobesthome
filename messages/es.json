@@ -1534,10 +1534,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Popular · Decoración de interiores",
-          "lead": "Estores enrollables y cortinas colgantes de junco natural: luz suave y filtrada e intimidad para ventanas, puertas y terrazas. A medida, directo de fábrica.",
+          "lead": "Estores enrollables de junco natural: luz suave y filtrada e intimidad para ventanas, puertas y terrazas. A medida, directo de fábrica.",
           "pill": "Ecológico · 100 % natural",
           "name": "Cortinas de junco",
-          "desc": "Tejidos con tallos de junco natural, estos estores enrollables y cortinas colgantes filtran el sol en un brillo cálido y suave, aportando intimidad y textura. Una forma natural y sostenible de vestir ventanas, puertas y separadores, dentro y fuera.",
+          "desc": "Tejidos con tallos de junco natural, estos estores enrollables filtran el sol en un brillo cálido y suave, aportando intimidad y textura. Una forma natural y sostenible de vestir ventanas, puertas de cristal y terrazas cubiertas.",
           "spec": [
             {
               "k": "Material",
@@ -1545,7 +1545,7 @@
             },
             {
               "k": "Formatos",
-              "v": "Estores enrollables · cortinas colgantes"
+              "v": "Estores enrollables con cordón"
             },
             {
               "k": "Acabado",
@@ -1557,7 +1557,7 @@
             },
             {
               "k": "Uso",
-              "v": "Ventanas, vanos, separadores de ambientes, patios"
+              "v": "Ventanas, puertas de cristal, terrazas, pérgolas"
             },
             {
               "k": "MOQ y OEM",
@@ -1573,16 +1573,16 @@
             "title": "Luz suave y tamizada, de forma natural",
             "body": [
               {
-                "p": "Tejidos con finos tallos de junco natural, estos estores y cortinas filtran la luz intensa en un brillo cálido y difuso: suavizan la estancia y la mantienen luminosa y privada."
+                "p": "Tejidos con finos tallos de junco natural, estos estores enrollables filtran la luz intensa en un brillo cálido y difuso: suavizan la estancia y la mantienen luminosa y privada."
               },
               {
-                "p": "Sirven para ventanas, puertas y separaciones abiertas, en interior o en una terraza cubierta, y aportan la misma textura natural y calidez que nuestras cañizos de junco."
+                "p": "Sirven para ventanas y puertas de cristal en interior, o para una terraza cubierta o pérgola en exterior, y aportan la misma textura natural y calidez que nuestros cañizos de junco."
               },
               {
-                "h3": "Estores enrollables o cortinas colgantes"
+                "h3": "Enrollado sencillo, natural o carbonizado"
               },
               {
-                "p": "Elija estores enrollables lisos con un sencillo mecanismo de tiro para las ventanas, o cortinas de junco de caída libre para vanos y separadores de ambientes, ambos en acabado natural o carbonizado (más oscuro)."
+                "p": "Un sencillo cordón enrolla el estor a la altura que quiera y lo vuelve a bajar. Elija junco natural claro o carbonizado (tratado con calor, más oscuro), en anchos y caídas estándar o a medida."
               },
               {
                 "h3": "Por qué junco natural"
@@ -1600,8 +1600,8 @@
           },
           "variations": {
             "eyebrow": "Variantes",
-            "title": "Estores y cortinas de junco",
-            "lead": "Estores enrollables o cortinas de caída libre, en natural o carbonizado: elija el estilo para su ventana o vano.",
+            "title": "Estores enrollables de junco",
+            "lead": "Junco natural o carbonizado, con un sencillo cordón: elija el estilo para su ventana o terraza.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1628,7 +1628,7 @@
             ]
           },
           "metaTitle": "Cortinas de Junco y Estores Enrollables de Junco | Mayorista, directo de fábrica",
-          "metaDescription": "Estores enrollables y cortinas colgantes de junco natural, acabado natural o carbonizado, en medidas estándar y a medida. Venta mayorista directa de fábrica, marca blanca disponible."
+          "metaDescription": "Estores enrollables de junco natural, acabado natural o carbonizado, en medidas estándar y a medida para ventanas, puertas y terrazas. Venta mayorista directa de fábrica, marca blanca disponible."
         },
         "bamboo-blinds": {
           "eyebrow": "Interior · Decoración de ventanas",

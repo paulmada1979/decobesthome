@@ -1534,10 +1534,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Popolare · Décor d'interni",
-          "lead": "Tende a rullo e tende a pendere in canna palustre naturale: luce morbida e filtrata e privacy per finestre, porte e terrazze. Su misura, direttamente dalla fabbrica.",
+          "lead": "Tende a rullo in canna palustre naturale: luce morbida e filtrata e privacy per finestre, porte e terrazze. Su misura, direttamente dalla fabbrica.",
           "pill": "Ecologico · 100% naturale",
           "name": "Tende in canna palustre",
-          "desc": "Intrecciate con steli di canna palustre naturale, queste tende a rullo e a pendere filtrano il sole in un bagliore caldo e morbido, aggiungendo privacy e texture. Un modo naturale e sostenibile per vestire finestre, porte e divisori, dentro e fuori.",
+          "desc": "Intrecciate con steli di canna palustre naturale, queste tende a rullo filtrano il sole in un bagliore caldo e morbido, aggiungendo privacy e texture. Un modo naturale e sostenibile per vestire finestre, porte vetrate e terrazze coperte.",
           "spec": [
             {
               "k": "Materiale",
@@ -1545,7 +1545,7 @@
             },
             {
               "k": "Formati",
-              "v": "Tende a rullo · tende a pendere"
+              "v": "Tende a rullo con cordino"
             },
             {
               "k": "Finitura",
@@ -1557,7 +1557,7 @@
             },
             {
               "k": "Utilizzo",
-              "v": "Finestre, porte, separé, patii"
+              "v": "Finestre, porte vetrate, terrazze, pergole"
             },
             {
               "k": "MOQ e OEM",
@@ -1573,16 +1573,16 @@
             "title": "Luce morbida e filtrata, in modo naturale",
             "body": [
               {
-                "p": "Intrecciate con sottili steli di canna palustre naturale, queste tende filtrano la luce intensa in un bagliore caldo e diffuso: la stanza si addolcisce restando luminosa e riservata."
+                "p": "Intrecciate con sottili steli di canna palustre naturale, queste tende a rullo filtrano la luce intensa in un bagliore caldo e diffuso: la stanza si addolcisce restando luminosa e riservata."
               },
               {
-                "p": "Sono adatte a finestre, porte e divisori aperti, in casa o sotto una terrazza coperta, e portano in casa la stessa texture naturale e lo stesso calore delle nostre arelle in canna."
+                "p": "Sono adatte a finestre e porte vetrate in casa, o a una terrazza coperta o pergola all’esterno, e portano la stessa texture naturale e lo stesso calore delle nostre arelle in canna."
               },
               {
-                "h3": "Tende a rullo o tende a pendere"
+                "h3": "Avvolgimento semplice, naturale o carbonizzata"
               },
               {
-                "p": "Scelga le pratiche tende a rullo con un semplice meccanismo a tirante per le finestre, oppure le tende in canna palustre a pendere libera per porte e separé, entrambe in finitura naturale o carbonizzata (più scura)."
+                "p": "Un semplice cordino arrotola la tenda all’altezza desiderata e la fa riscendere. Scegli canna naturale chiara o carbonizzata (trattata a caldo, più scura), in larghezze e altezze standard o su misura."
               },
               {
                 "h3": "Perché la canna palustre naturale"
@@ -1600,8 +1600,8 @@
           },
           "variations": {
             "eyebrow": "Varianti",
-            "title": "Tende a rullo e tende in canna",
-            "lead": "Tende a rullo o tende a pendere libera, naturali o carbonizzate: scelga lo stile per la Sua finestra o porta.",
+            "title": "Tende a rullo in canna",
+            "lead": "Canna naturale o carbonizzata, con un semplice cordino: scegli lo stile per la tua finestra o terrazza.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1628,7 +1628,7 @@
             ]
           },
           "metaTitle": "Tende in Canna Palustre e Tende a Rullo in Canna | Ingrosso dalla fabbrica",
-          "metaDescription": "Tende a rullo e tende a pendere in canna palustre naturale, finitura naturale o carbonizzata, misure standard e su misura. Ingrosso diretto dalla fabbrica, private label disponibile."
+          "metaDescription": "Tende a rullo in canna palustre naturale, finitura naturale o carbonizzata, misure standard e su misura per finestre, porte e terrazze. Ingrosso diretto dalla fabbrica, private label disponibile."
         },
         "bamboo-blinds": {
           "eyebrow": "Interni · Decorazione finestre",

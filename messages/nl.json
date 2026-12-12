@@ -1540,10 +1540,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Populair · Interieurdecoratie",
-          "lead": "Rieten rolgordijnen en hangende rietgordijnen — zacht, gefilterd licht en privacy voor ramen, deuropeningen en terrassen. Op maat gemaakt, direct van de fabriek.",
+          "lead": "Rieten rolgordijnen — zacht, gefilterd licht en privacy voor ramen, deuren en terrassen. Op maat gemaakt, direct van de fabriek.",
           "pill": "Milieuvriendelijk · 100% natuurlijk",
           "name": "Rietgordijnen",
-          "desc": "Geweven van natuurlijke rietstengels filteren deze rolgordijnen en hanggordijnen het zonlicht tot een warme, zachte gloed en geven ze privacy en textuur. Een natuurlijke, duurzame manier om ramen, deuropeningen en scheidingen binnen en buiten aan te kleden.",
+          "desc": "Geweven van natuurlijke rietstengels filteren deze oprolbare gordijnen het zonlicht tot een warme, zachte gloed en geven ze privacy en textuur. Een natuurlijke, duurzame manier om ramen, glazen deuren en overkapte terrassen aan te kleden.",
           "spec": [
             {
               "k": "Materiaal",
@@ -1551,7 +1551,7 @@
             },
             {
               "k": "Uitvoeringen",
-              "v": "Rolgordijnen · hanggordijnen"
+              "v": "Rolgordijnen met trekkoord"
             },
             {
               "k": "Afwerking",
@@ -1563,7 +1563,7 @@
             },
             {
               "k": "Toepassing",
-              "v": "Ramen, deuropeningen, kamerschermen, terrassen"
+              "v": "Ramen, glazen deuren, terrassen, pergola's"
             },
             {
               "k": "MOQ & OEM",
@@ -1579,16 +1579,16 @@
             "title": "Zacht, gefilterd licht — op natuurlijke wijze",
             "body": [
               {
-                "p": "Geweven van slanke natuurlijke rietstengels filteren deze rolgordijnen en gordijnen fel zonlicht tot een warme, diffuse gloed — de ruimte wordt zachter maar blijft licht en privé."
+                "p": "Geweven van slanke natuurlijke rietstengels filteren deze rolgordijnen fel zonlicht tot een warme, diffuse gloed — de ruimte wordt zachter maar blijft licht en privé."
               },
               {
-                "p": "Ze passen bij ramen, deuropeningen en open scheidingen, binnen of onder een overkapping, en brengen dezelfde natuurlijke textuur en warmte als onze rietmatten in huis."
+                "p": "Ze passen bij ramen en glazen deuren binnen, of buiten onder een overkapping of pergola, en brengen dezelfde natuurlijke textuur en warmte als onze rietmatten in huis."
               },
               {
-                "h3": "Rolgordijnen of hanggordijnen"
+                "h3": "Eenvoudig oprollen, naturel of gecarboniseerd"
               },
               {
-                "p": "Kies voor soepele rolgordijnen met een eenvoudig trekmechanisme voor ramen, of voor vrijhangende rietgordijnen voor deuropeningen en kamerschermen — beide in een natuurlijke of gecarboniseerde (donkerdere) afwerking."
+                "p": "Met een eenvoudig trekkoord rolt u het gordijn op tot elke hoogte en laat u het weer zakken. Kies naturel lichtbruin riet of gecarboniseerd (hittebehandeld, donkerder) riet, in standaard- of maatwerkbreedtes en -lengtes."
               },
               {
                 "h3": "Waarom natuurlijk riet"
@@ -1606,8 +1606,8 @@
           },
           "variations": {
             "eyebrow": "Varianten",
-            "title": "Rieten rolgordijnen & gordijnen",
-            "lead": "Rolgordijnen of vrijhangende gordijnen, natuurlijk of gecarboniseerd — kies de stijl voor uw raam of deuropening.",
+            "title": "Rieten rolgordijnen",
+            "lead": "Naturel of gecarboniseerd riet, met een eenvoudig trekkoord — kies de stijl voor uw raam of terras.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1634,7 +1634,7 @@
             ]
           },
           "metaTitle": "Rietgordijnen & Rieten Rolgordijnen | Groothandel · Direct van de fabriek",
-          "metaDescription": "Rieten rolgordijnen en hangende rietgordijnen, naturel of gecarboniseerd, in standaard- en maatwerkmaten. Groothandel direct van de fabriek, private label mogelijk."
+          "metaDescription": "Rieten rolgordijnen, naturel of gecarboniseerd, in standaard- en maatwerkmaten voor ramen, deuren en terrassen. Groothandel direct van de fabriek, private label mogelijk."
         },
         "bamboo-blinds": {
           "eyebrow": "Interieur · Raamdecoratie",

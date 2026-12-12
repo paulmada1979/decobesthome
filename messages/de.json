@@ -1540,10 +1540,10 @@
         },
         "reed-curtains": {
           "eyebrow": "Beliebt · Inneneinrichtung",
-          "lead": "Schilfrohr-Rollos und hängende Schilfvorhänge — weiches, gefiltertes Licht und Sichtschutz für Fenster, Türöffnungen und Terrassen. Nach Maß, direkt ab Werk.",
+          "lead": "Schilfrohr-Rollos — weiches, gefiltertes Licht und Sichtschutz für Fenster, Türen und Terrassen. Nach Maß, direkt ab Werk.",
           "pill": "Umweltfreundlich · 100 % natürlich",
           "name": "Schilfrohr-Vorhänge",
-          "desc": "Aus natürlichen Schilfhalmen gewebt, filtern diese Rollos und Hängevorhänge das Sonnenlicht zu einem warmen, sanften Schein und sorgen für Sichtschutz und Struktur. Eine natürliche, nachhaltige Lösung für Fenster, Türöffnungen und Raumteiler drinnen und draußen.",
+          "desc": "Aus natürlichen Schilfhalmen gewebt, filtern diese Rollos das Sonnenlicht zu einem warmen, sanften Schein und sorgen für Sichtschutz und Struktur. Eine natürliche, nachhaltige Lösung für Fenster, Glastüren und überdachte Terrassen.",
           "spec": [
             {
               "k": "Material",
@@ -1551,7 +1551,7 @@
             },
             {
               "k": "Ausführungen",
-              "v": "Rollos · Hängevorhänge"
+              "v": "Rollos mit Zugschnur"
             },
             {
               "k": "Oberfläche",
@@ -1563,7 +1563,7 @@
             },
             {
               "k": "Einsatz",
-              "v": "Fenster, Türöffnungen, Raumteiler, Terrassen"
+              "v": "Fenster, Glastüren, Terrassen, Pergolen"
             },
             {
               "k": "MOQ & OEM",
@@ -1579,16 +1579,16 @@
             "title": "Weiches, gefiltertes Licht — ganz natürlich",
             "body": [
               {
-                "p": "Aus schlanken natürlichen Schilfhalmen gewebt, filtern diese Rollos und Vorhänge grelles Sonnenlicht zu einem warmen, diffusen Schein — der Raum wirkt weicher und bleibt hell und geschützt."
+                "p": "Aus schlanken natürlichen Schilfhalmen gewebt, filtern diese Rollos grelles Sonnenlicht zu einem warmen, diffusen Schein — der Raum wirkt weicher und bleibt hell und geschützt."
               },
               {
-                "p": "Sie passen zu Fenstern, Türöffnungen und offenen Raumteilern, drinnen oder auf der überdachten Terrasse, und bringen dieselbe natürliche Struktur und Wärme wie unsere Schilfrohrmatten ins Haus."
+                "p": "Sie passen zu Fenstern und Glastüren drinnen oder zur überdachten Terrasse und Pergola draußen und bringen dieselbe natürliche Struktur und Wärme wie unsere Schilfrohrmatten ins Haus."
               },
               {
-                "h3": "Rollos oder Hängevorhänge"
+                "h3": "Einfach aufrollen, natur oder karbonisiert"
               },
               {
-                "p": "Wählen Sie glatte Rollos mit einem einfachen Zugmechanismus für Fenster oder frei hängende Schilfrohrvorhänge für Türöffnungen und Raumteiler — beide in einer natürlichen oder karbonisierten (dunkleren) Oberfläche."
+                "p": "Mit einer einfachen Zugschnur wird das Rollo auf jede Höhe aufgerollt und wieder herabgelassen. Wählen Sie naturhelles oder karbonisiertes (hitzebehandeltes, dunkleres) Schilfrohr, in Standard- oder Sondermaßen."
               },
               {
                 "h3": "Warum natürliches Schilfrohr"
@@ -1606,8 +1606,8 @@
           },
           "variations": {
             "eyebrow": "Varianten",
-            "title": "Schilfrollos & Vorhänge",
-            "lead": "Rollos oder frei hängende Vorhänge, natur oder karbonisiert — wählen Sie den Stil für Ihr Fenster oder Ihre Türöffnung.",
+            "title": "Schilfrohr-Rollos",
+            "lead": "Natur oder karbonisiert, mit einfacher Zugschnur — wählen Sie den Stil für Fenster oder Terrasse.",
             "items": [
               {
                 "img": "front-natural.webp",
@@ -1634,7 +1634,7 @@
             ]
           },
           "metaTitle": "Schilfrohr-Vorhänge & Schilfrollos | Großhandel direkt ab Werk",
-          "metaDescription": "Schilfrohr-Rollos und hängende Schilfvorhänge, natur oder karbonisiert, in Standard- und Sondermaßen. Großhandel direkt ab Werk, Private Label möglich."
+          "metaDescription": "Schilfrohr-Rollos, natur oder karbonisiert, in Standard- und Sondermaßen für Fenster, Türen und Terrassen. Großhandel direkt ab Werk, Private Label möglich."
         },
         "bamboo-blinds": {
           "eyebrow": "Interieur · Fensterdeko",

@@ -44,8 +44,6 @@ export type Product = {
   showcasePhotos?: string[];
   /** Optional "Related products" ids for the bottom of the page (default: first 3 listed). */
   related?: string[];
-  /** Extra variation groups under the main range: messages key under items.{id} + image folder. */
-  extraVariations?: { key: string; dir: string }[];
 };
 
 /** Authoritative catalog order (12 ranges). Names live in messages products.names.{id}. */
@@ -151,14 +149,15 @@ export const products: Product[] = [
     ],
   },
   {
-    id: "bamboo-reed-curtains",
-    slug: "bamboo-reed-curtains",
+    id: "reed-curtains",
+    slug: "reed-curtains",
     image: "/images/curtains-hero-w.webp",
     icon: "▥",
     tag: "popular",
     hasAbout: true,
     hasVariations: true,
     variationDir: "curtains",
+    related: ["bamboo-blinds", "reed-fencing", "bamboo-room-dividers"],
     gallery: [
       "/images/curtains-hero-w.webp",
       "/images/curtains/scene-long2-w.webp",
@@ -175,8 +174,7 @@ export const products: Product[] = [
     hasVariations: true,
     variationsFirst: true,
     variationDir: "blinds",
-    extraVariations: [{ key: "reed", dir: "curtains" }],
-    related: ["reed-fencing", "bamboo-room-dividers", "bamboo-rugs"],
+    related: ["reed-curtains", "reed-fencing", "bamboo-room-dividers"],
     heroImage: "/images/blinds/hero.webp",
     gallery: [
       "/images/blinds/hero.webp",
@@ -452,7 +450,7 @@ const megaOrder: string[] = [
   "decor-moso-bamboo-poles",
   "other-natural-fencing",
   "bamboo-fence-panels",
-  "bamboo-reed-curtains",
+  "reed-curtains",
   "bamboo-blinds",
   "bamboo-room-dividers",
   "bamboo-rugs",

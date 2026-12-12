@@ -83,7 +83,7 @@
       "artificial-fence-rolls": "Rollos de valla artificial",
       "artificial-green-wall-panels": "Paneles de muro verde artificial",
       "bamboo-room-dividers": "Biombos de bambú",
-      "bamboo-reed-curtains": "Cortinas de junco y bambú",
+      "reed-curtains": "Cortinas de junco",
       "bamboo-blinds": "Estores de bambú",
       "bamboo-rugs": "Alfombras de bambú",
       "bark-fencing": "Vallado de corteza",
@@ -107,7 +107,7 @@
       "artificial-fence-rolls": "Paneles de seto y hiedra",
       "artificial-green-wall-panels": "Muros verdes de boj",
       "bamboo-room-dividers": "Biombos naturales enrollables",
-      "bamboo-reed-curtains": "Estores enrollables y cortinas",
+      "reed-curtains": "Estores y cortinas de junco natural",
       "bamboo-blinds": "Estores enrollables y plegables",
       "bamboo-rugs": "Alfombras de baño y suelo"
     },
@@ -1532,16 +1532,16 @@
             ]
           }
         },
-        "bamboo-reed-curtains": {
+        "reed-curtains": {
           "eyebrow": "Popular · Decoración de interiores",
-          "lead": "Estores enrollables y cortinas naturales de junco y bambú: luz tamizada y suave y privacidad para ventanas, vanos y estancias.",
+          "lead": "Estores enrollables y cortinas colgantes de junco natural: luz suave y filtrada e intimidad para ventanas, puertas y terrazas. A medida, directo de fábrica.",
           "pill": "Ecológico · 100 % natural",
-          "name": "Cortinas de junco y bambú",
-          "desc": "Tejidos con junco y bambú naturales, estos estores enrollables y cortinas colgantes filtran la luz del sol creando un resplandor cálido y suave, a la vez que aportan privacidad y textura. Una forma natural y sostenible de vestir ventanas, vanos y separadores, tanto en interiores como en exteriores.",
+          "name": "Cortinas de junco",
+          "desc": "Tejidos con tallos de junco natural, estos estores enrollables y cortinas colgantes filtran el sol en un brillo cálido y suave, aportando intimidad y textura. Una forma natural y sostenible de vestir ventanas, puertas y separadores, dentro y fuera.",
           "spec": [
             {
               "k": "Material",
-              "v": "100 % junco / bambú natural"
+              "v": "100 % junco natural"
             },
             {
               "k": "Formatos",
@@ -1573,10 +1573,10 @@
             "title": "Luz suave y tamizada, de forma natural",
             "body": [
               {
-                "p": "Tejidos con junco y bambú naturales de finas cañas, estos estores enrollables y cortinas filtran la luz intensa del sol convirtiéndola en un resplandor cálido y difuso, suavizando la estancia y manteniéndola luminosa y privada."
+                "p": "Tejidos con finos tallos de junco natural, estos estores y cortinas filtran la luz intensa en un brillo cálido y difuso: suavizan la estancia y la mantienen luminosa y privada."
               },
               {
-                "p": "Se adaptan por igual a ventanas, vanos y separaciones abiertas, en interiores o en un patio cubierto, aportando al hogar la misma textura orgánica y calidez que nuestras vallas de junco y bambú."
+                "p": "Sirven para ventanas, puertas y separaciones abiertas, en interior o en una terraza cubierta, y aportan la misma textura natural y calidez que nuestras cañizos de junco."
               },
               {
                 "h3": "Estores enrollables o cortinas colgantes"
@@ -1585,7 +1585,7 @@
                 "p": "Elija estores enrollables lisos con un sencillo mecanismo de tiro para las ventanas, o cortinas de junco de caída libre para vanos y separadores de ambientes, ambos en acabado natural o carbonizado (más oscuro)."
               },
               {
-                "h3": "Por qué junco y bambú naturales"
+                "h3": "Por qué junco natural"
               },
               {
                 "ul": [
@@ -1600,7 +1600,7 @@
           },
           "variations": {
             "eyebrow": "Variantes",
-            "title": "Estores y cortinas",
+            "title": "Estores y cortinas de junco",
             "lead": "Estores enrollables o cortinas de caída libre, en natural o carbonizado: elija el estilo para su ventana o vano.",
             "items": [
               {
@@ -1624,7 +1624,9 @@
                 "desc": "Estor de junco de caña fina para un filtrado de luz suave y uniforme."
               }
             ]
-          }
+          },
+          "metaTitle": "Cortinas de Junco y Estores Enrollables de Junco | Mayorista, directo de fábrica",
+          "metaDescription": "Estores enrollables y cortinas colgantes de junco natural, acabado natural o carbonizado, en medidas estándar y a medida. Venta mayorista directa de fábrica, marca blanca disponible."
         },
         "bamboo-blinds": {
           "eyebrow": "Interior · Decoración de ventanas",
@@ -1799,34 +1801,7 @@
             "note": "Medidas a medida bajo pedido. Los precios por contenedor son para un 40HQ con medidas pequeñas y grandes mezcladas, no una sola medida."
           },
           "metaTitle": "Estores de Bambú Enrollables y Plegables | Mayorista",
-          "metaDescription": "Estores enrollables y plegables de bambú en 15 modelos, 8 anchos (60–180 cm) y 3 largos. Aprox. 15.000 m² por 40HQ, marca propia, envío desde Ningbo o Shanghái.",
-          "reed": {
-            "eyebrow": "También disponible",
-            "title": "Cortinas de junco",
-            "lead": "Junco natural en lugar de bambú: estores enrollables y cortinas colgantes de junco para ventanas, puertas y separadores de ambientes, en junco natural o carbonizado (más oscuro).",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Estor enrollable de junco natural",
-                "desc": "Estor enrollable de junco en tono tostado claro con un sencillo tiro para ventanas."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Estor enrollable carbonizado",
-                "desc": "Estor de junco más oscuro tratado térmicamente, con un tono cálido y profundo."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Cortina de junco colgante",
-                "desc": "Cortina de junco de caída libre para vanos y separadores de ambientes."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Estor de junco para ventana",
-                "desc": "Estor de junco de caña fina para un filtrado de luz suave y uniforme."
-              }
-            ]
-          }
+          "metaDescription": "Estores enrollables y plegables de bambú en 15 modelos, 8 anchos (60–180 cm) y 3 largos. Aprox. 15.000 m² por 40HQ, marca propia, envío desde Ningbo o Shanghái."
         },
         "bamboo-rugs": {
           "eyebrow": "Bambú natural",

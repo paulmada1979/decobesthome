@@ -186,41 +186,6 @@ export default async function ProductDetailPage({
     </section>
   ) : null;
 
-  // Extra variation groups shown right under the main range (e.g. reed curtains on the blinds page).
-  const extraVariationSections = (product.extraVariations ?? []).map((g) => (
-    <section
-      className={sec}
-      key={g.key}
-      style={{ background: "var(--bone-2)", paddingTop: "clamp(8px, 1.5vw, 20px)" }}
-    >
-      <div className="container">
-        <Reveal style={{ maxWidth: textWidth ?? "60ch" }}>
-          <p className="eyebrow">{t(`items.${product.id}.${g.key}.eyebrow`)}</p>
-          <h2 className="h2" style={{ marginTop: "14px", fontSize: "clamp(1.8rem,3vw,2.6rem)" }}>
-            {t(`items.${product.id}.${g.key}.title`)}
-          </h2>
-          <p className="lead pretty" style={{ marginTop: "14px" }}>
-            {t(`items.${product.id}.${g.key}.lead`)}
-          </p>
-        </Reveal>
-        <Reveal as="div" className="var-grid" delay={1}>
-          {(t.raw(`items.${product.id}.${g.key}.items`) as Variation[]).map((v) => (
-            <div className="var-card" key={v.img}>
-              <div className="ph">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img loading="lazy" src={`/images/${g.dir}/${v.img}`} alt={v.title} />
-              </div>
-              <div className="body">
-                <h3 className="h4">{v.title}</h3>
-                <p className="muted">{v.desc}</p>
-              </div>
-            </div>
-          ))}
-        </Reveal>
-      </div>
-    </section>
-  ));
-
   const infoBlock = (
     <>
       <div className="pill">{t(`items.${product.id}.pill`)}</div>
@@ -389,7 +354,6 @@ export default async function ProductDetailPage({
 
       {/* VARIATIONS (moved above About for flagged products) */}
       {product.variationsFirst && !product.categoryLayout && variationsSection}
-      {product.variationsFirst && !product.categoryLayout && extraVariationSections}
 
       {/* COLOURS */}
       {colorsSection}
@@ -539,7 +503,6 @@ export default async function ProductDetailPage({
 
       {/* VARIATIONS (default position, unless moved above About) */}
       {!product.variationsFirst && !product.categoryLayout && variationsSection}
-      {!product.variationsFirst && !product.categoryLayout && extraVariationSections}
 
       {/* RELATED */}
       <section className={sec} style={product.hasVariations ? undefined : { background: "var(--bone-2)" }}>

@@ -83,7 +83,7 @@
       "artificial-fence-rolls": "Rotoli di recinzione artificiale",
       "artificial-green-wall-panels": "Pannelli per parete verde artificiale",
       "bamboo-room-dividers": "Paravento in bambù",
-      "bamboo-reed-curtains": "Tende in bambù e canna palustre",
+      "reed-curtains": "Tende in canna palustre",
       "bamboo-blinds": "Tende in bambù",
       "bamboo-rugs": "Tappeti in bambù",
       "bark-fencing": "Recinzione in corteccia",
@@ -107,7 +107,7 @@
       "artificial-fence-rolls": "Pannelli di siepe ed edera",
       "artificial-green-wall-panels": "Pareti verdi in bosso",
       "bamboo-room-dividers": "Paraventi naturali arrotolabili",
-      "bamboo-reed-curtains": "Tende a rullo e tende a pendere",
+      "reed-curtains": "Tende a rullo e a pendere in canna naturale",
       "bamboo-blinds": "Tende a rullo e a pacchetto",
       "bamboo-rugs": "Tappeti bagno e pavimento"
     },
@@ -1532,16 +1532,16 @@
             ]
           }
         },
-        "bamboo-reed-curtains": {
+        "reed-curtains": {
           "eyebrow": "Popolare · Décor d'interni",
-          "lead": "Tende a rullo e tende a pendere naturali in canna palustre e bambù: luce filtrata e morbida e privacy per finestre, porte e ambienti.",
+          "lead": "Tende a rullo e tende a pendere in canna palustre naturale: luce morbida e filtrata e privacy per finestre, porte e terrazze. Su misura, direttamente dalla fabbrica.",
           "pill": "Ecologico · 100% naturale",
-          "name": "Tende in bambù e canna palustre",
-          "desc": "Intrecciate in canna palustre e bambù naturali, queste tende a rullo e tende a pendere filtrano la luce solare trasformandola in un bagliore caldo e morbido, aggiungendo privacy e consistenza. Un modo naturale e sostenibile per arredare finestre, porte e separé, in interni ed esterni.",
+          "name": "Tende in canna palustre",
+          "desc": "Intrecciate con steli di canna palustre naturale, queste tende a rullo e a pendere filtrano il sole in un bagliore caldo e morbido, aggiungendo privacy e texture. Un modo naturale e sostenibile per vestire finestre, porte e divisori, dentro e fuori.",
           "spec": [
             {
               "k": "Materiale",
-              "v": "100% canna palustre / bambù naturali"
+              "v": "100% canna palustre naturale"
             },
             {
               "k": "Formati",
@@ -1573,10 +1573,10 @@
             "title": "Luce morbida e filtrata, in modo naturale",
             "body": [
               {
-                "p": "Intrecciate in canna palustre e bambù naturali e sottili, queste tende a rullo e tende a pendere filtrano la luce solare intensa trasformandola in un bagliore caldo e diffuso, addolcendo l'ambiente pur mantenendolo luminoso e riservato."
+                "p": "Intrecciate con sottili steli di canna palustre naturale, queste tende filtrano la luce intensa in un bagliore caldo e diffuso: la stanza si addolcisce restando luminosa e riservata."
               },
               {
-                "p": "Si adattano altrettanto bene a finestre, porte e divisori aperti, in interni o su un patio coperto, portando in casa la stessa consistenza organica e il calore delle nostre recinzioni in canna palustre e bambù."
+                "p": "Sono adatte a finestre, porte e divisori aperti, in casa o sotto una terrazza coperta, e portano in casa la stessa texture naturale e lo stesso calore delle nostre arelle in canna."
               },
               {
                 "h3": "Tende a rullo o tende a pendere"
@@ -1585,7 +1585,7 @@
                 "p": "Scelga le pratiche tende a rullo con un semplice meccanismo a tirante per le finestre, oppure le tende in canna palustre a pendere libera per porte e separé, entrambe in finitura naturale o carbonizzata (più scura)."
               },
               {
-                "h3": "Perché la canna palustre e il bambù naturali"
+                "h3": "Perché la canna palustre naturale"
               },
               {
                 "ul": [
@@ -1600,7 +1600,7 @@
           },
           "variations": {
             "eyebrow": "Varianti",
-            "title": "Tende a rullo e tende a pendere",
+            "title": "Tende a rullo e tende in canna",
             "lead": "Tende a rullo o tende a pendere libera, naturali o carbonizzate: scelga lo stile per la Sua finestra o porta.",
             "items": [
               {
@@ -1624,7 +1624,9 @@
                 "desc": "Tenda in canna palustre a stelo fine per una filtrazione della luce morbida e uniforme."
               }
             ]
-          }
+          },
+          "metaTitle": "Tende in Canna Palustre e Tende a Rullo in Canna | Ingrosso dalla fabbrica",
+          "metaDescription": "Tende a rullo e tende a pendere in canna palustre naturale, finitura naturale o carbonizzata, misure standard e su misura. Ingrosso diretto dalla fabbrica, private label disponibile."
         },
         "bamboo-blinds": {
           "eyebrow": "Interni · Decorazione finestre",
@@ -1799,34 +1801,7 @@
             "note": "Misure personalizzate su richiesta. I prezzi per container valgono per un 40HQ con misure piccole e grandi miste, non per una sola misura."
           },
           "metaTitle": "Tende in Bambù a Rullo e a Pacchetto | Ingrosso",
-          "metaDescription": "Tende a rullo e a pacchetto in bambù in 15 modelli, 8 larghezze (60–180 cm) e 3 lunghezze. Ca. 15.000 m² per 40HQ, marchio proprio, spedizione da Ningbo o Shanghai.",
-          "reed": {
-            "eyebrow": "Disponibili anche",
-            "title": "Tende in canna palustre",
-            "lead": "Canna palustre naturale al posto del bambù: tende a rullo e tende a pendere per finestre, porte e divisori, in canna naturale o carbonizzata (più scura).",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Tenda a rullo in canna palustre naturale",
-                "desc": "Tenda a rullo in canna palustre color sabbia chiaro con semplice tirante, per finestre."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Tenda a rullo carbonizzata",
-                "desc": "Tenda in canna palustre più scura trattata a calore, con un tono caldo e profondo."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Tenda a pendere in canna palustre",
-                "desc": "Tenda in canna palustre a pendere libera per porte e separé."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Tenda per finestra in canna palustre",
-                "desc": "Tenda in canna palustre a stelo fine per una filtrazione della luce morbida e uniforme."
-              }
-            ]
-          }
+          "metaDescription": "Tende a rullo e a pacchetto in bambù in 15 modelli, 8 larghezze (60–180 cm) e 3 lunghezze. Ca. 15.000 m² per 40HQ, marchio proprio, spedizione da Ningbo o Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Bambù naturale",

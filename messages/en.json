@@ -83,7 +83,7 @@
       "artificial-fence-rolls": "Artificial fence rolls",
       "artificial-green-wall-panels": "Artificial green wall panels",
       "bamboo-room-dividers": "Bamboo room dividers",
-      "bamboo-reed-curtains": "Bamboo & reed curtains",
+      "reed-curtains": "Reed curtains",
       "bamboo-blinds": "Bamboo blinds",
       "bamboo-rugs": "Bamboo rugs",
       "bark-fencing": "Bark fencing",
@@ -107,7 +107,7 @@
       "artificial-fence-rolls": "Hedge & ivy panels",
       "artificial-green-wall-panels": "Boxwood green walls",
       "bamboo-room-dividers": "Rollable natural room screens",
-      "bamboo-reed-curtains": "Roller blinds & curtains",
+      "reed-curtains": "Natural reed blinds & curtains",
       "bamboo-blinds": "Roll-up blinds & Roman shades",
       "bamboo-rugs": "Bath & floor rugs"
     },
@@ -1539,16 +1539,16 @@
           },
           "metaTitle": "Bamboo Room Dividers — Wholesale"
         },
-        "bamboo-reed-curtains": {
+        "reed-curtains": {
           "eyebrow": "Popular · Interior décor",
-          "lead": "Natural reed curtains and bamboo roller blinds — soft, filtered light and privacy for windows, doorways and patios. Made to size, factory-direct.",
+          "lead": "Natural reed roller blinds and hanging reed curtains — soft, filtered light and privacy for windows, doorways and patios. Made to size, factory-direct.",
           "pill": "Eco-friendly · 100% natural",
-          "name": "Bamboo & reed curtains",
-          "desc": "Woven from natural reed and bamboo, these roller blinds and hanging curtains filter sunlight into a warm, soft glow while adding privacy and texture. A natural, sustainable way to dress windows, doorways and dividers indoors and out.",
+          "name": "Reed curtains",
+          "desc": "Woven from natural reed stems, these roller blinds and hanging curtains filter sunlight into a warm, soft glow while adding privacy and texture. A natural, sustainable way to dress windows, doorways and dividers indoors and out.",
           "spec": [
             {
               "k": "Material",
-              "v": "100% natural reed / bamboo"
+              "v": "100% natural reed"
             },
             {
               "k": "Formats",
@@ -1580,10 +1580,10 @@
             "title": "Soft, filtered light — naturally",
             "body": [
               {
-                "p": "Woven from slender natural reed and bamboo, these roller blinds and curtains filter harsh sunlight into a warm, diffused glow — softening a room while keeping it bright and private."
+                "p": "Woven from slender natural reed stems, these roller blinds and curtains filter harsh sunlight into a warm, diffused glow — softening a room while keeping it bright and private."
               },
               {
-                "p": "They suit windows, doorways and open partitions alike, indoors or on a covered patio, bringing the same organic texture and warmth as our reed and bamboo fencing into the home."
+                "p": "They suit windows, doorways and open partitions alike, indoors or on a covered patio, bringing the same organic texture and warmth as our reed fencing into the home."
               },
               {
                 "h3": "Roller blinds or hanging curtains"
@@ -1592,7 +1592,7 @@
                 "p": "Choose smooth roller blinds with a simple pull mechanism for windows, or free-hanging reed curtains for doorways and room dividers — both in a natural or carbonized (darker) finish."
               },
               {
-                "h3": "Why natural reed & bamboo"
+                "h3": "Why natural reed"
               },
               {
                 "ul": [
@@ -1607,7 +1607,7 @@
           },
           "variations": {
             "eyebrow": "Variations",
-            "title": "Blinds & curtains",
+            "title": "Reed blinds & curtains",
             "lead": "Roller blinds or free-hanging curtains, natural or carbonized — choose the style for your window or doorway.",
             "items": [
               {
@@ -1632,7 +1632,8 @@
               }
             ]
           },
-          "metaTitle": "Reed & Bamboo Curtains — Natural Roller Blinds | Wholesale"
+          "metaTitle": "Reed Curtains & Reed Roller Blinds | Wholesale Factory Direct",
+          "metaDescription": "Natural reed roller blinds and hanging reed curtains, natural or carbonized, in standard and custom sizes. Factory-direct wholesale, private label welcome."
         },
         "bamboo-blinds": {
           "eyebrow": "Interior · Window décor",
@@ -1807,34 +1808,7 @@
             "note": "Custom sizes on request. Container prices are for a 40HQ with mixed small and large sizes, not one size only."
           },
           "metaTitle": "Bamboo Blinds & Roman Shades | Wholesale Factory Direct",
-          "metaDescription": "Bamboo roll-up blinds and Roman shades in 15 styles, 8 widths (60–180 cm) and 3 lengths. About 15,000 m² per 40HQ, private label, shipped from Ningbo or Shanghai.",
-          "reed": {
-            "eyebrow": "Also available",
-            "title": "Reed curtains",
-            "lead": "Natural reed instead of bamboo: roll-up reed blinds and free-hanging reed curtains for windows, doorways and room dividers, in natural or carbonized (darker) reed.",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Natural reed roller blind",
-                "desc": "Light-tan reed roller blind with a simple pull for windows."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Carbonized roller blind",
-                "desc": "Heat-treated darker reed blind with a warm, deep tone."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Hanging reed curtain",
-                "desc": "Free-hanging reed curtain for doorways and room dividers."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Reed window blind",
-                "desc": "Fine-stem reed blind for soft, even light filtering."
-              }
-            ]
-          }
+          "metaDescription": "Bamboo roll-up blinds and Roman shades in 15 styles, 8 widths (60–180 cm) and 3 lengths. About 15,000 m² per 40HQ, private label, shipped from Ningbo or Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Natural bamboo",

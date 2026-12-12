@@ -83,7 +83,7 @@
       "artificial-fence-rolls": "Künstliche Zaunmatten",
       "artificial-green-wall-panels": "Künstliche Begrünungspaneele",
       "bamboo-room-dividers": "Bambus-Raumteiler",
-      "bamboo-reed-curtains": "Bambus- & Schilfrohrvorhänge",
+      "reed-curtains": "Schilfrohr-Vorhänge",
       "bamboo-blinds": "Bambusrollos",
       "bamboo-rugs": "Bambusteppiche",
       "bark-fencing": "Rindenzaun",
@@ -107,7 +107,7 @@
       "artificial-fence-rolls": "Hecken- & Efeupaneele",
       "artificial-green-wall-panels": "Buchsbaum-Begrünungswände",
       "bamboo-room-dividers": "Aufrollbare Raumteiler aus Naturmaterial",
-      "bamboo-reed-curtains": "Rollos & Vorhänge",
+      "reed-curtains": "Schilfrollos & Hängevorhänge",
       "bamboo-blinds": "Rollos & Raffrollos",
       "bamboo-rugs": "Bad- & Bodenteppiche"
     },
@@ -1538,16 +1538,16 @@
           },
           "metaTitle": "Bambus Raumteiler — Großhandel"
         },
-        "bamboo-reed-curtains": {
+        "reed-curtains": {
           "eyebrow": "Beliebt · Inneneinrichtung",
-          "lead": "Bambusvorhang und Schilfrollo — sanft gefiltertes Licht und Sichtschutz für Fenster, Türen und Räume.",
+          "lead": "Schilfrohr-Rollos und hängende Schilfvorhänge — weiches, gefiltertes Licht und Sichtschutz für Fenster, Türöffnungen und Terrassen. Nach Maß, direkt ab Werk.",
           "pill": "Umweltfreundlich · 100 % natürlich",
-          "name": "Bambus- & Schilfrohrvorhänge",
-          "desc": "Aus natürlichem Schilfrohr und Bambus gewebt, filtern diese Rollos und Hängevorhänge das Sonnenlicht zu einem warmen, weichen Schein und verleihen zugleich Sichtschutz und Struktur. Eine natürliche, nachhaltige Art, Fenster, Türöffnungen und Raumteiler innen wie außen zu gestalten.",
+          "name": "Schilfrohr-Vorhänge",
+          "desc": "Aus natürlichen Schilfhalmen gewebt, filtern diese Rollos und Hängevorhänge das Sonnenlicht zu einem warmen, sanften Schein und sorgen für Sichtschutz und Struktur. Eine natürliche, nachhaltige Lösung für Fenster, Türöffnungen und Raumteiler drinnen und draußen.",
           "spec": [
             {
               "k": "Material",
-              "v": "100 % natürliches Schilfrohr / Bambus"
+              "v": "100 % natürliches Schilfrohr"
             },
             {
               "k": "Ausführungen",
@@ -1579,10 +1579,10 @@
             "title": "Weiches, gefiltertes Licht — ganz natürlich",
             "body": [
               {
-                "p": "Aus schlankem, natürlichem Schilfrohr und Bambus gewebt, filtern diese Rollos und Vorhänge grelles Sonnenlicht zu einem warmen, diffusen Schein — sie machen einen Raum sanfter und halten ihn dennoch hell und blickgeschützt."
+                "p": "Aus schlanken natürlichen Schilfhalmen gewebt, filtern diese Rollos und Vorhänge grelles Sonnenlicht zu einem warmen, diffusen Schein — der Raum wirkt weicher und bleibt hell und geschützt."
               },
               {
-                "p": "Sie eignen sich gleichermaßen für Fenster, Türöffnungen und offene Trennwände, drinnen wie auf einer überdachten Terrasse, und bringen dieselbe organische Struktur und Wärme wie unsere Schilfrohr- und Bambuszäune ins Haus."
+                "p": "Sie passen zu Fenstern, Türöffnungen und offenen Raumteilern, drinnen oder auf der überdachten Terrasse, und bringen dieselbe natürliche Struktur und Wärme wie unsere Schilfrohrmatten ins Haus."
               },
               {
                 "h3": "Rollos oder Hängevorhänge"
@@ -1591,7 +1591,7 @@
                 "p": "Wählen Sie glatte Rollos mit einem einfachen Zugmechanismus für Fenster oder frei hängende Schilfrohrvorhänge für Türöffnungen und Raumteiler — beide in einer natürlichen oder karbonisierten (dunkleren) Oberfläche."
               },
               {
-                "h3": "Warum natürliches Schilfrohr & Bambus"
+                "h3": "Warum natürliches Schilfrohr"
               },
               {
                 "ul": [
@@ -1606,7 +1606,7 @@
           },
           "variations": {
             "eyebrow": "Varianten",
-            "title": "Rollos & Vorhänge",
+            "title": "Schilfrollos & Vorhänge",
             "lead": "Rollos oder frei hängende Vorhänge, natur oder karbonisiert — wählen Sie den Stil für Ihr Fenster oder Ihre Türöffnung.",
             "items": [
               {
@@ -1631,7 +1631,8 @@
               }
             ]
           },
-          "metaTitle": "Bambusvorhang & Schilfrollo — Großhandel"
+          "metaTitle": "Schilfrohr-Vorhänge & Schilfrollos | Großhandel direkt ab Werk",
+          "metaDescription": "Schilfrohr-Rollos und hängende Schilfvorhänge, natur oder karbonisiert, in Standard- und Sondermaßen. Großhandel direkt ab Werk, Private Label möglich."
         },
         "bamboo-blinds": {
           "eyebrow": "Interieur · Fensterdeko",
@@ -1806,34 +1807,7 @@
             "note": "Sondergrößen auf Anfrage. Containerpreise gelten für einen 40HQ mit gemischten kleinen und großen Größen, nicht für nur eine Größe."
           },
           "metaTitle": "Bambusrollos & Raffrollos | Großhandel ab Fabrik",
-          "metaDescription": "Bambusrollos und Raffrollos in 15 Ausführungen, 8 Breiten (60–180 cm) und 3 Längen. Ca. 15.000 m² pro 40HQ, Private Label, Verladung ab Ningbo oder Shanghai.",
-          "reed": {
-            "eyebrow": "Ebenfalls erhältlich",
-            "title": "Schilfrohr-Vorhänge",
-            "lead": "Natürliches Schilfrohr statt Bambus: aufrollbare Schilfrollos und frei hängende Schilfvorhänge für Fenster, Türöffnungen und als Raumteiler, in natur oder karbonisiert (dunkler).",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Natürliches Schilfrohr-Rollo",
-                "desc": "Hellbeiges Schilfrohr-Rollo mit einfachem Zug für Fenster."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Karbonisiertes Rollo",
-                "desc": "Wärmebehandeltes, dunkleres Schilfrohr-Rollo mit warmem, tiefem Ton."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Schilfrohr-Hängevorhang",
-                "desc": "Frei hängender Schilfrohrvorhang für Türöffnungen und Raumteiler."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Schilfrohr-Fensterrollo",
-                "desc": "Feinhalmiges Schilfrohr-Rollo für weiche, gleichmäßige Lichtfilterung."
-              }
-            ]
-          }
+          "metaDescription": "Bambusrollos und Raffrollos in 15 Ausführungen, 8 Breiten (60–180 cm) und 3 Längen. Ca. 15.000 m² pro 40HQ, Private Label, Verladung ab Ningbo oder Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Natürlicher Bambus",

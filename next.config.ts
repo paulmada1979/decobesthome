@@ -20,6 +20,17 @@ const nextConfig: NextConfig = {
         destination: "/:locale/blog/bamboo-ceilings",
         permanent: true,
       },
+      // Bamboo & reed curtains page became the reed-only page (bamboo is on /products/bamboo-blinds).
+      {
+        source: "/products/bamboo-reed-curtains",
+        destination: "/products/reed-curtains",
+        permanent: true,
+      },
+      {
+        source: "/:locale/products/bamboo-reed-curtains",
+        destination: "/:locale/products/reed-curtains",
+        permanent: true,
+      },
     ];
   },
 };

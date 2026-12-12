@@ -83,7 +83,7 @@
       "artificial-fence-rolls": "Rouleaux de clôture artificielle",
       "artificial-green-wall-panels": "Panneaux de mur végétal artificiel",
       "bamboo-room-dividers": "Paravents en bambou",
-      "bamboo-reed-curtains": "Rideaux en bambou et roseau",
+      "reed-curtains": "Rideaux en roseau",
       "bamboo-blinds": "Stores en bambou",
       "bamboo-rugs": "Tapis en bambou",
       "bark-fencing": "Clôture en écorce",
@@ -107,7 +107,7 @@
       "artificial-fence-rolls": "Panneaux de haie et de lierre",
       "artificial-green-wall-panels": "Murs végétaux en buis",
       "bamboo-room-dividers": "Paravents naturels enroulables",
-      "bamboo-reed-curtains": "Stores enrouleurs et rideaux",
+      "reed-curtains": "Stores et rideaux en roseau naturel",
       "bamboo-blinds": "Stores enrouleurs & bateau",
       "bamboo-rugs": "Tapis de bain et de sol"
     },
@@ -1538,16 +1538,16 @@
           },
           "metaTitle": "Paravent Bambou — Gros"
         },
-        "bamboo-reed-curtains": {
+        "reed-curtains": {
           "eyebrow": "Populaire · Décoration d'intérieur",
-          "lead": "Rideau bambou et store en roseau — une lumière douce et filtrée et de l'intimité pour fenêtres, portes et pièces.",
+          "lead": "Stores enrouleurs et rideaux suspendus en roseau naturel — une lumière douce et filtrée et de l’intimité pour fenêtres, portes et terrasses. Sur mesure, en direct d’usine.",
           "pill": "Écologique · 100 % naturel",
-          "name": "Rideaux en bambou et roseau",
-          "desc": "Tissés à partir de roseau et de bambou naturels, ces stores enrouleurs et rideaux suspendus filtrent la lumière du soleil pour la transformer en une lueur chaleureuse et douce, tout en apportant intimité et texture. Une manière naturelle et durable d'habiller fenêtres, portes et cloisons, à l'intérieur comme à l'extérieur.",
+          "name": "Rideaux en roseau",
+          "desc": "Tissés à partir de tiges de roseau naturel, ces stores enrouleurs et rideaux suspendus filtrent le soleil en une lueur chaude et douce tout en apportant intimité et texture. Une façon naturelle et durable d’habiller fenêtres, portes et séparations, à l’intérieur comme à l’extérieur.",
           "spec": [
             {
               "k": "Matériau",
-              "v": "Roseau / bambou 100 % naturel"
+              "v": "100 % roseau naturel"
             },
             {
               "k": "Formats",
@@ -1579,10 +1579,10 @@
             "title": "Une lumière douce et tamisée — naturellement",
             "body": [
               {
-                "p": "Tissés à partir de fins brins de roseau et de bambou naturels, ces stores enrouleurs et rideaux filtrent la lumière vive du soleil pour la transformer en une lueur chaleureuse et diffuse — adoucissant la pièce tout en la gardant lumineuse et préservant l'intimité."
+                "p": "Tissés à partir de fines tiges de roseau naturel, ces stores et rideaux filtrent la lumière vive en une lueur chaude et diffuse — la pièce s’adoucit tout en restant claire et intime."
               },
               {
-                "p": "Ils conviennent aussi bien aux fenêtres qu'aux portes et aux séparations ouvertes, à l'intérieur comme sur une terrasse couverte, apportant à la maison la même texture organique et la même chaleur que nos clôtures en roseau et en bambou."
+                "p": "Ils conviennent aux fenêtres, aux portes et aux séparations ouvertes, à l’intérieur ou sous une terrasse couverte, et apportent la même texture naturelle et la même chaleur que nos canisses en roseau."
               },
               {
                 "h3": "Stores enrouleurs ou rideaux suspendus"
@@ -1591,7 +1591,7 @@
                 "p": "Optez pour des stores enrouleurs lisses dotés d'un simple mécanisme à tirage pour vos fenêtres, ou pour des rideaux de roseau à suspension libre pour vos portes et cloisons — disponibles en finition naturelle ou carbonisée (plus foncée)."
               },
               {
-                "h3": "Pourquoi le roseau et le bambou naturels"
+                "h3": "Pourquoi le roseau naturel"
               },
               {
                 "ul": [
@@ -1606,7 +1606,7 @@
           },
           "variations": {
             "eyebrow": "Variantes",
-            "title": "Stores et rideaux",
+            "title": "Stores et rideaux en roseau",
             "lead": "Stores enrouleurs ou rideaux à suspension libre, naturels ou carbonisés — choisissez le style adapté à votre fenêtre ou à votre porte.",
             "items": [
               {
@@ -1631,7 +1631,8 @@
               }
             ]
           },
-          "metaTitle": "Rideau Bambou & Stores en Roseau — Gros"
+          "metaTitle": "Rideaux en Roseau & Stores Enrouleurs en Roseau | Gros, direct usine",
+          "metaDescription": "Stores enrouleurs et rideaux suspendus en roseau naturel, finition naturelle ou carbonisée, tailles standard et sur mesure. Vente en gros direct usine, marque privée possible."
         },
         "bamboo-blinds": {
           "eyebrow": "Intérieur · Décoration de fenêtre",
@@ -1806,34 +1807,7 @@
             "note": "Tailles sur mesure sur demande. Les prix conteneur s'entendent pour un 40HQ de tailles petites et grandes mélangées, pas une seule taille."
           },
           "metaTitle": "Stores en Bambou Enrouleurs & Bateau | Grossiste Usine",
-          "metaDescription": "Stores enrouleurs et stores bateau en bambou : 15 modèles, 8 largeurs (60–180 cm) et 3 longueurs. Env. 15 000 m² par 40HQ, marque propre, départ Ningbo ou Shanghai.",
-          "reed": {
-            "eyebrow": "Également disponible",
-            "title": "Rideaux en roseau",
-            "lead": "Du roseau naturel à la place du bambou : stores enrouleurs en roseau et rideaux suspendus pour fenêtres, portes et séparations de pièce, en roseau naturel ou carbonisé (plus foncé).",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Store enrouleur en roseau naturel",
-                "desc": "Store enrouleur en roseau ton clair avec un simple tirage, pour les fenêtres."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Store enrouleur carbonisé",
-                "desc": "Store en roseau plus foncé, traité à la chaleur, à la teinte chaude et profonde."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Rideau de roseau suspendu",
-                "desc": "Rideau de roseau à suspension libre pour les portes et les cloisons."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Store de fenêtre en roseau",
-                "desc": "Store en roseau à fins brins pour un filtrage de la lumière doux et uniforme."
-              }
-            ]
-          }
+          "metaDescription": "Stores enrouleurs et stores bateau en bambou : 15 modèles, 8 largeurs (60–180 cm) et 3 longueurs. Env. 15 000 m² par 40HQ, marque propre, départ Ningbo ou Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Bambou naturel",

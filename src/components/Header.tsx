@@ -115,6 +115,9 @@ export default function Header() {
                 </div>
               </li>
               <li>
+                <Link href="/products/bamboo-blinds">{t("blinds")}</Link>
+              </li>
+              <li>
                 <Link href="/blog">{t("journal")}</Link>
               </li>
               <li>
@@ -177,6 +180,9 @@ export default function Header() {
           </Link>
           <Link href="/products" onClick={closeDrawer}>
             {t("products")}
+          </Link>
+          <Link href="/products/bamboo-blinds" onClick={closeDrawer}>
+            {t("blinds")}
           </Link>
           <Link href="/blog" onClick={closeDrawer}>
             {t("journal")}

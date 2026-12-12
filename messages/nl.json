@@ -11,6 +11,7 @@
     "about": "Over ons",
     "factory": "Fabriek",
     "products": "Producten",
+    "blinds": "Bamboe rolgordijnen",
     "journal": "Blog",
     "inspiration": "Inspiratie",
     "contact": "Contact"
@@ -82,7 +83,7 @@
       "artificial-fence-rolls": "Kunststof omheiningsrollen",
       "artificial-green-wall-panels": "Kunststof groene wandpanelen",
       "bamboo-room-dividers": "Bamboe kamerschermen",
-      "bamboo-reed-curtains": "Bamboe- en rietgordijnen",
+      "bamboo-blinds": "Bamboe rolgordijnen",
       "bamboo-rugs": "Bamboe tapijten",
       "bark-fencing": "Bark schutting",
       "split-bamboo-slat-fence": "Gespleten bamboe lattenscherm"
@@ -105,7 +106,7 @@
       "artificial-fence-rolls": "Haag- & klimoppanelen",
       "artificial-green-wall-panels": "Buxus groene wanden",
       "bamboo-room-dividers": "Oprolbare natuurlijke kamerschermen",
-      "bamboo-reed-curtains": "Rolgordijnen & hanggordijnen",
+      "bamboo-blinds": "Rolgordijnen & vouwgordijnen",
       "bamboo-rugs": "Bad- & vloertapijten"
     },
     "index": {
@@ -1535,100 +1536,180 @@
           },
           "metaTitle": "Bamboe Kamerscherm — Groothandel"
         },
-        "bamboo-reed-curtains": {
-          "eyebrow": "Populair · Interieurdecoratie",
-          "lead": "Bamboe gordijn en rieten rolgordijn — zacht gefilterd licht en privacy voor ramen, deuren en kamers.",
-          "pill": "Milieuvriendelijk · 100% natuurlijk",
-          "name": "Bamboe- en rietgordijnen",
-          "desc": "Geweven van natuurlijk riet en bamboe filteren deze rolgordijnen en hanggordijnen het zonlicht tot een warme, zachte gloed, terwijl ze privacy en textuur toevoegen. Een natuurlijke, duurzame manier om ramen, deuropeningen en scheidingen binnen en buiten aan te kleden.",
+        "bamboo-blinds": {
+          "eyebrow": "Interieur · Raamdecoratie",
+          "lead": "Bamboe rolgordijnen en vouwgordijnen in 15 uitvoeringen, van licht naturel tot honing, koffie, zwart en navy. Zacht gefilterd licht en privacy voor ramen, deuren en terrassen, direct van de fabriek.",
+          "pill": "15 uitvoeringen · OEM welkom",
+          "name": "Bamboe rolgordijnen",
+          "desc": "Onze bamboe rolgordijnen zijn gemaakt van natuurlijke bamboestrips en -latjes, met koord aan elkaar geweven. Ze maken van fel zonlicht een warme, gefilterde gloed en houden de ruimte privé. Fijne matchstick-, platte lat- en geweven patronen, als klassiek rolgordijn of als vouwgordijn met kap, in naturel kleuren en gebeitste afwerkingen. Acht standaardbreedtes en drie lengtes, te mixen per container, met private label verpakking op aanvraag.",
           "spec": [
             {
               "k": "Materiaal",
-              "v": "100% natuurlijk riet / bamboe"
+              "v": "Natuurlijke bamboestrips en -latjes"
             },
             {
               "k": "Uitvoeringen",
-              "v": "Rolgordijnen · hanggordijnen"
+              "v": "Rolgordijnen · vouwgordijnen met kap"
             },
             {
-              "k": "Afwerking",
-              "v": "Natuurlijk · gecarboniseerd"
+              "k": "Standaardbreedtes",
+              "v": "60 · 80 · 100 · 120 · 140 · 150 · 160 · 180 cm"
             },
             {
-              "k": "Maten",
-              "v": "Standaard & op maat in breedte/lengte"
+              "k": "Standaardlengtes",
+              "v": "160 · 180 · 220 cm"
             },
             {
-              "k": "Toepassing",
-              "v": "Ramen, deuropeningen, kamerschermen, terrassen"
+              "k": "Belading",
+              "v": "Ca. 5.500 m² per 20GP · 15.000 m² per 40HQ"
+            },
+            {
+              "k": "Verpakking",
+              "v": "Elk gordijn in een PP-krimpzak met label, meerdere per doos"
+            },
+            {
+              "k": "Buiten",
+              "v": "Anti-schimmeluitvoering voor overdekt buitengebruik"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Bespreekbaar · private label welkom"
+              "v": "Uitvoeringen en maten mixen per container · private label welkom"
             },
             {
               "k": "Laadhaven",
-              "v": "Xiamen, China"
+              "v": "Ningbo of Shanghai, China"
             }
           ],
+          "variations": {
+            "eyebrow": "Het assortiment",
+            "title": "15 bamboe rolgordijnen",
+            "lead": "Fijne matchstick, platte latjes en geweven patronen, als rolgordijn of vouwgordijn. Mix uitvoeringen en maten in één container en vraag samples aan van de modellen die u aanspreken.",
+            "items": [
+              {
+                "img": "var-01.webp",
+                "title": "Licht naturel lat",
+                "desc": "Platte licht-naturel latjes met witte ladderkoorden."
+              },
+              {
+                "img": "var-02.webp",
+                "title": "Naturel matchstick",
+                "desc": "Klassiek matchstick-bamboe met bruin koordweefsel."
+              },
+              {
+                "img": "var-03.webp",
+                "title": "Fijne lichte matchstick",
+                "desc": "Zeer fijn licht bamboe met witte koorden voor zacht, helder licht."
+              },
+              {
+                "img": "var-04.webp",
+                "title": "Licht fijn latje",
+                "desc": "Licht naturel fijne latjes met witte koorden, luchtig en rustig."
+              },
+              {
+                "img": "var-05.webp",
+                "title": "Zwarte matchstick",
+                "desc": "Zwart gebeitst matchstick-bamboe voor moderne interieurs."
+              },
+              {
+                "img": "var-06.webp",
+                "title": "Honing brede lat",
+                "desc": "Brede honingkleurige latjes met donkerbruine koorden, sprekende streep."
+              },
+              {
+                "img": "var-07.webp",
+                "title": "Koffie matchstick",
+                "desc": "Diep koffiebruin weefsel dat meer privacy geeft."
+              },
+              {
+                "img": "var-08.webp",
+                "title": "Honing vouwgordijn",
+                "desc": "Vouwt op in platte plooien achter een bijpassende kap."
+              },
+              {
+                "img": "var-09.webp",
+                "title": "Naturel geweven",
+                "desc": "Dicht geweven patroon met donkere koorden voor extra privacy."
+              },
+              {
+                "img": "var-10.webp",
+                "title": "Tweekleurige streep",
+                "desc": "Grijze en naturel banen voor een designlook."
+              },
+              {
+                "img": "var-11.webp",
+                "title": "Brede lat met sierkoord",
+                "desc": "Naturel brede latjes met gedessineerd bruin koord."
+              },
+              {
+                "img": "var-12.webp",
+                "title": "Amber met kap",
+                "desc": "Warm amberkleurig bamboe met een strakke kap bovenaan."
+              },
+              {
+                "img": "var-13.webp",
+                "title": "Licht naturel vouwgordijn",
+                "desc": "Licht vouwgordijn met kap, zacht en verzorgd."
+              },
+              {
+                "img": "var-14.webp",
+                "title": "Navy vouwgordijn, anti-schimmel",
+                "desc": "Anti-schimmel behandeld, ook voor overdekt buitengebruik."
+              },
+              {
+                "img": "var-15.webp",
+                "title": "Gevlamd naturel",
+                "desc": "Naturel gevlamd bamboe met donkere koorden, warm en levendig."
+              }
+            ]
+          },
           "about": {
-            "eyebrow": "Het materiaal",
-            "title": "Zacht, gefilterd licht — op natuurlijke wijze",
+            "eyebrow": "Het product",
+            "title": "Warm, gefilterd licht op natuurlijke wijze",
             "body": [
               {
-                "p": "Geweven van slank natuurlijk riet en bamboe filteren deze rolgordijnen en gordijnen het felle zonlicht tot een warme, diffuse gloed — wat een ruimte verzacht en tegelijk licht en privacy behoudt."
+                "p": "Bamboe rolgordijnen maken fel zonlicht zacht en warm zonder de ruimte donker te maken. Fijn matchstick-weefsel geeft meer privacy, platte latjes laten meer licht door en geven een sprekender, gestreept effect."
               },
               {
-                "p": "Ze zijn even geschikt voor ramen, deuropeningen als open scheidingen, binnen of op een overdekt terras, en brengen dezelfde organische textuur en warmte als onze riet- en bamboeafrastering in huis."
+                "h3": "Rolgordijn of vouwgordijn"
               },
               {
-                "h3": "Rolgordijnen of hanggordijnen"
+                "p": "Een rolgordijn rolt met een trekkoord van onder naar boven op en is de klassieke keuze voor ramen, balkons en terrassen. Een vouwgordijn vouwt op in platte plooien achter een kap, voor een strakkere, verzorgde uitstraling in woon- en slaapkamer."
               },
               {
-                "p": "Kies voor soepele rolgordijnen met een eenvoudig trekmechanisme voor ramen, of voor vrijhangende rietgordijnen voor deuropeningen en kamerschermen — beide in een natuurlijke of gecarboniseerde (donkerdere) afwerking."
-              },
-              {
-                "h3": "Waarom natuurlijk riet en bamboe"
+                "h3": "Waarom bamboe rolgordijnen"
               },
               {
                 "ul": [
-                  "Filtert licht tot een zachte, warme gloed.",
-                  "Voegt privacy toe zonder de luchtstroom te blokkeren.",
-                  "Hernieuwbaar, biologisch afbreekbaar en chemievrij.",
-                  "Natuurlijk getextureerd — een rustige, organische uitstraling.",
-                  "Op maat gemaakte breedtes en lengtes voor elke opening."
+                  "Filteren licht tot een zachte, warme gloed.",
+                  "Privacy overdag terwijl de lucht blijft stromen.",
+                  "Natuurlijk, hernieuwbaar bamboe.",
+                  "Anti-schimmeluitvoering voor overdekte buitenruimtes.",
+                  "15 uitvoeringen, 8 breedtes en 3 lengtes, te mixen per container."
                 ]
+              },
+              {
+                "h3": "Voor importeurs en retailers"
+              },
+              {
+                "p": "Elk gordijn zit in een PP-krimpzak met uw label en meerdere stuks gaan in één doos, klaar voor de winkel. Containerprijzen zijn gebaseerd op een 40HQ met een mix van kleine en grote maten; vraag een offerte aan voor uw eigen mix. Belading vanuit Ningbo of Shanghai."
               }
             ]
           },
-          "variations": {
-            "eyebrow": "Varianten",
-            "title": "Rolgordijnen & gordijnen",
-            "lead": "Rolgordijnen of vrijhangende gordijnen, natuurlijk of gecarboniseerd — kies de stijl voor uw raam of deuropening.",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Natuurlijk rieten rolgordijn",
-                "desc": "Lichtbruin rieten rolgordijn met een eenvoudig trekkoord voor ramen."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Gecarboniseerd rolgordijn",
-                "desc": "Warmtebehandeld, donkerder rietgordijn met een warme, diepe tint."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Hangend rietgordijn",
-                "desc": "Vrijhangend rietgordijn voor deuropeningen en kamerschermen."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Rieten raamgordijn",
-                "desc": "Fijngesteeld rietgordijn voor een zachte, gelijkmatige lichtfiltering."
-              }
-            ]
+          "showcase": {
+            "eyebrow": "In de praktijk",
+            "title": "Thuis in elke ruimte",
+            "lead": "Van slaapkamer en thuiskantoor tot een overdekte veranda."
           },
-          "metaTitle": "Bamboe Gordijn & Rolgordijnen — Groothandel"
+          "sizeChart": {
+            "eyebrow": "Maten",
+            "title": "Standaardmaten",
+            "lead": "Elke uitvoering is leverbaar in acht standaardbreedtes en drie lengtes.",
+            "colLength": "Lengte",
+            "colDiameter": "Breedtes (cm)",
+            "note": "Maatwerk op aanvraag. Containerprijzen gelden voor een 40HQ met gemixte kleine en grote maten, niet voor één maat."
+          },
+          "metaTitle": "Bamboe Rolgordijnen & Vouwgordijnen | Groothandel",
+          "metaDescription": "Bamboe rolgordijnen en vouwgordijnen in 15 uitvoeringen, 8 breedtes (60–180 cm) en 3 lengtes. Ca. 15.000 m² per 40HQ, private label, verscheept vanuit Ningbo of Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Natuurlijk bamboe",

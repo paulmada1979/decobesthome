@@ -11,6 +11,7 @@
     "about": "Über uns",
     "factory": "Unser Werk",
     "products": "Produkte",
+    "blinds": "Bambusrollos",
     "journal": "Blog",
     "inspiration": "Inspiration",
     "contact": "Kontakt"
@@ -82,7 +83,7 @@
       "artificial-fence-rolls": "Künstliche Zaunmatten",
       "artificial-green-wall-panels": "Künstliche Begrünungspaneele",
       "bamboo-room-dividers": "Bambus-Raumteiler",
-      "bamboo-reed-curtains": "Bambus- & Schilfrohrvorhänge",
+      "bamboo-blinds": "Bambusrollos",
       "bamboo-rugs": "Bambusteppiche",
       "bark-fencing": "Rindenzaun",
       "split-bamboo-slat-fence": "Bambus-Lamellenzaun (gespalten)"
@@ -105,7 +106,7 @@
       "artificial-fence-rolls": "Hecken- & Efeupaneele",
       "artificial-green-wall-panels": "Buchsbaum-Begrünungswände",
       "bamboo-room-dividers": "Aufrollbare Raumteiler aus Naturmaterial",
-      "bamboo-reed-curtains": "Rollos & Vorhänge",
+      "bamboo-blinds": "Rollos & Raffrollos",
       "bamboo-rugs": "Bad- & Bodenteppiche"
     },
     "index": {
@@ -1535,100 +1536,180 @@
           },
           "metaTitle": "Bambus Raumteiler — Großhandel"
         },
-        "bamboo-reed-curtains": {
-          "eyebrow": "Beliebt · Inneneinrichtung",
-          "lead": "Bambusvorhang und Schilfrollo — sanft gefiltertes Licht und Sichtschutz für Fenster, Türen und Räume.",
-          "pill": "Umweltfreundlich · 100 % natürlich",
-          "name": "Bambus- & Schilfrohrvorhänge",
-          "desc": "Aus natürlichem Schilfrohr und Bambus gewebt, filtern diese Rollos und Hängevorhänge das Sonnenlicht zu einem warmen, weichen Schein und verleihen zugleich Sichtschutz und Struktur. Eine natürliche, nachhaltige Art, Fenster, Türöffnungen und Raumteiler innen wie außen zu gestalten.",
+        "bamboo-blinds": {
+          "eyebrow": "Interieur · Fensterdeko",
+          "lead": "Bambusrollos und Raffrollos in 15 Ausführungen, von hell natur bis Honig, Kaffee, Schwarz und Navy. Weich gefiltertes Licht und Sichtschutz für Fenster, Türen und Terrassen, direkt ab Fabrik.",
+          "pill": "15 Ausführungen · OEM willkommen",
+          "name": "Bambusrollos",
+          "desc": "Unsere Bambusrollos bestehen aus natürlichen Bambusstreifen und -leisten, mit Schnur verwebt. Sie verwandeln grelles Sonnenlicht in ein warmes, gefiltertes Licht und schützen vor Einblicken. Feine Matchstick-, flache Leisten- und Webmuster, als klassisches Rollo oder als Raffrollo mit Blende, in Naturtönen und gebeizten Ausführungen. Acht Standardbreiten und drei Längen, pro Container kombinierbar, Private-Label-Verpackung auf Anfrage.",
           "spec": [
             {
               "k": "Material",
-              "v": "100 % natürliches Schilfrohr / Bambus"
+              "v": "Natürliche Bambusstreifen und -leisten"
             },
             {
               "k": "Ausführungen",
-              "v": "Rollos · Hängevorhänge"
+              "v": "Rollos · Raffrollos mit Blende"
             },
             {
-              "k": "Oberfläche",
-              "v": "Natur · karbonisiert"
+              "k": "Standardbreiten",
+              "v": "60 · 80 · 100 · 120 · 140 · 150 · 160 · 180 cm"
             },
             {
-              "k": "Größen",
-              "v": "Standard- & Sondermaße in Breite/Länge"
+              "k": "Standardlängen",
+              "v": "160 · 180 · 220 cm"
             },
             {
-              "k": "Einsatz",
-              "v": "Fenster, Türöffnungen, Raumteiler, Terrassen"
+              "k": "Beladung",
+              "v": "Ca. 5.500 m² pro 20GP · 15.000 m² pro 40HQ"
+            },
+            {
+              "k": "Verpackung",
+              "v": "Jedes Rollo im PP-Schrumpfbeutel mit Etikett, mehrere pro Karton"
+            },
+            {
+              "k": "Außen",
+              "v": "Schimmelresistente Ausführung für überdachte Außenbereiche"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Verhandelbar · Eigenmarke willkommen"
+              "v": "Ausführungen und Größen pro Container mischbar · Private Label willkommen"
             },
             {
               "k": "Verladehafen",
-              "v": "Xiamen, China"
+              "v": "Ningbo oder Shanghai, China"
             }
           ],
+          "variations": {
+            "eyebrow": "Das Sortiment",
+            "title": "15 Bambusrollo-Ausführungen",
+            "lead": "Feine Matchstick-, flache Leisten- und Webmuster, als Rollo oder Raffrollo. Mischen Sie Ausführungen und Größen in einem Container und fordern Sie Muster Ihrer Favoriten an.",
+            "items": [
+              {
+                "img": "var-01.webp",
+                "title": "Hell natur, Leiste",
+                "desc": "Flache hell-natur Leisten mit weißen Leiterschnüren."
+              },
+              {
+                "img": "var-02.webp",
+                "title": "Natur Matchstick",
+                "desc": "Klassischer Matchstick-Bambus mit brauner Schnurwebung."
+              },
+              {
+                "img": "var-03.webp",
+                "title": "Feiner heller Matchstick",
+                "desc": "Sehr feiner heller Bambus mit weißen Schnüren für sanftes, helles Licht."
+              },
+              {
+                "img": "var-04.webp",
+                "title": "Helle feine Leiste",
+                "desc": "Hell natur feine Leisten mit weißen Schnüren, luftig und ruhig."
+              },
+              {
+                "img": "var-05.webp",
+                "title": "Schwarzer Matchstick",
+                "desc": "Schwarz gebeizter Matchstick-Bambus für moderne Räume."
+              },
+              {
+                "img": "var-06.webp",
+                "title": "Honig breite Leiste",
+                "desc": "Breite honigfarbene Leisten mit dunkelbraunen Schnüren, markante Streifen."
+              },
+              {
+                "img": "var-07.webp",
+                "title": "Kaffee Matchstick",
+                "desc": "Tief kaffeebraune Webung mit mehr Sichtschutz."
+              },
+              {
+                "img": "var-08.webp",
+                "title": "Honig Raffrollo",
+                "desc": "Faltet sich in flache Falten hinter einer passenden Blende."
+              },
+              {
+                "img": "var-09.webp",
+                "title": "Natur gewebt",
+                "desc": "Dichtes Webmuster mit dunklen Schnüren für mehr Sichtschutz."
+              },
+              {
+                "img": "var-10.webp",
+                "title": "Zweifarbig gestreift",
+                "desc": "Graue und natürliche Bänder für einen Designer-Look."
+              },
+              {
+                "img": "var-11.webp",
+                "title": "Breite Leiste mit Zierschnur",
+                "desc": "Natürliche breite Leisten mit gemusterter brauner Schnur."
+              },
+              {
+                "img": "var-12.webp",
+                "title": "Bernstein mit Blende",
+                "desc": "Warmer bernsteinfarbener Bambus mit sauberer Blende oben."
+              },
+              {
+                "img": "var-13.webp",
+                "title": "Hell natur Raffrollo",
+                "desc": "Helles Raffrollo mit Blende, weich und gepflegt."
+              },
+              {
+                "img": "var-14.webp",
+                "title": "Navy Raffrollo, schimmelresistent",
+                "desc": "Schimmelresistent behandelt, auch für überdachte Außenbereiche."
+              },
+              {
+                "img": "var-15.webp",
+                "title": "Geflammt natur",
+                "desc": "Natürlich geflammter Bambus mit dunklen Schnüren, warm und lebendig."
+              }
+            ]
+          },
           "about": {
-            "eyebrow": "Das Material",
-            "title": "Weiches, gefiltertes Licht — ganz natürlich",
+            "eyebrow": "Das Produkt",
+            "title": "Warmes, gefiltertes Licht auf natürliche Weise",
             "body": [
               {
-                "p": "Aus schlankem, natürlichem Schilfrohr und Bambus gewebt, filtern diese Rollos und Vorhänge grelles Sonnenlicht zu einem warmen, diffusen Schein — sie machen einen Raum sanfter und halten ihn dennoch hell und blickgeschützt."
+                "p": "Bambusrollos machen grelles Sonnenlicht weich und warm, ohne den Raum zu verdunkeln. Feine Matchstick-Webungen bieten mehr Sichtschutz, flache Leisten lassen mehr Licht durch und wirken markanter gestreift."
               },
               {
-                "p": "Sie eignen sich gleichermaßen für Fenster, Türöffnungen und offene Trennwände, drinnen wie auf einer überdachten Terrasse, und bringen dieselbe organische Struktur und Wärme wie unsere Schilfrohr- und Bambuszäune ins Haus."
+                "h3": "Rollo oder Raffrollo"
               },
               {
-                "h3": "Rollos oder Hängevorhänge"
+                "p": "Ein Rollo wird mit einer Zugschnur von unten aufgerollt und ist die klassische Wahl für Fenster, Balkone und Terrassen. Ein Raffrollo faltet sich in flachen Falten hinter einer Blende zusammen und wirkt in Wohn- und Schlafzimmer aufgeräumter."
               },
               {
-                "p": "Wählen Sie glatte Rollos mit einem einfachen Zugmechanismus für Fenster oder frei hängende Schilfrohrvorhänge für Türöffnungen und Raumteiler — beide in einer natürlichen oder karbonisierten (dunkleren) Oberfläche."
-              },
-              {
-                "h3": "Warum natürliches Schilfrohr & Bambus"
+                "h3": "Warum Bambusrollos"
               },
               {
                 "ul": [
-                  "Filtert Licht zu einem weichen, warmen Schein.",
-                  "Bietet Sichtschutz, ohne die Luftzirkulation zu blockieren.",
-                  "Nachwachsend, biologisch abbaubar und chemikalienfrei.",
-                  "Von Natur aus strukturiert — ein ruhiger, organischer Look.",
-                  "Maßgefertigte Breiten und Höhen für jede Öffnung."
+                  "Filtern das Licht zu einem weichen, warmen Schein.",
+                  "Sichtschutz am Tag, die Luft zirkuliert weiter.",
+                  "Natürlicher, nachwachsender Bambus.",
+                  "Schimmelresistente Ausführung für überdachte Außenbereiche.",
+                  "15 Ausführungen, 8 Breiten und 3 Längen, pro Container mischbar."
                 ]
+              },
+              {
+                "h3": "Für Importeure und Händler"
+              },
+              {
+                "p": "Jedes Rollo ist in einem PP-Schrumpfbeutel mit Ihrem Etikett verpackt, mehrere Stück pro Karton, fertig für den Verkauf. Containerpreise basieren auf einem 40HQ mit einer Mischung aus kleinen und großen Größen; fragen Sie ein Angebot für Ihren eigenen Mix an. Verladung ab Ningbo oder Shanghai."
               }
             ]
           },
-          "variations": {
-            "eyebrow": "Varianten",
-            "title": "Rollos & Vorhänge",
-            "lead": "Rollos oder frei hängende Vorhänge, natur oder karbonisiert — wählen Sie den Stil für Ihr Fenster oder Ihre Türöffnung.",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Natürliches Schilfrohr-Rollo",
-                "desc": "Hellbeiges Schilfrohr-Rollo mit einfachem Zug für Fenster."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Karbonisiertes Rollo",
-                "desc": "Wärmebehandeltes, dunkleres Schilfrohr-Rollo mit warmem, tiefem Ton."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Schilfrohr-Hängevorhang",
-                "desc": "Frei hängender Schilfrohrvorhang für Türöffnungen und Raumteiler."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Schilfrohr-Fensterrollo",
-                "desc": "Feinhalmiges Schilfrohr-Rollo für weiche, gleichmäßige Lichtfilterung."
-              }
-            ]
+          "showcase": {
+            "eyebrow": "In echten Räumen",
+            "title": "Zu Hause in jedem Raum",
+            "lead": "Vom Schlafzimmer und Homeoffice bis zur überdachten Veranda."
           },
-          "metaTitle": "Bambusvorhang & Schilfrollo — Großhandel"
+          "sizeChart": {
+            "eyebrow": "Größen",
+            "title": "Standardgrößen",
+            "lead": "Jede Ausführung gibt es in acht Standardbreiten und drei Längen.",
+            "colLength": "Länge",
+            "colDiameter": "Breiten (cm)",
+            "note": "Sondergrößen auf Anfrage. Containerpreise gelten für einen 40HQ mit gemischten kleinen und großen Größen, nicht für nur eine Größe."
+          },
+          "metaTitle": "Bambusrollos & Raffrollos | Großhandel ab Fabrik",
+          "metaDescription": "Bambusrollos und Raffrollos in 15 Ausführungen, 8 Breiten (60–180 cm) und 3 Längen. Ca. 15.000 m² pro 40HQ, Private Label, Verladung ab Ningbo oder Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Natürlicher Bambus",

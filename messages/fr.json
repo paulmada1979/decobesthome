@@ -11,6 +11,7 @@
     "about": "À propos",
     "factory": "Usine",
     "products": "Produits",
+    "blinds": "Stores en bambou",
     "journal": "Blog",
     "inspiration": "Inspiration",
     "contact": "Contact"
@@ -82,7 +83,7 @@
       "artificial-fence-rolls": "Rouleaux de clôture artificielle",
       "artificial-green-wall-panels": "Panneaux de mur végétal artificiel",
       "bamboo-room-dividers": "Paravents en bambou",
-      "bamboo-reed-curtains": "Rideaux en bambou et roseau",
+      "bamboo-blinds": "Stores en bambou",
       "bamboo-rugs": "Tapis en bambou",
       "bark-fencing": "Clôture en écorce",
       "split-bamboo-slat-fence": "Clôture à lattes de bambou"
@@ -105,7 +106,7 @@
       "artificial-fence-rolls": "Panneaux de haie et de lierre",
       "artificial-green-wall-panels": "Murs végétaux en buis",
       "bamboo-room-dividers": "Paravents naturels enroulables",
-      "bamboo-reed-curtains": "Stores enrouleurs et rideaux",
+      "bamboo-blinds": "Stores enrouleurs & bateau",
       "bamboo-rugs": "Tapis de bain et de sol"
     },
     "index": {
@@ -1535,100 +1536,180 @@
           },
           "metaTitle": "Paravent Bambou — Gros"
         },
-        "bamboo-reed-curtains": {
-          "eyebrow": "Populaire · Décoration d'intérieur",
-          "lead": "Rideau bambou et store en roseau — une lumière douce et filtrée et de l'intimité pour fenêtres, portes et pièces.",
-          "pill": "Écologique · 100 % naturel",
-          "name": "Rideaux en bambou et roseau",
-          "desc": "Tissés à partir de roseau et de bambou naturels, ces stores enrouleurs et rideaux suspendus filtrent la lumière du soleil pour la transformer en une lueur chaleureuse et douce, tout en apportant intimité et texture. Une manière naturelle et durable d'habiller fenêtres, portes et cloisons, à l'intérieur comme à l'extérieur.",
+        "bamboo-blinds": {
+          "eyebrow": "Intérieur · Décoration de fenêtre",
+          "lead": "Stores enrouleurs et stores bateau en bambou en 15 modèles, du naturel clair au miel, café, noir et marine. Lumière douce et filtrée et intimité pour fenêtres, portes et terrasses, en direct d'usine.",
+          "pill": "15 modèles · OEM bienvenu",
+          "name": "Stores en bambou",
+          "desc": "Fabriqués à partir de lamelles et baguettes de bambou naturel tissées avec du cordon, nos stores en bambou transforment le soleil vif en une lumière chaude et filtrée tout en préservant l'intimité. Motifs fines baguettes, lamelles plates et tissés, en store enrouleur classique ou store bateau avec cantonnière, en teintes naturelles et finitions teintées. Huit largeurs et trois longueurs standard, mixables par conteneur, emballage en marque propre sur demande.",
           "spec": [
             {
               "k": "Matériau",
-              "v": "Roseau / bambou 100 % naturel"
+              "v": "Lamelles et baguettes de bambou naturel"
             },
             {
-              "k": "Formats",
-              "v": "Stores enrouleurs · rideaux suspendus"
+              "k": "Types",
+              "v": "Stores enrouleurs · stores bateau avec cantonnière"
             },
             {
-              "k": "Finition",
-              "v": "Naturelle · carbonisée"
+              "k": "Largeurs standard",
+              "v": "60 · 80 · 100 · 120 · 140 · 150 · 160 · 180 cm"
             },
             {
-              "k": "Dimensions",
-              "v": "Largeurs/longueurs standard et sur mesure"
+              "k": "Longueurs standard",
+              "v": "160 · 180 · 220 cm"
             },
             {
-              "k": "Utilisation",
-              "v": "Fenêtres, portes, cloisons, terrasses"
+              "k": "Chargement",
+              "v": "Env. 5 500 m² par 20GP · 15 000 m² par 40HQ"
             },
             {
-              "k": "MOQ et OEM",
-              "v": "Négociable · marque blanche bienvenue"
+              "k": "Emballage",
+              "v": "Chaque store dans un sachet PP rétractable étiqueté, plusieurs par carton"
+            },
+            {
+              "k": "Extérieur",
+              "v": "Version anti-moisissure pour extérieur couvert"
+            },
+            {
+              "k": "MOQ & OEM",
+              "v": "Modèles et tailles mixables par conteneur · marque propre bienvenue"
             },
             {
               "k": "Port de chargement",
-              "v": "Xiamen, China"
+              "v": "Ningbo ou Shanghai, Chine"
             }
           ],
+          "variations": {
+            "eyebrow": "La gamme",
+            "title": "15 modèles de stores en bambou",
+            "lead": "Fines baguettes, lamelles plates et motifs tissés, en store enrouleur ou store bateau. Mélangez modèles et tailles dans un conteneur et demandez des échantillons de vos préférés.",
+            "items": [
+              {
+                "img": "var-01.webp",
+                "title": "Lamelle naturel clair",
+                "desc": "Lamelles plates naturel clair avec cordons échelle blancs."
+              },
+              {
+                "img": "var-02.webp",
+                "title": "Baguette naturelle",
+                "desc": "Bambou à baguettes classique avec tissage de cordon brun."
+              },
+              {
+                "img": "var-03.webp",
+                "title": "Fine baguette claire",
+                "desc": "Bambou très fin et clair, cordons blancs, lumière douce et vive."
+              },
+              {
+                "img": "var-04.webp",
+                "title": "Fine lamelle claire",
+                "desc": "Fines lamelles naturel clair et cordons blancs, aérien et calme."
+              },
+              {
+                "img": "var-05.webp",
+                "title": "Baguette noire",
+                "desc": "Bambou à baguettes teinté noir pour intérieurs modernes."
+              },
+              {
+                "img": "var-06.webp",
+                "title": "Large lamelle miel",
+                "desc": "Larges lamelles miel avec cordons brun foncé, rayure affirmée."
+              },
+              {
+                "img": "var-07.webp",
+                "title": "Baguette café",
+                "desc": "Tissage brun café profond pour plus d'intimité."
+              },
+              {
+                "img": "var-08.webp",
+                "title": "Store bateau miel",
+                "desc": "Se replie en plis plats derrière une cantonnière assortie."
+              },
+              {
+                "img": "var-09.webp",
+                "title": "Tissé naturel",
+                "desc": "Motif tissé dense avec cordons foncés pour plus d'intimité."
+              },
+              {
+                "img": "var-10.webp",
+                "title": "Rayure bicolore",
+                "desc": "Bandes grises et naturelles pour un style design."
+              },
+              {
+                "img": "var-11.webp",
+                "title": "Large lamelle à cordon décoratif",
+                "desc": "Larges lamelles naturelles liées d'un cordon brun à motif."
+              },
+              {
+                "img": "var-12.webp",
+                "title": "Ambre avec cantonnière",
+                "desc": "Bambou ambre chaleureux avec une cantonnière nette."
+              },
+              {
+                "img": "var-13.webp",
+                "title": "Store bateau naturel clair",
+                "desc": "Store bateau clair avec cantonnière, doux et soigné."
+              },
+              {
+                "img": "var-14.webp",
+                "title": "Store bateau marine, anti-moisissure",
+                "desc": "Traité anti-moisissure, aussi pour l'extérieur couvert."
+              },
+              {
+                "img": "var-15.webp",
+                "title": "Naturel flammé",
+                "desc": "Bambou flammé naturel avec cordons foncés, chaleureux et vivant."
+              }
+            ]
+          },
           "about": {
-            "eyebrow": "Le matériau",
-            "title": "Une lumière douce et tamisée — naturellement",
+            "eyebrow": "Le produit",
+            "title": "Une lumière chaude et filtrée, naturellement",
             "body": [
               {
-                "p": "Tissés à partir de fins brins de roseau et de bambou naturels, ces stores enrouleurs et rideaux filtrent la lumière vive du soleil pour la transformer en une lueur chaleureuse et diffuse — adoucissant la pièce tout en la gardant lumineuse et préservant l'intimité."
+                "p": "Les stores en bambou adoucissent le soleil vif en une lueur chaude sans assombrir la pièce. Les fines baguettes offrent plus d'intimité, les lamelles plates laissent passer plus de lumière avec un effet rayé plus marqué."
               },
               {
-                "p": "Ils conviennent aussi bien aux fenêtres qu'aux portes et aux séparations ouvertes, à l'intérieur comme sur une terrasse couverte, apportant à la maison la même texture organique et la même chaleur que nos clôtures en roseau et en bambou."
+                "h3": "Store enrouleur ou store bateau"
               },
               {
-                "h3": "Stores enrouleurs ou rideaux suspendus"
+                "p": "Le store enrouleur s'enroule par le bas grâce à un cordon de tirage : le choix classique pour fenêtres, balcons et terrasses. Le store bateau se replie en plis plats derrière une cantonnière pour un rendu plus net au salon et dans la chambre."
               },
               {
-                "p": "Optez pour des stores enrouleurs lisses dotés d'un simple mécanisme à tirage pour vos fenêtres, ou pour des rideaux de roseau à suspension libre pour vos portes et cloisons — disponibles en finition naturelle ou carbonisée (plus foncée)."
-              },
-              {
-                "h3": "Pourquoi le roseau et le bambou naturels"
+                "h3": "Pourquoi des stores en bambou"
               },
               {
                 "ul": [
-                  "Filtre la lumière en une lueur douce et chaleureuse.",
-                  "Préserve l'intimité sans bloquer la circulation de l'air.",
-                  "Renouvelable, biodégradable et sans produits chimiques.",
-                  "Texture naturelle — un look apaisant et organique.",
-                  "Largeurs et hauteurs sur mesure pour s'adapter à toute ouverture."
+                  "Filtrent la lumière en une lueur douce et chaude.",
+                  "Intimité en journée sans bloquer l'air.",
+                  "Bambou naturel et renouvelable.",
+                  "Version anti-moisissure pour les espaces extérieurs couverts.",
+                  "15 modèles, 8 largeurs et 3 longueurs, mixables par conteneur."
                 ]
+              },
+              {
+                "h3": "Pour importateurs et distributeurs"
+              },
+              {
+                "p": "Chaque store est emballé dans un sachet PP rétractable avec votre étiquette, plusieurs pièces par carton, prêt pour le magasin. Les prix conteneur sont basés sur un 40HQ mêlant petites et grandes tailles ; demandez un devis pour votre propre assortiment. Chargement depuis Ningbo ou Shanghai."
               }
             ]
           },
-          "variations": {
-            "eyebrow": "Variantes",
-            "title": "Stores et rideaux",
-            "lead": "Stores enrouleurs ou rideaux à suspension libre, naturels ou carbonisés — choisissez le style adapté à votre fenêtre ou à votre porte.",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Store enrouleur en roseau naturel",
-                "desc": "Store enrouleur en roseau ton clair avec un simple tirage, pour les fenêtres."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Store enrouleur carbonisé",
-                "desc": "Store en roseau plus foncé, traité à la chaleur, à la teinte chaude et profonde."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Rideau de roseau suspendu",
-                "desc": "Rideau de roseau à suspension libre pour les portes et les cloisons."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Store de fenêtre en roseau",
-                "desc": "Store en roseau à fins brins pour un filtrage de la lumière doux et uniforme."
-              }
-            ]
+          "showcase": {
+            "eyebrow": "En situation",
+            "title": "Chez soi dans chaque pièce",
+            "lead": "De la chambre au bureau, jusqu'à la véranda couverte."
           },
-          "metaTitle": "Rideau Bambou & Stores en Roseau — Gros"
+          "sizeChart": {
+            "eyebrow": "Tailles",
+            "title": "Tailles standard",
+            "lead": "Chaque modèle existe en huit largeurs et trois longueurs standard.",
+            "colLength": "Longueur",
+            "colDiameter": "Largeurs (cm)",
+            "note": "Tailles sur mesure sur demande. Les prix conteneur s'entendent pour un 40HQ de tailles petites et grandes mélangées, pas une seule taille."
+          },
+          "metaTitle": "Stores en Bambou Enrouleurs & Bateau | Grossiste Usine",
+          "metaDescription": "Stores enrouleurs et stores bateau en bambou : 15 modèles, 8 largeurs (60–180 cm) et 3 longueurs. Env. 15 000 m² par 40HQ, marque propre, départ Ningbo ou Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Bambou naturel",

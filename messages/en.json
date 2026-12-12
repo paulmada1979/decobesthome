@@ -11,6 +11,7 @@
     "about": "About",
     "factory": "Factory",
     "products": "Products",
+    "blinds": "Bamboo blinds",
     "journal": "Journal",
     "inspiration": "Inspiration",
     "contact": "Contact"
@@ -82,7 +83,7 @@
       "artificial-fence-rolls": "Artificial fence rolls",
       "artificial-green-wall-panels": "Artificial green wall panels",
       "bamboo-room-dividers": "Bamboo room dividers",
-      "bamboo-reed-curtains": "Bamboo & reed curtains",
+      "bamboo-blinds": "Bamboo blinds",
       "bamboo-rugs": "Bamboo rugs",
       "bark-fencing": "Bark fencing",
       "split-bamboo-slat-fence": "Split bamboo slat fence"
@@ -105,7 +106,7 @@
       "artificial-fence-rolls": "Hedge & ivy panels",
       "artificial-green-wall-panels": "Boxwood green walls",
       "bamboo-room-dividers": "Rollable natural room screens",
-      "bamboo-reed-curtains": "Roller blinds & curtains",
+      "bamboo-blinds": "Roll-up blinds & Roman shades",
       "bamboo-rugs": "Bath & floor rugs"
     },
     "index": {
@@ -1536,100 +1537,180 @@
           },
           "metaTitle": "Bamboo Room Dividers — Wholesale"
         },
-        "bamboo-reed-curtains": {
-          "eyebrow": "Popular · Interior décor",
-          "lead": "Natural reed curtains and bamboo roller blinds — soft, filtered light and privacy for windows, doorways and patios. Made to size, factory-direct.",
-          "pill": "Eco-friendly · 100% natural",
-          "name": "Bamboo & reed curtains",
-          "desc": "Woven from natural reed and bamboo, these roller blinds and hanging curtains filter sunlight into a warm, soft glow while adding privacy and texture. A natural, sustainable way to dress windows, doorways and dividers indoors and out.",
+        "bamboo-blinds": {
+          "eyebrow": "Interior · Window décor",
+          "lead": "Bamboo roll-up blinds and Roman shades in 15 styles, from light natural to honey, coffee, black and navy. Soft filtered light and privacy for windows, doors and patios, factory-direct.",
+          "pill": "15 styles · OEM welcome",
+          "name": "Bamboo blinds",
+          "desc": "Made from natural bamboo strips and slats woven together with cord, our bamboo blinds turn hard sunlight into a warm, filtered glow while keeping a room private. Fine matchstick, flat slat and woven patterns, as classic roll-up blinds or Roman shades with a valance, in natural colours and stained finishes. Eight regular widths and three lengths, mixed per container, with private label packaging on request.",
           "spec": [
             {
               "k": "Material",
-              "v": "100% natural reed / bamboo"
+              "v": "Natural bamboo strips and slats"
             },
             {
-              "k": "Formats",
-              "v": "Roller blinds · hanging curtains"
+              "k": "Types",
+              "v": "Roll-up blinds · Roman shades with valance"
             },
             {
-              "k": "Finish",
-              "v": "Natural · carbonized"
+              "k": "Regular widths",
+              "v": "60 · 80 · 100 · 120 · 140 · 150 · 160 · 180 cm"
             },
             {
-              "k": "Sizes",
-              "v": "Standard & custom widths/lengths"
+              "k": "Regular lengths",
+              "v": "160 · 180 · 220 cm"
             },
             {
-              "k": "Use",
-              "v": "Windows, doorways, room dividers, patios"
+              "k": "Loading",
+              "v": "Approx. 5,500 m² per 20GP · 15,000 m² per 40HQ"
+            },
+            {
+              "k": "Packing",
+              "v": "Each blind in a shrink PP bag with label, several per carton"
+            },
+            {
+              "k": "Outdoor",
+              "v": "Anti-mould type for covered outdoor use"
             },
             {
               "k": "MOQ & OEM",
-              "v": "Negotiable · private label welcome"
+              "v": "Mixed styles and sizes per container · private label welcome"
             },
             {
               "k": "Loading port",
-              "v": "Xiamen, China"
+              "v": "Ningbo or Shanghai, China"
             }
           ],
+          "variations": {
+            "eyebrow": "The range",
+            "title": "15 bamboo blind styles",
+            "lead": "Fine matchstick, flat slat and woven patterns, as roll-up blinds or Roman shades. Mix styles and sizes in one container and ask for samples of the ones you like.",
+            "items": [
+              {
+                "img": "var-01.webp",
+                "title": "Light natural slat",
+                "desc": "Flat light-natural slats with white ladder cords."
+              },
+              {
+                "img": "var-02.webp",
+                "title": "Natural matchstick",
+                "desc": "Classic matchstick bamboo with a brown cord weave."
+              },
+              {
+                "img": "var-03.webp",
+                "title": "Fine pale matchstick",
+                "desc": "Very fine pale bamboo with white cords for soft, bright light."
+              },
+              {
+                "img": "var-04.webp",
+                "title": "Light fine slat",
+                "desc": "Light natural fine slats with white cords, airy and calm."
+              },
+              {
+                "img": "var-05.webp",
+                "title": "Black matchstick",
+                "desc": "Black-stained matchstick bamboo for modern interiors."
+              },
+              {
+                "img": "var-06.webp",
+                "title": "Honey wide slat",
+                "desc": "Wide honey slats with dark brown cords for a bold stripe."
+              },
+              {
+                "img": "var-07.webp",
+                "title": "Coffee matchstick",
+                "desc": "Deep coffee-brown weave that gives more privacy."
+              },
+              {
+                "img": "var-08.webp",
+                "title": "Honey Roman shade",
+                "desc": "Folds up in flat pleats behind a matching valance."
+              },
+              {
+                "img": "var-09.webp",
+                "title": "Natural woven",
+                "desc": "Dense woven pattern with dark cords for extra privacy."
+              },
+              {
+                "img": "var-10.webp",
+                "title": "Two-tone stripe",
+                "desc": "Grey and natural bands for a designer look."
+              },
+              {
+                "img": "var-11.webp",
+                "title": "Wide slat with decorative cord",
+                "desc": "Natural wide slats tied with patterned brown cord."
+              },
+              {
+                "img": "var-12.webp",
+                "title": "Amber with valance",
+                "desc": "Warm amber bamboo with a neat top valance."
+              },
+              {
+                "img": "var-13.webp",
+                "title": "Light natural Roman shade",
+                "desc": "Light Roman shade with valance, soft and tailored."
+              },
+              {
+                "img": "var-14.webp",
+                "title": "Navy Roman shade, anti-mould",
+                "desc": "Anti-mould treated, also for covered outdoor use."
+              },
+              {
+                "img": "var-15.webp",
+                "title": "Mottled natural",
+                "desc": "Natural flamed bamboo with dark cords, warm and lively."
+              }
+            ]
+          },
           "about": {
-            "eyebrow": "The material",
-            "title": "Soft, filtered light — naturally",
+            "eyebrow": "The product",
+            "title": "Warm, filtered light the natural way",
             "body": [
               {
-                "p": "Woven from slender natural reed and bamboo, these roller blinds and curtains filter harsh sunlight into a warm, diffused glow — softening a room while keeping it bright and private."
+                "p": "Bamboo blinds soften hard sunlight into a warm glow without making a room dark. Thin matchstick weaves give more privacy, flat slats let more light through and give a bolder, striped look."
               },
               {
-                "p": "They suit windows, doorways and open partitions alike, indoors or on a covered patio, bringing the same organic texture and warmth as our reed and bamboo fencing into the home."
+                "h3": "Roll-up blind or Roman shade"
               },
               {
-                "h3": "Roller blinds or hanging curtains"
+                "p": "A roll-up blind rolls up from the bottom with a pull cord and is the classic choice for windows, balconies and patios. A Roman shade folds up in flat pleats behind a valance for a tidier, more tailored look in living rooms and bedrooms."
               },
               {
-                "p": "Choose smooth roller blinds with a simple pull mechanism for windows, or free-hanging reed curtains for doorways and room dividers — both in a natural or carbonized (darker) finish."
-              },
-              {
-                "h3": "Why natural reed & bamboo"
+                "h3": "Why bamboo blinds"
               },
               {
                 "ul": [
-                  "Filters light into a soft, warm glow.",
-                  "Adds privacy without blocking airflow.",
-                  "Renewable, biodegradable and chemical-free.",
-                  "Naturally textured — a calm, organic look.",
-                  "Custom widths and drops to fit any opening."
+                  "Filter light into a soft, warm glow.",
+                  "Privacy during the day while air keeps flowing.",
+                  "Natural, renewable bamboo.",
+                  "Anti-mould type available for covered outdoor spaces.",
+                  "15 styles, 8 widths and 3 lengths, mixed per container."
                 ]
+              },
+              {
+                "h3": "For importers and retailers"
+              },
+              {
+                "p": "Each blind is packed in a shrink PP bag with your label and several pieces go in one carton, ready for the shop floor. Container prices are based on a 40HQ with a mix of small and large sizes; ask us for a quote on your own mix. Loading from Ningbo or Shanghai."
               }
             ]
           },
-          "variations": {
-            "eyebrow": "Variations",
-            "title": "Blinds & curtains",
-            "lead": "Roller blinds or free-hanging curtains, natural or carbonized — choose the style for your window or doorway.",
-            "items": [
-              {
-                "img": "var-natural.webp",
-                "title": "Natural reed roller blind",
-                "desc": "Light-tan reed roller blind with a simple pull for windows."
-              },
-              {
-                "img": "var-carbonized.webp",
-                "title": "Carbonized roller blind",
-                "desc": "Heat-treated darker reed blind with a warm, deep tone."
-              },
-              {
-                "img": "var-decorative.webp",
-                "title": "Hanging reed curtain",
-                "desc": "Free-hanging reed curtain for doorways and room dividers."
-              },
-              {
-                "img": "var-blind.webp",
-                "title": "Reed window blind",
-                "desc": "Fine-stem reed blind for soft, even light filtering."
-              }
-            ]
+          "showcase": {
+            "eyebrow": "In real spaces",
+            "title": "At home in every room",
+            "lead": "From the bedroom and home office to a covered veranda."
           },
-          "metaTitle": "Reed & Bamboo Curtains — Natural Roller Blinds | Wholesale"
+          "sizeChart": {
+            "eyebrow": "Sizes",
+            "title": "Regular sizes",
+            "lead": "Every style comes in eight regular widths and three lengths (drops).",
+            "colLength": "Length (drop)",
+            "colDiameter": "Widths (cm)",
+            "note": "Custom sizes on request. Container prices are for a 40HQ with mixed small and large sizes, not one size only."
+          },
+          "metaTitle": "Bamboo Blinds & Roman Shades | Wholesale Factory Direct",
+          "metaDescription": "Bamboo roll-up blinds and Roman shades in 15 styles, 8 widths (60–180 cm) and 3 lengths. About 15,000 m² per 40HQ, private label, shipped from Ningbo or Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Natural bamboo",

@@ -11,6 +11,7 @@
     "about": "Chi siamo",
     "factory": "Fabbrica",
     "products": "Prodotti",
+    "blinds": "Tende in bambù",
     "journal": "Blog",
     "inspiration": "Ispirazione",
     "contact": "Contatti"
@@ -82,7 +83,7 @@
       "artificial-fence-rolls": "Rotoli di recinzione artificiale",
       "artificial-green-wall-panels": "Pannelli per parete verde artificiale",
       "bamboo-room-dividers": "Paravento in bambù",
-      "bamboo-reed-curtains": "Tende in bambù e canna palustre",
+      "bamboo-blinds": "Tende in bambù",
       "bamboo-rugs": "Tappeti in bambù",
       "bark-fencing": "Recinzione in corteccia",
       "split-bamboo-slat-fence": "Arella a listelli di bambù"
@@ -105,7 +106,7 @@
       "artificial-fence-rolls": "Pannelli di siepe ed edera",
       "artificial-green-wall-panels": "Pareti verdi in bosso",
       "bamboo-room-dividers": "Paraventi naturali arrotolabili",
-      "bamboo-reed-curtains": "Tende a rullo e tende a pendere",
+      "bamboo-blinds": "Tende a rullo e a pacchetto",
       "bamboo-rugs": "Tappeti bagno e pavimento"
     },
     "index": {
@@ -1529,99 +1530,180 @@
             ]
           }
         },
-        "bamboo-reed-curtains": {
-          "eyebrow": "Popolare · Décor d'interni",
-          "lead": "Tende a rullo e tende a pendere naturali in canna palustre e bambù: luce filtrata e morbida e privacy per finestre, porte e ambienti.",
-          "pill": "Ecologico · 100% naturale",
-          "name": "Tende in bambù e canna palustre",
-          "desc": "Intrecciate in canna palustre e bambù naturali, queste tende a rullo e tende a pendere filtrano la luce solare trasformandola in un bagliore caldo e morbido, aggiungendo privacy e consistenza. Un modo naturale e sostenibile per arredare finestre, porte e separé, in interni ed esterni.",
+        "bamboo-blinds": {
+          "eyebrow": "Interni · Decorazione finestre",
+          "lead": "Tende a rullo e tende a pacchetto in bambù in 15 modelli, dal naturale chiaro al miele, caffè, nero e blu navy. Luce morbida e filtrata e privacy per finestre, porte e terrazze, direttamente dalla fabbrica.",
+          "pill": "15 modelli · OEM benvenuto",
+          "name": "Tende in bambù",
+          "desc": "Realizzate con strisce e listelli di bambù naturale intrecciati con cordino, le nostre tende in bambù trasformano il sole forte in una luce calda e filtrata, mantenendo la privacy. Motivi a stecca sottile, listello piatto e intrecciati, come classica tenda a rullo o tenda a pacchetto con mantovana, in tinte naturali e finiture mordenzate. Otto larghezze e tre lunghezze standard, combinabili per container, con imballo a marchio proprio su richiesta.",
           "spec": [
             {
               "k": "Materiale",
-              "v": "100% canna palustre / bambù naturali"
+              "v": "Strisce e listelli di bambù naturale"
             },
             {
-              "k": "Formati",
-              "v": "Tende a rullo · tende a pendere"
+              "k": "Tipi",
+              "v": "Tende a rullo · tende a pacchetto con mantovana"
             },
             {
-              "k": "Finitura",
-              "v": "Naturale · carbonizzato"
+              "k": "Larghezze standard",
+              "v": "60 · 80 · 100 · 120 · 140 · 150 · 160 · 180 cm"
             },
             {
-              "k": "Misure",
-              "v": "Larghezze/lunghezze standard e personalizzate"
+              "k": "Lunghezze standard",
+              "v": "160 · 180 · 220 cm"
             },
             {
-              "k": "Utilizzo",
-              "v": "Finestre, porte, separé, patii"
+              "k": "Carico",
+              "v": "Ca. 5.500 m² per 20GP · 15.000 m² per 40HQ"
+            },
+            {
+              "k": "Imballo",
+              "v": "Ogni tenda in busta PP termoretraibile con etichetta, più pezzi per cartone"
+            },
+            {
+              "k": "Esterno",
+              "v": "Versione antimuffa per esterni coperti"
             },
             {
               "k": "MOQ e OEM",
-              "v": "Negoziabile · private label benvenuto"
+              "v": "Modelli e misure combinabili per container · marchio proprio benvenuto"
             },
             {
               "k": "Porto di carico",
-              "v": "Xiamen, China"
+              "v": "Ningbo o Shanghai, Cina"
             }
           ],
-          "about": {
-            "eyebrow": "Il materiale",
-            "title": "Luce morbida e filtrata, in modo naturale",
-            "body": [
+          "variations": {
+            "eyebrow": "La gamma",
+            "title": "15 modelli di tende in bambù",
+            "lead": "Stecca sottile, listello piatto e motivi intrecciati, a rullo o a pacchetto. Combinate modelli e misure in un container e chiedete campioni dei vostri preferiti.",
+            "items": [
               {
-                "p": "Intrecciate in canna palustre e bambù naturali e sottili, queste tende a rullo e tende a pendere filtrano la luce solare intensa trasformandola in un bagliore caldo e diffuso, addolcendo l'ambiente pur mantenendolo luminoso e riservato."
+                "img": "var-01.webp",
+                "title": "Listello naturale chiaro",
+                "desc": "Listelli piatti naturale chiaro con cordini a scala bianchi."
               },
               {
-                "p": "Si adattano altrettanto bene a finestre, porte e divisori aperti, in interni o su un patio coperto, portando in casa la stessa consistenza organica e il calore delle nostre recinzioni in canna palustre e bambù."
+                "img": "var-02.webp",
+                "title": "Stecca naturale",
+                "desc": "Bambù a stecca classico con trama di cordino marrone."
               },
               {
-                "h3": "Tende a rullo o tende a pendere"
+                "img": "var-03.webp",
+                "title": "Stecca sottile chiara",
+                "desc": "Bambù finissimo e chiaro con cordini bianchi per una luce morbida."
               },
               {
-                "p": "Scelga le pratiche tende a rullo con un semplice meccanismo a tirante per le finestre, oppure le tende in canna palustre a pendere libera per porte e separé, entrambe in finitura naturale o carbonizzata (più scura)."
+                "img": "var-04.webp",
+                "title": "Listello sottile chiaro",
+                "desc": "Listelli sottili naturale chiaro con cordini bianchi, arioso e calmo."
               },
               {
-                "h3": "Perché la canna palustre e il bambù naturali"
+                "img": "var-05.webp",
+                "title": "Stecca nera",
+                "desc": "Bambù a stecca tinto nero per interni moderni."
               },
               {
-                "ul": [
-                  "Filtra la luce trasformandola in un bagliore morbido e caldo.",
-                  "Aggiunge privacy senza ostacolare il passaggio dell'aria.",
-                  "Rinnovabile, biodegradabile e priva di trattamenti chimici.",
-                  "Texture naturale: un aspetto calmo e organico.",
-                  "Larghezze e altezze personalizzate per adattarsi a qualsiasi apertura."
-                ]
+                "img": "var-06.webp",
+                "title": "Listello largo miele",
+                "desc": "Listelli larghi color miele con cordini marrone scuro, righe decise."
+              },
+              {
+                "img": "var-07.webp",
+                "title": "Stecca caffè",
+                "desc": "Trama marrone caffè intenso che offre più privacy."
+              },
+              {
+                "img": "var-08.webp",
+                "title": "Tenda a pacchetto miele",
+                "desc": "Si raccoglie in pieghe piatte dietro una mantovana coordinata."
+              },
+              {
+                "img": "var-09.webp",
+                "title": "Intrecciato naturale",
+                "desc": "Trama fitta con cordini scuri per più privacy."
+              },
+              {
+                "img": "var-10.webp",
+                "title": "Righe bicolore",
+                "desc": "Fasce grigie e naturali per un look di design."
+              },
+              {
+                "img": "var-11.webp",
+                "title": "Listello largo con cordino decorativo",
+                "desc": "Listelli larghi naturali legati con cordino marrone fantasia."
+              },
+              {
+                "img": "var-12.webp",
+                "title": "Ambra con mantovana",
+                "desc": "Bambù ambra caldo con una mantovana pulita in alto."
+              },
+              {
+                "img": "var-13.webp",
+                "title": "Tenda a pacchetto naturale chiaro",
+                "desc": "Tenda a pacchetto chiara con mantovana, morbida e curata."
+              },
+              {
+                "img": "var-14.webp",
+                "title": "Tenda a pacchetto navy, antimuffa",
+                "desc": "Trattata antimuffa, anche per esterni coperti."
+              },
+              {
+                "img": "var-15.webp",
+                "title": "Naturale fiammato",
+                "desc": "Bambù fiammato naturale con cordini scuri, caldo e vivace."
               }
             ]
           },
-          "variations": {
-            "eyebrow": "Varianti",
-            "title": "Tende a rullo e tende a pendere",
-            "lead": "Tende a rullo o tende a pendere libera, naturali o carbonizzate: scelga lo stile per la Sua finestra o porta.",
-            "items": [
+          "about": {
+            "eyebrow": "Il prodotto",
+            "title": "Luce calda e filtrata, in modo naturale",
+            "body": [
               {
-                "img": "var-natural.webp",
-                "title": "Tenda a rullo in canna palustre naturale",
-                "desc": "Tenda a rullo in canna palustre color sabbia chiaro con semplice tirante, per finestre."
+                "p": "Le tende in bambù addolciscono il sole forte in un bagliore caldo senza oscurare la stanza. La stecca sottile offre più privacy, i listelli piatti lasciano passare più luce con un effetto a righe più marcato."
               },
               {
-                "img": "var-carbonized.webp",
-                "title": "Tenda a rullo carbonizzata",
-                "desc": "Tenda in canna palustre più scura trattata a calore, con un tono caldo e profondo."
+                "h3": "Tenda a rullo o a pacchetto"
               },
               {
-                "img": "var-decorative.webp",
-                "title": "Tenda a pendere in canna palustre",
-                "desc": "Tenda in canna palustre a pendere libera per porte e separé."
+                "p": "La tenda a rullo si avvolge dal basso con un cordino ed è la scelta classica per finestre, balconi e terrazze. La tenda a pacchetto si raccoglie in pieghe piatte dietro una mantovana, per un aspetto più ordinato in soggiorno e camera da letto."
               },
               {
-                "img": "var-blind.webp",
-                "title": "Tenda per finestra in canna palustre",
-                "desc": "Tenda in canna palustre a stelo fine per una filtrazione della luce morbida e uniforme."
+                "h3": "Perché le tende in bambù"
+              },
+              {
+                "ul": [
+                  "Filtrano la luce in un bagliore morbido e caldo.",
+                  "Privacy di giorno lasciando circolare l'aria.",
+                  "Bambù naturale e rinnovabile.",
+                  "Versione antimuffa per spazi esterni coperti.",
+                  "15 modelli, 8 larghezze e 3 lunghezze, combinabili per container."
+                ]
+              },
+              {
+                "h3": "Per importatori e rivenditori"
+              },
+              {
+                "p": "Ogni tenda è imballata in una busta PP termoretraibile con la vostra etichetta, più pezzi per cartone, pronta per il negozio. I prezzi per container si basano su un 40HQ con misure piccole e grandi miste; chiedete un preventivo per il vostro mix. Carico da Ningbo o Shanghai."
               }
             ]
-          }
+          },
+          "showcase": {
+            "eyebrow": "Negli spazi reali",
+            "title": "A casa in ogni stanza",
+            "lead": "Dalla camera e dall'ufficio in casa a una veranda coperta."
+          },
+          "sizeChart": {
+            "eyebrow": "Misure",
+            "title": "Misure standard",
+            "lead": "Ogni modello è disponibile in otto larghezze e tre lunghezze standard.",
+            "colLength": "Lunghezza",
+            "colDiameter": "Larghezze (cm)",
+            "note": "Misure personalizzate su richiesta. I prezzi per container valgono per un 40HQ con misure piccole e grandi miste, non per una sola misura."
+          },
+          "metaTitle": "Tende in Bambù a Rullo e a Pacchetto | Ingrosso",
+          "metaDescription": "Tende a rullo e a pacchetto in bambù in 15 modelli, 8 larghezze (60–180 cm) e 3 lunghezze. Ca. 15.000 m² per 40HQ, marchio proprio, spedizione da Ningbo o Shanghai."
         },
         "bamboo-rugs": {
           "eyebrow": "Bambù naturale",

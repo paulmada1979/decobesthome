@@ -20,6 +20,17 @@ const nextConfig: NextConfig = {
         destination: "/:locale/blog/bamboo-ceilings",
         permanent: true,
       },
+      // Curtains page became the bamboo blinds page.
+      {
+        source: "/products/bamboo-reed-curtains",
+        destination: "/products/bamboo-blinds",
+        permanent: true,
+      },
+      {
+        source: "/:locale/products/bamboo-reed-curtains",
+        destination: "/:locale/products/bamboo-blinds",
+        permanent: true,
+      },
     ];
   },
 };

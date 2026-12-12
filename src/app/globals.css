@@ -154,20 +154,20 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
   backdrop-filter:saturate(1.4) blur(14px); border-bottom:1px solid var(--line-soft);
   transition:box-shadow .3s, background .3s; }
 .site-header.scrolled{ box-shadow:0 6px 24px -16px rgba(35,42,31,.4); background:rgba(246,243,236,.95); }
-.nav{ display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:74px; }
+.nav{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:74px; }
 .brand{ flex-shrink:0; }
 .brand img{ height:30px; width:auto; }
 .nav-links{ display:flex; align-items:center; gap:4px; list-style:none; margin:0; padding:0; }
 .nav-links > li > a, .nav-trigger{
   display:inline-flex; align-items:center; gap:.4em;
-  font-size:.92rem; font-weight:500; color:var(--ink);
-  padding:.6em .9em; border-radius:8px; background:none; border:none;
+  font-size:.88rem; font-weight:500; color:var(--ink);
+  padding:.6em .6em; border-radius:8px; background:none; border:none;
   transition:color .25s, background .25s; white-space:nowrap;
 }
-@media(max-width:1320px){ .nav-links > li > a, .nav-trigger{ padding:.6em .55em; font-size:.88rem; } }
+@media(max-width:1320px){ .nav-links > li > a, .nav-trigger{ padding:.6em .45em; font-size:.86rem; } }
 .nav-links > li > a:hover, .nav-trigger:hover{ color:var(--leaf-deep); background:rgba(132,190,69,.10); }
 .nav-trigger .chev{ transition:transform .3s var(--ease); }
-.nav-actions{ display:flex; align-items:center; gap:14px; }
+.nav-actions{ display:flex; align-items:center; gap:10px; }
 
 /* header brochure pill: a small cover thumbnail + label, opens the brochure form */
 .nav-brochure{ flex:none; display:inline-flex; align-items:center; gap:10px; padding-block:4px; padding-inline:9px 16px;
@@ -180,10 +180,11 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
 .nav-brochure:hover .thumb, .nav-brochure:focus-visible .thumb{ transform:rotate(0) scale(1.08); }
 [dir="rtl"] .nav-brochure .thumb{ transform:rotate(5deg); }
 [dir="rtl"] .nav-brochure:hover .thumb, [dir="rtl"] .nav-brochure:focus-visible .thumb{ transform:rotate(0) scale(1.08); }
-/* Width budget, measured so the logo is never squeezed: pill with label from 1280px,
-   thumbnail-only from 1200px, and below that the header has no room, so the pill
-   steps aside (the mobile drawer and the page-end band still offer the brochure). */
-@media(max-width:1279px){ .nav-brochure .lbl{ display:none; } .nav-brochure{ padding-inline:9px; } }
+/* Width budget, measured so the logo is never squeezed (8 locales, with the extra
+   "Bamboo blinds" menu item): thumbnail-only pill on desktop (label is kept for
+   screen readers via aria-label), and below 1200px the pill steps aside (the
+   mobile drawer and the page-end band still offer the brochure). */
+.nav-brochure .lbl{ display:none; } .nav-brochure{ padding-inline:9px; }
 @media(max-width:1199px){ .nav-brochure{ display:none; } }
 
 /* language selector (native select styled as a pill) */
@@ -243,7 +244,7 @@ h1,h2,h3,h4{ margin:0; font-weight:500; }
 .drawer-brochure .t{ display:block; font-weight:600; font-size:.98rem; }
 .drawer-brochure .d{ display:block; margin-top:2px; font-size:.78rem; color:var(--ink-soft); }
 
-@media(max-width:1180px){
+@media(max-width:1259px){
   .nav-links, .nav-actions .desk{ display:none; }
   .burger{ display:flex; }
 }

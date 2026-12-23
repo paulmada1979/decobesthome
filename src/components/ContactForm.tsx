@@ -54,36 +54,36 @@ export default function ContactForm() {
       )}
       <div className="row2">
         <div className="field">
-          <label>
+          <label htmlFor="cf-name">
             {t("name")} <span className="req">*</span>
           </label>
-          <input className="input" name="name" required placeholder={t("namePh")} />
+          <input className="input" name="name" id="cf-name" autoComplete="name" required placeholder={t("namePh")} />
         </div>
         <div className="field">
-          <label>{t("company")}</label>
-          <input className="input" name="company" placeholder={t("companyPh")} />
+          <label htmlFor="cf-company">{t("company")}</label>
+          <input className="input" name="company" id="cf-company" autoComplete="organization" placeholder={t("companyPh")} />
         </div>
       </div>
       <div className="row2">
         <div className="field">
-          <label>
+          <label htmlFor="cf-email">
             {t("email")} <span className="req">*</span>
           </label>
-          <input className="input" name="email" type="email" required placeholder={t("emailPh")} />
+          <input className="input" name="email" id="cf-email" autoComplete="email" type="email" required placeholder={t("emailPh")} />
         </div>
         <div className="field">
-          <label>{t("phone")}</label>
-          <input className="input" name="phone" placeholder={t("phonePh")} />
+          <label htmlFor="cf-phone">{t("phone")}</label>
+          <input className="input" name="phone" id="cf-phone" autoComplete="tel" placeholder={t("phonePh")} />
         </div>
       </div>
       <div className="row2">
         <div className="field">
-          <label>{t("country")}</label>
-          <input className="input" name="country" placeholder={t("countryPh")} />
+          <label htmlFor="cf-country">{t("country")}</label>
+          <input className="input" name="country" id="cf-country" autoComplete="country-name" placeholder={t("countryPh")} />
         </div>
         <div className="field">
-          <label>{t("productOfInterest")}</label>
-          <select className="select" name="product" defaultValue={tn("bamboo-fencing-edging")}>
+          <label htmlFor="cf-product">{t("productOfInterest")}</label>
+          <select className="select" name="product" id="cf-product" defaultValue={tn("bamboo-fencing-edging")}>
             {products.map((p) => (
               <option key={p.id}>{tn(p.id)}</option>
             ))}
@@ -91,10 +91,10 @@ export default function ContactForm() {
         </div>
       </div>
       <div className="field">
-        <label>
+        <label htmlFor="cf-message">
           {t("message")} <span className="req">*</span>
         </label>
-        <textarea className="textarea" name="message" required placeholder={t("messagePh")} />
+        <textarea className="textarea" name="message" id="cf-message" required placeholder={t("messagePh")} />
       </div>
       <button
         className="btn btn-leaf btn-lg"

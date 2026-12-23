@@ -101,11 +101,13 @@ export default function QuoteModal() {
               )}
               <div className="row2">
                 <div className="field">
-                  <label>
+                  <label htmlFor="qm-name">
                     {t("name")} <span className="req">*</span>
                   </label>
                   <input
                     ref={firstFieldRef}
+                    id="qm-name"
+                    autoComplete="name"
                     className="input"
                     name="name"
                     required
@@ -113,37 +115,37 @@ export default function QuoteModal() {
                   />
                 </div>
                 <div className="field">
-                  <label>{t("company")}</label>
-                  <input className="input" name="company" placeholder={t("companyPh")} />
+                  <label htmlFor="qm-company">{t("company")}</label>
+                  <input className="input" id="qm-company" autoComplete="organization" name="company" placeholder={t("companyPh")} />
                 </div>
               </div>
               <div className="row2">
                 <div className="field">
-                  <label>
+                  <label htmlFor="qm-email">
                     {t("email")} <span className="req">*</span>
                   </label>
-                  <input className="input" name="email" type="email" required placeholder={t("emailPh")} />
+                  <input className="input" id="qm-email" autoComplete="email" name="email" type="email" required placeholder={t("emailPh")} />
                 </div>
                 <div className="field">
-                  <label>{tf("phone")}</label>
-                  <input className="input" name="phone" type="tel" autoComplete="tel" placeholder={tf("phonePh")} />
+                  <label htmlFor="qm-phone">{tf("phone")}</label>
+                  <input className="input" id="qm-phone" name="phone" type="tel" autoComplete="tel" placeholder={tf("phonePh")} />
                 </div>
               </div>
               {brochure ? (
                 <div className="field">
-                  <label>{t("country")}</label>
-                  <input className="input" name="country" placeholder={t("countryPh")} />
+                  <label htmlFor="qm-country">{t("country")}</label>
+                  <input className="input" id="qm-country" autoComplete="country-name" name="country" placeholder={t("countryPh")} />
                 </div>
               ) : (
                 <>
                   <div className="row2">
                     <div className="field">
-                      <label>{t("country")}</label>
-                      <input className="input" name="country" placeholder={t("countryPh")} />
+                      <label htmlFor="qm-country">{t("country")}</label>
+                      <input className="input" id="qm-country" autoComplete="country-name" name="country" placeholder={t("countryPh")} />
                     </div>
                     <div className="field">
-                      <label>{t("productOfInterest")}</label>
-                      <select className="select" name="product" defaultValue={product ?? undefined}>
+                      <label htmlFor="qm-product">{t("productOfInterest")}</label>
+                      <select className="select" id="qm-product" name="product" defaultValue={product ?? undefined}>
                         {products.map((p) => (
                           <option key={p.id}>{tn(p.id)}</option>
                         ))}
@@ -151,8 +153,8 @@ export default function QuoteModal() {
                     </div>
                   </div>
                   <div className="field">
-                    <label>{t("details")}</label>
-                    <textarea className="textarea" name="message" placeholder={t("detailsPh")} />
+                    <label htmlFor="qm-message">{t("details")}</label>
+                    <textarea className="textarea" id="qm-message" name="message" placeholder={t("detailsPh")} />
                   </div>
                 </>
               )}

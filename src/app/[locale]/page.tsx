@@ -62,10 +62,10 @@ export default async function HomePage({
           <img src="/images/home-hero.webp" alt={t("hero.imageAlt")} />
         </div>
         <div className="container inner">
-          <Reveal as="p" className="eyebrow">
+          <Reveal as="h1" className="eyebrow" style={{ margin: "1em 0" }}>
             {t("hero.eyebrow")}
           </Reveal>
-          <Reveal as="h1" className="display balance" delay={1}>
+          <Reveal as="p" className="display balance" delay={1} style={{ margin: 0 }}>
             {t("hero.title")}
           </Reveal>
           <Reveal as="p" className="lead pretty" delay={2} style={{ marginTop: "22px" }}>

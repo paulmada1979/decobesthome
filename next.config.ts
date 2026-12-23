@@ -20,15 +20,15 @@ const nextConfig: NextConfig = {
         destination: "/:locale/blog/bamboo-ceilings",
         permanent: true,
       },
-      // Bamboo & reed curtains page became the reed-only page (bamboo is on /products/bamboo-blinds).
+      // Old Bamboo & reed curtains URL ranks for "bamboo curtains" -> send it to bamboo blinds (reed curtains have their own page).
       {
         source: "/products/bamboo-reed-curtains",
-        destination: "/products/reed-curtains",
+        destination: "/products/bamboo-blinds",
         permanent: true,
       },
       {
         source: "/:locale/products/bamboo-reed-curtains",
-        destination: "/:locale/products/reed-curtains",
+        destination: "/:locale/products/bamboo-blinds",
         permanent: true,
       },
     ];

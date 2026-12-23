@@ -17,16 +17,16 @@ export const socials = {
   facebook: "https://www.facebook.com/profile.php?id=100066615552368",
   instagram: "https://www.instagram.com/decobesthome/",
   youtube: "https://www.youtube.com/@Mindydong168",
-  linkedin: "https://www.linkedin.com/in/min-d-a3271617a/?originalSubdomain=cn",
+  linkedin: "https://www.linkedin.com/company/decobesthome/",
 } as const;
 
-/** Which social icons are shown site-wide. YouTube & LinkedIn hidden until the
- *  channel/company account are properly set up — flip to true to re-enable. */
+/** Which social icons are shown site-wide. YouTube hidden until the
+ *  channel is properly set up — flip to true to re-enable. */
 export const socialsVisible = {
   facebook: true,
   instagram: true,
   youtube: false,
-  linkedin: false,
+  linkedin: true,
 } as const;
 
 export const logos = {
